@@ -1,0 +1,706 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-14",
+  "search": {
+    "id": "search-14",
+    "leg": {
+      "origin": "LAX",
+      "destination": "SYD",
+      "departure_date": "2027-05-16"
+    },
+    "travelers": 3,
+    "cabin_class": "business",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:52:13.592958+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-14_F",
+      "offer_request_id": null,
+      "total_amount": "8753.91",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": null,
+      "duration_minutes": 905,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T17:00:00",
+          "arrival": "2027-05-18T01:05:00",
+          "duration": "PT905M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "F_bag_passenger_002",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "F_bag_passenger_003",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-14_C",
+      "offer_request_id": null,
+      "total_amount": "9025.35",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": null,
+      "duration_minutes": 920,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T10:00:00",
+          "arrival": "2027-05-17T18:20:00",
+          "duration": "PT920M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "C_bag_passenger_002",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "C_bag_passenger_003",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-14_E",
+      "offer_request_id": null,
+      "total_amount": "8075.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": null,
+      "duration_minutes": 1080,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "LAX",
+          "destination": "BNE",
+          "departure": "2027-05-16T11:00:00",
+          "arrival": "2027-05-17T11:30:00",
+          "duration": "PT450M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "BNE",
+          "destination": "SYD",
+          "departure": "2027-05-17T13:00:00",
+          "arrival": "2027-05-17T22:00:00",
+          "duration": "PT540M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "E_bag_passenger_002",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "E_bag_passenger_003",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-14_D",
+      "offer_request_id": null,
+      "total_amount": "9703.95",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": null,
+      "duration_minutes": 900,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T08:30:00",
+          "arrival": "2027-05-17T16:30:00",
+          "duration": "PT900M",
+          "marketing_airline": "QF",
+          "marketing_airline_name": "Qantas",
+          "operating_airline": "QF",
+          "operating_airline_name": "Qantas",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "D_bag_passenger_002",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "D_bag_passenger_003",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-14_B",
+      "offer_request_id": null,
+      "total_amount": "9161.07",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": null,
+      "duration_minutes": 910,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T09:30:00",
+          "arrival": "2027-05-17T17:40:00",
+          "duration": "PT910M",
+          "marketing_airline": "QF",
+          "marketing_airline_name": "Qantas",
+          "operating_airline": "QF",
+          "operating_airline_name": "Qantas",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "B_bag_passenger_002",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "B_bag_passenger_003",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-14_A",
+      "offer_request_id": null,
+      "total_amount": "8482.47",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": null,
+      "duration_minutes": 900,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T06:10:00",
+          "arrival": "2027-05-17T14:10:00",
+          "duration": "PT900M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "business",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "A_bag_passenger_002",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "A_bag_passenger_003",
+          "total_amount": "100.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "02a3bf82218dc49e55c2cce913eb6ec1dfb1a138d637ba78aaac2884ace6852c"
+}

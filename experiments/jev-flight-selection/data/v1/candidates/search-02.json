@@ -1,0 +1,1277 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-02",
+  "search": {
+    "id": "search-02",
+    "leg": {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2026-11-29"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:47:38.664831+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJJzuKjmBL4HTVPhFZo",
+      "offer_request_id": null,
+      "total_amount": "162.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:18.266623Z",
+      "duration_minutes": 352,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T21:40:00",
+          "arrival": "2026-11-30T00:32:00",
+          "duration": "PT5H52M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "30.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "162.31"
+    },
+    {
+      "offer_id": "off_034mJJzucrutoL7BxwLgQq",
+      "offer_request_id": null,
+      "total_amount": "170.82",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:18.269108Z",
+      "duration_minutes": 352,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T21:40:00",
+          "arrival": "2026-11-30T00:32:00",
+          "duration": "PT5H52M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "170.82"
+    },
+    {
+      "offer_id": "off_034mJJzuKjmBL4HTVPhnfs",
+      "offer_request_id": null,
+      "total_amount": "175.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:18.266597Z",
+      "duration_minutes": 352,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T21:40:00",
+          "arrival": "2026-11-30T00:32:00",
+          "duration": "PT5H52M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "30.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "175.31"
+    },
+    {
+      "offer_id": "off_034mJJzuQmUQA9tNev9A5Q",
+      "offer_request_id": null,
+      "total_amount": "176.04",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:18.266777Z",
+      "duration_minutes": 352,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T21:40:00",
+          "arrival": "2026-11-30T00:32:00",
+          "duration": "PT5H52M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "30.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "176.04"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJLs",
+      "offer_request_id": null,
+      "total_amount": "221.94",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:22.346428Z",
+      "duration_minutes": 547,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "JFK",
+          "destination": "SFO",
+          "departure": "2026-11-29T17:25:00",
+          "arrival": "2026-11-29T21:06:00",
+          "duration": "PT6H41M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "GH2OAJMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_006",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-29T21:58:00",
+          "arrival": "2026-11-29T23:32:00",
+          "duration": "PT1H34M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "GH2OAJMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "221.94"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJLt",
+      "offer_request_id": null,
+      "total_amount": "238.39",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:23.396055Z",
+      "duration_minutes": 528,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "JFK",
+          "destination": "MSP",
+          "departure": "2026-11-29T11:32:00",
+          "arrival": "2026-11-29T13:44:00",
+          "duration": "PT3H12M",
+          "marketing_airline": "SY",
+          "marketing_airline_name": "Sun Country",
+          "operating_airline": "SY",
+          "operating_airline_name": "Sun Country",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "V2DACAY"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "MSP",
+          "destination": "LAX",
+          "departure": "2026-11-29T15:25:00",
+          "arrival": "2026-11-29T17:20:00",
+          "duration": "PT3H55M",
+          "marketing_airline": "SY",
+          "marketing_airline_name": "Sun Country",
+          "operating_airline": "SY",
+          "operating_airline_name": "Sun Country",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "W2DACAY"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "238.39"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJLu",
+      "offer_request_id": null,
+      "total_amount": "253.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:24.544018Z",
+      "duration_minutes": 601,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T16:30:00",
+          "arrival": "2026-11-29T19:55:00",
+          "duration": "PT6H25M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "OH4OAJMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "SEA",
+          "destination": "ONT",
+          "departure": "2026-11-29T20:58:00",
+          "arrival": "2026-11-29T23:31:00",
+          "duration": "PT2H33M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "OH4OAJMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "253.20"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJLx",
+      "offer_request_id": null,
+      "total_amount": "439.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:25.510471Z",
+      "duration_minutes": 774,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_015",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T07:00:00",
+          "arrival": "2026-11-29T10:23:00",
+          "duration": "PT6H23M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OAJMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_016",
+          "origin": "SEA",
+          "destination": "BUR",
+          "departure": "2026-11-29T14:23:00",
+          "arrival": "2026-11-29T16:54:00",
+          "duration": "PT2H31M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OAJMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "439.20"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJLy",
+      "offer_request_id": null,
+      "total_amount": "522.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:26.656056Z",
+      "duration_minutes": 703,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_017",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T07:00:00",
+          "arrival": "2026-11-29T10:23:00",
+          "duration": "PT6H23M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH0OAJMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_018",
+          "origin": "SEA",
+          "destination": "SNA",
+          "departure": "2026-11-29T12:59:00",
+          "arrival": "2026-11-29T15:43:00",
+          "duration": "PT2H44M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH0OAJMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "522.20"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJM0",
+      "offer_request_id": null,
+      "total_amount": "523.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:27.582103Z",
+      "duration_minutes": 714,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T07:00:00",
+          "arrival": "2026-11-29T10:23:00",
+          "duration": "PT6H23M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OAJMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "SEA",
+          "destination": "LAX",
+          "departure": "2026-11-29T13:14:00",
+          "arrival": "2026-11-29T15:54:00",
+          "duration": "PT2H40M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OAJMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "523.20"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJM4",
+      "offer_request_id": null,
+      "total_amount": "559.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:28.407934Z",
+      "duration_minutes": 774,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_029",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T07:00:00",
+          "arrival": "2026-11-29T10:23:00",
+          "duration": "PT6H23M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OAJMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_030",
+          "origin": "SEA",
+          "destination": "BUR",
+          "departure": "2026-11-29T14:23:00",
+          "arrival": "2026-11-29T16:54:00",
+          "duration": "PT2H31M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OAJMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "559.20"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJM8",
+      "offer_request_id": null,
+      "total_amount": "668.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:29.568124Z",
+      "duration_minutes": 620,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_037",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T07:00:00",
+          "arrival": "2026-11-29T10:23:00",
+          "duration": "PT6H23M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OAJMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_038",
+          "origin": "SEA",
+          "destination": "LAX",
+          "departure": "2026-11-29T11:30:00",
+          "arrival": "2026-11-29T14:20:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OAJMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "668.20"
+    },
+    {
+      "offer_id": "off_034mJK2LEUKIxAhUvkhJM7",
+      "offer_request_id": null,
+      "total_amount": "668.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:30.423317Z",
+      "duration_minutes": 714,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_035",
+          "origin": "JFK",
+          "destination": "SEA",
+          "departure": "2026-11-29T07:00:00",
+          "arrival": "2026-11-29T10:23:00",
+          "duration": "PT6H23M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OAJMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_036",
+          "origin": "SEA",
+          "destination": "LAX",
+          "departure": "2026-11-29T13:14:00",
+          "arrival": "2026-11-29T15:54:00",
+          "duration": "PT2H40M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OAJMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "668.20"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXG",
+      "offer_request_id": null,
+      "total_amount": "1260.17",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:30.000000Z",
+      "duration_minutes": 814,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_055",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T01:16:00",
+          "arrival": "2026-11-29T06:37:00",
+          "duration": "PT5H21M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ELA8TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_056",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T07:55:00",
+          "arrival": "2026-11-29T11:50:00",
+          "duration": "PT6H55M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "LLA8TZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1259.63"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXE",
+      "offer_request_id": null,
+      "total_amount": "1260.17",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:32.000000Z",
+      "duration_minutes": 1016,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_051",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T08:33:00",
+          "arrival": "2026-11-29T14:06:00",
+          "duration": "PT5H33M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ELA8TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_052",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T18:33:00",
+          "arrival": "2026-11-29T22:29:00",
+          "duration": "PT6H56M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "LLA8TZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1259.63"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXC",
+      "offer_request_id": null,
+      "total_amount": "1260.17",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:33.000000Z",
+      "duration_minutes": 1389,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_047",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T02:20:00",
+          "arrival": "2026-11-29T07:41:00",
+          "duration": "PT5H21M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ELA8TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_048",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T18:33:00",
+          "arrival": "2026-11-29T22:29:00",
+          "duration": "PT6H56M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "LLA8TZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1259.63"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXN",
+      "offer_request_id": null,
+      "total_amount": "1894.42",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:34.000000Z",
+      "duration_minutes": 814,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_069",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T01:16:00",
+          "arrival": "2026-11-29T06:37:00",
+          "duration": "PT5H21M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "HLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_070",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T07:55:00",
+          "arrival": "2026-11-29T11:50:00",
+          "duration": "PT6H55M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1894.42"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXM",
+      "offer_request_id": null,
+      "total_amount": "1894.42",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:35.000000Z",
+      "duration_minutes": 992,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_067",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T02:20:00",
+          "arrival": "2026-11-29T07:41:00",
+          "duration": "PT5H21M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "HLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_068",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T11:57:00",
+          "arrival": "2026-11-29T15:52:00",
+          "duration": "PT6H55M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1894.42"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXK",
+      "offer_request_id": null,
+      "total_amount": "1894.42",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:36.000000Z",
+      "duration_minutes": 1056,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_063",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T01:16:00",
+          "arrival": "2026-11-29T06:37:00",
+          "duration": "PT5H21M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "HLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_064",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T11:57:00",
+          "arrival": "2026-11-29T15:52:00",
+          "duration": "PT6H55M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1894.42"
+    },
+    {
+      "offer_id": "off_034mJK1CwvruoutULZluXI",
+      "offer_request_id": null,
+      "total_amount": "1894.42",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:37.000000Z",
+      "duration_minutes": 1453,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_059",
+          "origin": "JFK",
+          "destination": "PTY",
+          "departure": "2026-11-29T01:16:00",
+          "arrival": "2026-11-29T06:37:00",
+          "duration": "PT5H21M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "HLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_060",
+          "origin": "PTY",
+          "destination": "LAX",
+          "departure": "2026-11-29T18:33:00",
+          "arrival": "2026-11-29T22:29:00",
+          "duration": "PT6H56M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1894.42"
+    }
+  ],
+  "content_hash": "5273ef7a14a66b4818d8312bc7095a5e42d8303f1e44d2495b584ff28b1b87c0"
+}

@@ -1,0 +1,1000 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-07",
+  "search": {
+    "id": "search-07",
+    "leg": {
+      "origin": "NRT",
+      "destination": "ICN",
+      "departure_date": "2027-02-07"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:49:46.061723+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJN5IBhu1FXv84Z0zOC",
+      "offer_request_id": null,
+      "total_amount": "73.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:19.992553Z",
+      "duration_minutes": 135,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T04:38:00",
+          "arrival": "2027-02-07T06:53:00",
+          "duration": "PT2H15M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "73.00"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWH",
+      "offer_request_id": null,
+      "total_amount": "134.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:22.779075Z",
+      "duration_minutes": 170,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T10:40:00",
+          "arrival": "2027-02-07T13:30:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "HV3OJP"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "134.40"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWG",
+      "offer_request_id": null,
+      "total_amount": "134.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:23.667591Z",
+      "duration_minutes": 175,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_006",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T11:35:00",
+          "arrival": "2027-02-07T14:30:00",
+          "duration": "PT2H55M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "HV3OJP"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "134.40"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWC",
+      "offer_request_id": null,
+      "total_amount": "134.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:24.430587Z",
+      "duration_minutes": 185,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T14:00:00",
+          "arrival": "2027-02-07T17:05:00",
+          "duration": "PT3H5M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "HV3OJP"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "134.40"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWI",
+      "offer_request_id": null,
+      "total_amount": "148.50",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:25.324164Z",
+      "duration_minutes": 170,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_008",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T12:30:00",
+          "arrival": "2027-02-07T15:20:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "YP",
+          "marketing_airline_name": "Air Premia",
+          "operating_airline": "YP",
+          "operating_airline_name": "Air Premia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "VOYS2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "148.50"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWL",
+      "offer_request_id": null,
+      "total_amount": "261.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:26.644505Z",
+      "duration_minutes": 150,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_011",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T08:30:00",
+          "arrival": "2027-02-07T11:00:00",
+          "duration": "PT2H30M",
+          "marketing_airline": "OZ",
+          "marketing_airline_name": "Asiana Airlines",
+          "operating_airline": "OZ",
+          "operating_airline_name": "Asiana Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "VKWOJK"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "261.40"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWO",
+      "offer_request_id": null,
+      "total_amount": "495.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:21.948323Z",
+      "duration_minutes": 465,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_015",
+          "origin": "NRT",
+          "destination": "PVG",
+          "departure": "2027-02-07T13:00:00",
+          "arrival": "2027-02-07T16:00:00",
+          "duration": "PT4H",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "TKE0WCS5"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_016",
+          "origin": "PVG",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:45:00",
+          "arrival": "2027-02-07T20:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "SSE0WCS7"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWS",
+      "offer_request_id": null,
+      "total_amount": "509.30",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:28.680044Z",
+      "duration_minutes": 160,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_020",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T14:00:00",
+          "arrival": "2027-02-07T16:40:00",
+          "duration": "PT2H40M",
+          "marketing_airline": "KE",
+          "marketing_airline_name": "Korean Air",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "MNW00RJN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "509.00"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWQ",
+      "offer_request_id": null,
+      "total_amount": "509.30",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:29.867195Z",
+      "duration_minutes": 165,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_018",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:10:00",
+          "arrival": "2027-02-07T19:55:00",
+          "duration": "PT2H45M",
+          "marketing_airline": "KE",
+          "marketing_airline_name": "Korean Air",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "MNW00RJN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "509.00"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWT",
+      "offer_request_id": null,
+      "total_amount": "520.10",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:31.047287Z",
+      "duration_minutes": 145,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T20:30:00",
+          "arrival": "2027-02-07T22:55:00",
+          "duration": "PT2H25M",
+          "marketing_airline": "ET",
+          "marketing_airline_name": "Ethiopian Airlines",
+          "operating_airline": "ET",
+          "operating_airline_name": "Ethiopian Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "SOWJP"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "520.10"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWU",
+      "offer_request_id": null,
+      "total_amount": "536.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:21.949210Z",
+      "duration_minutes": 590,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_022",
+          "origin": "NRT",
+          "destination": "PVG",
+          "departure": "2027-02-07T10:55:00",
+          "arrival": "2027-02-07T13:45:00",
+          "duration": "PT3H50M",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "TKE5WDF5"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_023",
+          "origin": "PVG",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:45:00",
+          "arrival": "2027-02-07T20:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "SSE0WDF7"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWd",
+      "offer_request_id": null,
+      "total_amount": "827.10",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:33.194501Z",
+      "duration_minutes": 160,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_033",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T14:00:00",
+          "arrival": "2027-02-07T16:40:00",
+          "duration": "PT2H40M",
+          "marketing_airline": "JL",
+          "marketing_airline_name": "JAL",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KNN3OVCD"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "827.10"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWe",
+      "offer_request_id": null,
+      "total_amount": "832.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:21.943421Z",
+      "duration_minutes": 515,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_034",
+          "origin": "NRT",
+          "destination": "DLC",
+          "departure": "2027-02-07T13:20:00",
+          "arrival": "2027-02-07T15:50:00",
+          "duration": "PT3H30M",
+          "marketing_airline": "CZ",
+          "marketing_airline_name": "China Southern Airlines",
+          "operating_airline": "CZ",
+          "operating_airline_name": "China Southern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "L2LSFSJP"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_035",
+          "origin": "DLC",
+          "destination": "ICN",
+          "departure": "2027-02-07T19:30:00",
+          "arrival": "2027-02-07T21:55:00",
+          "duration": "PT1H25M",
+          "marketing_airline": "CZ",
+          "marketing_airline_name": "China Southern Airlines",
+          "operating_airline": "CZ",
+          "operating_airline_name": "China Southern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "Y2AFFSQK"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWh",
+      "offer_request_id": null,
+      "total_amount": "892.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:21.943573Z",
+      "duration_minutes": 420,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_040",
+          "origin": "NRT",
+          "destination": "SHE",
+          "departure": "2027-02-07T13:50:00",
+          "arrival": "2027-02-07T16:30:00",
+          "duration": "PT3H40M",
+          "marketing_airline": "CZ",
+          "marketing_airline_name": "China Southern Airlines",
+          "operating_airline": "CZ",
+          "operating_airline_name": "China Southern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "L2LSFSJP"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_041",
+          "origin": "SHE",
+          "destination": "ICN",
+          "departure": "2027-02-07T18:00:00",
+          "arrival": "2027-02-07T20:50:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "CZ",
+          "marketing_airline_name": "China Southern Airlines",
+          "operating_airline": "CZ",
+          "operating_airline_name": "China Southern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "Y2AFFSQK"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWj",
+      "offer_request_id": null,
+      "total_amount": "1034.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:21.944246Z",
+      "duration_minutes": 670,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_044",
+          "origin": "NRT",
+          "destination": "PVG",
+          "departure": "2027-02-07T09:35:00",
+          "arrival": "2027-02-07T12:20:00",
+          "duration": "PT3H45M",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "JL",
+          "operating_airline_name": "JAL",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "HSJ0WDN5"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_045",
+          "origin": "PVG",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:45:00",
+          "arrival": "2027-02-07T20:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "SSE0WCS7"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWk",
+      "offer_request_id": null,
+      "total_amount": "1064.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:21.944448Z",
+      "duration_minutes": 670,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_046",
+          "origin": "NRT",
+          "destination": "PVG",
+          "departure": "2027-02-07T09:35:00",
+          "arrival": "2027-02-07T12:20:00",
+          "duration": "PT3H45M",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "JL",
+          "operating_airline_name": "JAL",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "HSJ0WDN5"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_047",
+          "origin": "PVG",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:45:00",
+          "arrival": "2027-02-07T20:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "SSE0WDF7"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWl",
+      "offer_request_id": null,
+      "total_amount": "1106.10",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:42.061472Z",
+      "duration_minutes": 175,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_048",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T20:40:00",
+          "arrival": "2027-02-07T23:35:00",
+          "duration": "PT2H55M",
+          "marketing_airline": "JL",
+          "marketing_airline_name": "JAL",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YNN0OABA"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "1106.10"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWs",
+      "offer_request_id": null,
+      "total_amount": "1112.10",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:43.406921Z",
+      "duration_minutes": 320,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_058",
+          "origin": "NRT",
+          "destination": "NGO",
+          "departure": "2027-02-07T10:30:00",
+          "arrival": "2027-02-07T11:40:00",
+          "duration": "PT1H10M",
+          "marketing_airline": "JL",
+          "marketing_airline_name": "JAL",
+          "operating_airline": "JL",
+          "operating_airline_name": "JAL",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YNN0OABA"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_059",
+          "origin": "NGO",
+          "destination": "ICN",
+          "departure": "2027-02-07T13:40:00",
+          "arrival": "2027-02-07T15:50:00",
+          "duration": "PT2H10M",
+          "marketing_airline": "JL",
+          "marketing_airline_name": "JAL",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YNN0OABA"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "1112.10"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWq",
+      "offer_request_id": null,
+      "total_amount": "1112.10",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:44.510141Z",
+      "duration_minutes": 1275,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_054",
+          "origin": "NRT",
+          "destination": "NGO",
+          "departure": "2027-02-07T18:35:00",
+          "arrival": "2027-02-07T19:50:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "JL",
+          "marketing_airline_name": "JAL",
+          "operating_airline": "JL",
+          "operating_airline_name": "JAL",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YNN0OABA"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_055",
+          "origin": "NGO",
+          "destination": "ICN",
+          "departure": "2027-02-08T13:40:00",
+          "arrival": "2027-02-08T15:50:00",
+          "duration": "PT2H10M",
+          "marketing_airline": "JL",
+          "marketing_airline_name": "JAL",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YNN0OABA"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "1112.10"
+    },
+    {
+      "offer_id": "off_034mJN8PgaGcyCVwWSCrWu",
+      "offer_request_id": null,
+      "total_amount": "2723.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:45.943710Z",
+      "duration_minutes": 590,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_062",
+          "origin": "NRT",
+          "destination": "PVG",
+          "departure": "2027-02-07T10:55:00",
+          "arrival": "2027-02-07T13:45:00",
+          "duration": "PT3H50M",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YSE0WDN5"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_063",
+          "origin": "PVG",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:45:00",
+          "arrival": "2027-02-07T20:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "MU",
+          "marketing_airline_name": "China Eastern Airlines",
+          "operating_airline": "MU",
+          "operating_airline_name": "China Eastern Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YSE0WCN7"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "2604.40"
+    }
+  ],
+  "content_hash": "26ec171f4039f4e9c9a760fe11fcf143b9dc0fd35b2eed909f7a4ab1cc46b373"
+}

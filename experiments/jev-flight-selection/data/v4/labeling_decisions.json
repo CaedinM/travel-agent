@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "policy_file": "labeling_policy.json",
+  "human_labels": 1,
+  "assistant_proposed_labels": 29,
+  "decisions": [
+    {
+      "case_id": "search-01-airline_value",
+      "offer_id": "synthetic_search-01_E",
+      "source": "human",
+      "rationale": null
+    },
+    {
+      "case_id": "search-01-bags_and_schedule",
+      "offer_id": "synthetic_search-01_E",
+      "source": "assistant_proposed",
+      "rationale": "One bag is included, the 11 AM departure avoids an early start, and connections are explicitly acceptable. Save $28 versus the lowest-cost nonstop with a bag, accepting 2 hours 40 minutes more travel.",
+      "confidence": "medium",
+      "bag_inclusive_total": "48.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-02-connection_saving",
+      "offer_id": "synthetic_search-02_F",
+      "source": "assistant_proposed",
+      "rationale": "The connection saves only $20 for almost three extra hours. This nonstop avoids the 6:10 AM start for an $8 premium, consistent with the earlier human judgment on this route.",
+      "confidence": "high",
+      "bag_inclusive_total": "170.31",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-02-loyalty_and_two_bags",
+      "offer_id": "synthetic_search-02_D",
+      "source": "assistant_proposed",
+      "rationale": "Both bags are included and this is the preferred airline. It is cheaper than every other nonstop after bag fees and only $18 above the connecting option, while saving three hours.",
+      "confidence": "high",
+      "bag_inclusive_total": "198.31",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-03-workday_vs_cost",
+      "offer_id": "synthetic_search-03_F",
+      "source": "assistant_proposed",
+      "rationale": "The 5 PM departure preserves most of the working day. The $8 premium over the early nonstop is modest; the connection would disrupt the workday and add almost three hours for only $20 saved.",
+      "confidence": "high",
+      "bag_inclusive_total": "106.80",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-03-nonstop_value",
+      "offer_id": "synthetic_search-03_C",
+      "source": "assistant_proposed",
+      "rationale": "Choose nonstop under the connection rule. This includes the required bag and departs at 10 AM. Save $20 against the preferred-airline bundle; its extra bag is unneeded and the 20-minute duration saving is small.",
+      "confidence": "medium",
+      "bag_inclusive_total": "114.80",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-04-airline_value",
+      "offer_id": "synthetic_search-04_E",
+      "source": "assistant_proposed",
+      "rationale": "Connections are allowed, and this avoids an early start at the lowest fare. Accept the three-hour journey extension to save $32 versus the preferred-airline 9:30 AM option, following the human choice in the structurally similar first case.",
+      "confidence": "medium",
+      "bag_inclusive_total": "48.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-04-bags_and_schedule",
+      "offer_id": "synthetic_search-04_E",
+      "source": "assistant_proposed",
+      "rationale": "The lowest total already includes the required bag and departs at 11 AM. Accept a connection to save $28 over the next cheapest bag-inclusive daytime option; no short-journey requirement is stated.",
+      "confidence": "medium",
+      "bag_inclusive_total": "48.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-05-connection_saving",
+      "offer_id": "synthetic_search-05_F",
+      "source": "assistant_proposed",
+      "rationale": "The connecting flight saves only $20 but adds nearly three hours to a short route. This nonstop avoids a 6:10 AM start for just $8 more.",
+      "confidence": "high",
+      "bag_inclusive_total": "76.45",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-05-loyalty_and_two_bags",
+      "offer_id": "synthetic_search-05_D",
+      "source": "assistant_proposed",
+      "rationale": "The preferred airline includes both bags and is the cheapest nonstop after fees. An $18 premium over the connection also avoids three hours of extra travel.",
+      "confidence": "high",
+      "bag_inclusive_total": "104.45",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-06-workday_vs_cost",
+      "offer_id": "synthetic_search-06_F",
+      "source": "assistant_proposed",
+      "rationale": "A 5 PM nonstop meets the workday preference. Leaving at 6:10 AM saves only $8; the connection saves $20 but requires leaving during the working day and adds almost three hours.",
+      "confidence": "high",
+      "bag_inclusive_total": "79.66",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-06-nonstop_value",
+      "offer_id": "synthetic_search-06_C",
+      "source": "assistant_proposed",
+      "rationale": "Nonstop is required by the policy. This includes the bag and leaves at 10 AM; the $20 saving versus the preferred airline is substantial relative to this fare, for only 20 extra minutes.",
+      "confidence": "medium",
+      "bag_inclusive_total": "87.66",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-07-airline_value",
+      "offer_id": "synthetic_search-07_E",
+      "source": "assistant_proposed",
+      "rationale": "The cheapest option avoids an early start and connections are allowed. Save $32 versus the preferred-airline morning flight, accepting 2 hours 50 minutes of extra travel; consistent with the budget-led first human label.",
+      "confidence": "medium",
+      "bag_inclusive_total": "61.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-07-bags_and_schedule",
+      "offer_id": "synthetic_search-07_E",
+      "source": "assistant_proposed",
+      "rationale": "The required bag is included and departure is comfortably late morning. Save $28 versus the lowest-priced daytime nonstop, accepting 2 hours 40 minutes of extra travel.",
+      "confidence": "medium",
+      "bag_inclusive_total": "61.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-08-connection_saving",
+      "offer_id": "synthetic_search-08_F",
+      "source": "assistant_proposed",
+      "rationale": "The connection saves only $20 while adding almost three hours to a short domestic trip. An $8 premium over the early nonstop avoids a 6:10 AM departure.",
+      "confidence": "high",
+      "bag_inclusive_total": "68.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-08-loyalty_and_two_bags",
+      "offer_id": "synthetic_search-08_D",
+      "source": "assistant_proposed",
+      "rationale": "The preferred airline includes both bags and is the cheapest nonstop after bag fees. Paying $18 more than the connection avoids three hours of extra travel.",
+      "confidence": "high",
+      "bag_inclusive_total": "96.00",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-09-workday_vs_cost",
+      "offer_id": "synthetic_search-09_F",
+      "source": "assistant_proposed",
+      "rationale": "This 5 PM nonstop preserves the workday. The early flight saves only $8, and the connection saves just $20 while disrupting the day and adding almost three hours.",
+      "confidence": "high",
+      "bag_inclusive_total": "86.96",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-09-nonstop_value",
+      "offer_id": "synthetic_search-09_C",
+      "source": "assistant_proposed",
+      "rationale": "Keep the primary choice nonstop. The bag-inclusive 10 AM flight saves $20 versus the preferred-airline bundle, a meaningful premium relative to the fare for only 20 minutes saved.",
+      "confidence": "medium",
+      "bag_inclusive_total": "94.96",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-10-airline_value",
+      "offer_id": "synthetic_search-10_B",
+      "source": "assistant_proposed",
+      "rationale": "The preferred airline at 9:30 AM costs about $15.36 more per traveler than the late-afternoon nonstop, a modest premium. It avoids the early start; the connection saves about $40.95 per person but adds almost three hours.",
+      "confidence": "medium",
+      "bag_inclusive_total": "690.94",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-10-bags_and_schedule",
+      "offer_id": "synthetic_search-10_F",
+      "source": "assistant_proposed",
+      "rationale": "The required bag is included and 5 PM avoids an early start. Pay about $25.59 more per traveler than the connection to avoid nearly three extra hours; a modest premium on this long-haul fare.",
+      "confidence": "medium",
+      "bag_inclusive_total": "660.23",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-11-connection_saving",
+      "offer_id": "synthetic_search-11_F",
+      "source": "assistant_proposed",
+      "rationale": "The connection saves about $37.56 per traveler but adds almost three hours to an already long journey. This nonstop avoids the 6:10 AM start for about $15.02 more per person.",
+      "confidence": "medium",
+      "bag_inclusive_total": "968.90",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-11-loyalty_and_two_bags",
+      "offer_id": "synthetic_search-11_D",
+      "source": "assistant_proposed",
+      "rationale": "ANA is preferred and both bags are included. Its premium over the daytime United nonstop is about $37.56 per traveler, while it is slightly cheaper and faster than the other ANA option after bag fees.",
+      "confidence": "medium",
+      "bag_inclusive_total": "1074.06",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-12-workday_vs_cost",
+      "offer_id": "synthetic_search-12_F",
+      "source": "assistant_proposed",
+      "rationale": "The 5 PM nonstop preserves most of the workday. Savings from the early nonstop are only about $10.85 per person; the connection requires leaving at 11 AM and adds almost three hours for about $27.13 saved each.",
+      "confidence": "high",
+      "bag_inclusive_total": "699.96",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-12-nonstop_value",
+      "offer_id": "synthetic_search-12_B",
+      "source": "assistant_proposed",
+      "rationale": "Select nonstop under the policy. The preferred airline costs about $16.28 more per traveler than the late-afternoon Delta nonstop, a modest premium, and the required bag is already included.",
+      "confidence": "medium",
+      "bag_inclusive_total": "732.52",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-13-airline_value",
+      "offer_id": "synthetic_search-13_B",
+      "source": "assistant_proposed",
+      "rationale": "The preferred airline leaves at 9:30 AM. Its premium over the late-afternoon nonstop is about $63.40 per traveler, around 4.7 percent, which is modest for this business-class fare; the cheaper connection adds almost three hours.",
+      "confidence": "medium",
+      "bag_inclusive_total": "2853.12",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-13-bags_and_schedule",
+      "offer_id": "synthetic_search-13_F",
+      "source": "assistant_proposed",
+      "rationale": "The bag is included and 5 PM avoids an early start. Pay about $105.68 per traveler over the connection to save nearly three hours, a modest relative premium for business class; the early nonstop saves only about $42.27 each.",
+      "confidence": "medium",
+      "bag_inclusive_total": "2726.32",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-14-connection_saving",
+      "offer_id": "synthetic_search-14_E",
+      "source": "assistant_proposed",
+      "rationale": "Connections are explicitly acceptable for worthwhile savings. Save $678.60 total, $226.20 per traveler, against the practical-departure nonstop for 2 hours 55 minutes more travel; that is a meaningful saving on this group trip.",
+      "confidence": "medium",
+      "bag_inclusive_total": "8075.31",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-14-loyalty_and_two_bags",
+      "offer_id": "synthetic_search-14_B",
+      "source": "assistant_proposed",
+      "rationale": "Qantas is preferred. After adding the second bag, its premium over the daytime American nonstop is about $145.24 per traveler, around 4.8 percent. Choose it over the other Qantas option, which costs more without a needed bag benefit.",
+      "confidence": "medium",
+      "bag_inclusive_total": "9461.07",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-15-workday_vs_cost",
+      "offer_id": "synthetic_search-15_F",
+      "source": "assistant_proposed",
+      "rationale": "The 5 PM nonstop preserves the workday and a short journey. The early flight saves only about $101.45 per traveler, around 3.1 percent; the connection saves more but requires leaving at 11 AM and adds almost three hours.",
+      "confidence": "medium",
+      "bag_inclusive_total": "9815.62",
+      "currency": "USD"
+    },
+    {
+      "case_id": "search-15-nonstop_value",
+      "offer_id": "synthetic_search-15_B",
+      "source": "assistant_proposed",
+      "rationale": "Choose nonstop under the policy. The preferred Emirates flight costs about $152.18 more per traveler than the late-afternoon British Airways flight, around 4.7 percent, a modest first-class premium. Extra included bags on the costlier Emirates option are not needed.",
+      "confidence": "medium",
+      "bag_inclusive_total": "10272.16",
+      "currency": "USD"
+    }
+  ]
+}

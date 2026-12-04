@@ -1,0 +1,1934 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-14",
+  "search": {
+    "id": "search-14",
+    "leg": {
+      "origin": "LAX",
+      "destination": "SYD",
+      "departure_date": "2027-05-16"
+    },
+    "travelers": 3,
+    "cabin_class": "business",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:52:13.592958+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJQm5VCq0qTk4QCBEZc",
+      "offer_request_id": null,
+      "total_amount": "8482.47",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:21:45.512062Z",
+      "duration_minutes": 999,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T11:36:00",
+          "arrival": "2027-05-17T21:15:00",
+          "duration": "PT16H39M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_003",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1440.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "8482.47"
+    },
+    {
+      "offer_id": "off_034mJQm5nKyjJkZmsiwGbQ",
+      "offer_request_id": null,
+      "total_amount": "8487.93",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:21:45.515277Z",
+      "duration_minutes": 999,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T11:36:00",
+          "arrival": "2027-05-17T21:15:00",
+          "duration": "PT16H39M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1440.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "8487.93"
+    },
+    {
+      "offer_id": "off_034mJQm5VCq0qTk4QC4MLo",
+      "offer_request_id": null,
+      "total_amount": "9203.70",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:21:45.510985Z",
+      "duration_minutes": 999,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T11:36:00",
+          "arrival": "2027-05-17T21:15:00",
+          "duration": "PT16H39M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_004",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_005",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_006",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9203.70"
+    },
+    {
+      "offer_id": "off_034mJQpwQTi2ZJEwLOWSsS",
+      "offer_request_id": null,
+      "total_amount": "11555.94",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:51:49.935601Z",
+      "duration_minutes": 2445,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "LGB",
+          "destination": "HNL",
+          "departure": "2027-05-16T09:05:00",
+          "arrival": "2027-05-16T12:10:00",
+          "duration": "PT6H5M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 2,
+              "fare_basis_code": "CCFUODJA"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 2,
+              "fare_basis_code": "CCFUODJA"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 2,
+              "fare_basis_code": "CCFUODJA"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_005",
+          "origin": "HNL",
+          "destination": "SYD",
+          "departure": "2027-05-17T12:10:00",
+          "arrival": "2027-05-18T18:50:00",
+          "duration": "PT10H40M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 2,
+              "fare_basis_code": "CCFUODJA"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 2,
+              "fare_basis_code": "CCFUODJA"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 2,
+              "fare_basis_code": "CCFUODJA"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "11555.94"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0L",
+      "offer_request_id": null,
+      "total_amount": "22637.48",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:51:51.997722Z",
+      "duration_minutes": 1725,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_008",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T23:30:00",
+          "arrival": "2027-05-18T07:40:00",
+          "duration": "PT17H10M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_009",
+          "origin": "SIN",
+          "destination": "WSI",
+          "departure": "2027-05-18T11:35:00",
+          "arrival": "2027-05-18T21:15:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22637.48"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0K",
+      "offer_request_id": null,
+      "total_amount": "22637.48",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:51:53.880609Z",
+      "duration_minutes": 1880,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_006",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T20:55:00",
+          "arrival": "2027-05-18T05:15:00",
+          "duration": "PT17H20M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_007",
+          "origin": "SIN",
+          "destination": "WSI",
+          "departure": "2027-05-18T11:35:00",
+          "arrival": "2027-05-18T21:15:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22637.48"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0S",
+      "offer_request_id": null,
+      "total_amount": "22647.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:51:56.214183Z",
+      "duration_minutes": 1610,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_022",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T20:55:00",
+          "arrival": "2027-05-18T05:15:00",
+          "duration": "PT17H20M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_023",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T07:15:00",
+          "arrival": "2027-05-18T16:45:00",
+          "duration": "PT7H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22647.00"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0Q",
+      "offer_request_id": null,
+      "total_amount": "22647.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:51:57.972189Z",
+      "duration_minutes": 2255,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_018",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T23:30:00",
+          "arrival": "2027-05-18T07:40:00",
+          "duration": "PT17H10M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_019",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T20:25:00",
+          "arrival": "2027-05-19T06:05:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22647.00"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0O",
+      "offer_request_id": null,
+      "total_amount": "22647.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:51:59.162307Z",
+      "duration_minutes": 2515,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_014",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T23:30:00",
+          "arrival": "2027-05-18T07:40:00",
+          "duration": "PT17H10M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_015",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-19T00:45:00",
+          "arrival": "2027-05-19T10:25:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22647.00"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0M",
+      "offer_request_id": null,
+      "total_amount": "22647.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:01.300853Z",
+      "duration_minutes": 2895,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_010",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T23:30:00",
+          "arrival": "2027-05-18T07:40:00",
+          "duration": "PT17H10M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_011",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-19T07:15:00",
+          "arrival": "2027-05-19T16:45:00",
+          "duration": "PT7H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22647.00"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0X",
+      "offer_request_id": null,
+      "total_amount": "22684.14",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:02.506085Z",
+      "duration_minutes": 2005,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_032",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T14:20:00",
+          "arrival": "2027-05-18T00:55:00",
+          "duration": "PT19H35M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_033",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T07:15:00",
+          "arrival": "2027-05-18T16:45:00",
+          "duration": "PT7H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22684.14"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0V",
+      "offer_request_id": null,
+      "total_amount": "22684.14",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:03.656396Z",
+      "duration_minutes": 2805,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_028",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T14:20:00",
+          "arrival": "2027-05-18T00:55:00",
+          "duration": "PT19H35M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_029",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T20:25:00",
+          "arrival": "2027-05-19T06:05:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "U14USO1APO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "2100",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "900",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22684.14"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0h",
+      "offer_request_id": null,
+      "total_amount": "27950.35",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:04.841228Z",
+      "duration_minutes": 1605,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_052",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T23:30:00",
+          "arrival": "2027-05-18T07:40:00",
+          "duration": "PT17H10M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_053",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T09:35:00",
+          "arrival": "2027-05-18T19:15:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27950.35"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0f",
+      "offer_request_id": null,
+      "total_amount": "27950.35",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:06.064005Z",
+      "duration_minutes": 1760,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_048",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T20:55:00",
+          "arrival": "2027-05-18T05:15:00",
+          "duration": "PT17H20M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_049",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T09:35:00",
+          "arrival": "2027-05-18T19:15:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27950.35"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0d",
+      "offer_request_id": null,
+      "total_amount": "27950.35",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:07.395304Z",
+      "duration_minutes": 2410,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_044",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T20:55:00",
+          "arrival": "2027-05-18T05:15:00",
+          "duration": "PT17H20M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_045",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T20:25:00",
+          "arrival": "2027-05-19T06:05:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27950.35"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0b",
+      "offer_request_id": null,
+      "total_amount": "27950.35",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:08.635370Z",
+      "duration_minutes": 2670,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_040",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T20:55:00",
+          "arrival": "2027-05-18T05:15:00",
+          "duration": "PT17H20M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_041",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-19T00:45:00",
+          "arrival": "2027-05-19T10:25:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27950.35"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0a",
+      "offer_request_id": null,
+      "total_amount": "27950.35",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:09.816275Z",
+      "duration_minutes": 2895,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_038",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T23:30:00",
+          "arrival": "2027-05-18T07:40:00",
+          "duration": "PT17H10M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_039",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-19T07:15:00",
+          "arrival": "2027-05-19T16:45:00",
+          "duration": "PT7H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USOAAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27950.35"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0l",
+      "offer_request_id": null,
+      "total_amount": "27987.49",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:11.119427Z",
+      "duration_minutes": 2005,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_060",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T14:20:00",
+          "arrival": "2027-05-18T00:55:00",
+          "duration": "PT19H35M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_061",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T07:15:00",
+          "arrival": "2027-05-18T16:45:00",
+          "duration": "PT7H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27987.49"
+    },
+    {
+      "offer_id": "off_034mJQoR2Y8z8bXHPWJv0j",
+      "offer_request_id": null,
+      "total_amount": "27987.49",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:12.373598Z",
+      "duration_minutes": 2805,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_056",
+          "origin": "LAX",
+          "destination": "SIN",
+          "departure": "2027-05-16T14:20:00",
+          "arrival": "2027-05-18T00:55:00",
+          "duration": "PT19H35M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_057",
+          "origin": "SIN",
+          "destination": "SYD",
+          "departure": "2027-05-18T20:25:00",
+          "arrival": "2027-05-19T06:05:00",
+          "duration": "PT7H40M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "J12USO1APO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "27987.49"
+    },
+    {
+      "offer_id": "off_034mJQpwQTi2ZJEwLOWSsT",
+      "offer_request_id": null,
+      "total_amount": "37096.50",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:52:13.482382Z",
+      "duration_minutes": 910,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_062",
+          "origin": "LAX",
+          "destination": "SYD",
+          "departure": "2027-05-16T22:55:00",
+          "arrival": "2027-05-18T07:05:00",
+          "duration": "PT15H10M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 2,
+              "fare_basis_code": "CNX0OVN5"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 2,
+              "fare_basis_code": "CNX0OVN5"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 2,
+              "fare_basis_code": "CNX0OVN5"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "37096.50"
+    }
+  ],
+  "content_hash": "e6b4b18369773edcda13deb69f62a3a0166956500e9e4762ed6001e9962258b3"
+}

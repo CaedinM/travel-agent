@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-08",
+  "search": {
+    "id": "search-08",
+    "leg": {
+      "origin": "SYD",
+      "destination": "MEL",
+      "departure_date": "2027-02-21"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:49:47.997623+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJNkXyfoEToSJffR9ZA",
+      "offer_request_id": null,
+      "total_amount": "53.61",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:46.231181Z",
+      "duration_minutes": 91,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "SYD",
+          "destination": "MEL",
+          "departure": "2027-02-21T15:29:00",
+          "arrival": "2027-02-21T17:00:00",
+          "duration": "PT1H31M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "53.61"
+    },
+    {
+      "offer_id": "off_034mJNkXgXfW0XcbD8r7Ue",
+      "offer_request_id": null,
+      "total_amount": "54.04",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:46.228656Z",
+      "duration_minutes": 91,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "SYD",
+          "destination": "MEL",
+          "departure": "2027-02-21T15:29:00",
+          "arrival": "2027-02-21T17:00:00",
+          "duration": "PT1H31M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "54.04"
+    },
+    {
+      "offer_id": "off_034mJNkXaUxHBS0h3d9G9A",
+      "offer_request_id": null,
+      "total_amount": "54.30",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:46.227339Z",
+      "duration_minutes": 91,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "SYD",
+          "destination": "MEL",
+          "departure": "2027-02-21T15:29:00",
+          "arrival": "2027-02-21T17:00:00",
+          "duration": "PT1H31M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "54.30"
+    }
+  ],
+  "content_hash": "32cffa441f6656f047ea03fb1f39bed4d03760dc82bbf4942499e83105a953ef"
+}

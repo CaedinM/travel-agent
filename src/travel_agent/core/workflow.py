@@ -17,6 +17,11 @@ def _is_iata_code(value: object) -> bool:
     return isinstance(value, str) and len(value) == 3 and value.isalpha()
 
 
+def legs_ready_for_flight_selection(legs: list[object]) -> bool:
+    """Every leg needs an explicit connection answer before flight selection."""
+    return bool(legs) and all(isinstance(_field(leg, "prefer_nonstop"), bool) for leg in legs)
+
+
 def _has_complete_itinerary(legs: list[object]) -> bool:
     """Return whether every leg has the minimum data needed for flight search."""
     return bool(legs) and all(
@@ -57,8 +62,15 @@ def next_phase(state: Mapping[str, Any]) -> TripPhase:
 
     if phase is TripPhase.FLIGHTS:
         legs = state.get("legs") or []
-        every_leg_has_offer = bool(legs) and all(_field(leg, "offer") for leg in legs)
-        if state.get("flights_confirmed") and every_leg_has_offer:
+        every_leg_has_offer = bool(legs) and all(
+            _field(leg, "offer")
+            and (not _field(leg, "prefer_nonstop") or _field(_field(leg, "offer"), "stops") == 0)
+            for leg in legs
+        )
+        if (
+            state.get("flights_confirmed") and every_leg_has_offer
+            and legs_ready_for_flight_selection(legs)
+        ):
             return TripPhase.ACCOMMODATIONS
 
     return phase

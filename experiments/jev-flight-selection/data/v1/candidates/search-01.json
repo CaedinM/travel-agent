@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-01",
+  "search": {
+    "id": "search-01",
+    "leg": {
+      "origin": "SFO",
+      "destination": "LAX",
+      "departure_date": "2026-11-15"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:47:18.081807+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJJRRBCGD4oKuuJ8FBg",
+      "offer_request_id": null,
+      "total_amount": "48.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:16:56.341574Z",
+      "duration_minutes": 78,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T10:50:00",
+          "arrival": "2026-11-15T12:08:00",
+          "duration": "PT1H18M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "48.40"
+    },
+    {
+      "offer_id": "off_034mJJRSdqxnRAVVCwjJBI",
+      "offer_request_id": null,
+      "total_amount": "48.48",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:16:56.356480Z",
+      "duration_minutes": 78,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T10:50:00",
+          "arrival": "2026-11-15T12:08:00",
+          "duration": "PT1H18M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "48.48"
+    },
+    {
+      "offer_id": "off_034mJJRRfPpPCGORfrPK2C",
+      "offer_request_id": null,
+      "total_amount": "48.66",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:16:56.347463Z",
+      "duration_minutes": 78,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T10:50:00",
+          "arrival": "2026-11-15T12:08:00",
+          "duration": "PT1H18M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "48.66"
+    },
+    {
+      "offer_id": "off_034mJJRRfPpPCGORfqxY5w",
+      "offer_request_id": null,
+      "total_amount": "49.95",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:16:56.346519Z",
+      "duration_minutes": 78,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T10:50:00",
+          "arrival": "2026-11-15T12:08:00",
+          "duration": "PT1H18M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "49.95"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMZU",
+      "offer_request_id": null,
+      "total_amount": "88.98",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:01.757270Z",
+      "duration_minutes": 92,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T09:09:00",
+          "arrival": "2026-11-15T10:41:00",
+          "duration": "PT1H32M",
+          "marketing_airline": "F9",
+          "marketing_airline_name": "Frontier Airlines",
+          "operating_airline": "F9",
+          "operating_airline_name": "Frontier Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "G21YXS3"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "88.98"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMZV",
+      "offer_request_id": null,
+      "total_amount": "98.98",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:02.987517Z",
+      "duration_minutes": 93,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_006",
+          "origin": "SFO",
+          "destination": "SNA",
+          "departure": "2026-11-15T13:37:00",
+          "arrival": "2026-11-15T15:10:00",
+          "duration": "PT1H33M",
+          "marketing_airline": "F9",
+          "marketing_airline_name": "Frontier Airlines",
+          "operating_airline": "F9",
+          "operating_airline_name": "Frontier Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "G21YXS3"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "98.98"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMZX",
+      "offer_request_id": null,
+      "total_amount": "110.99",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:04.410715Z",
+      "duration_minutes": 241,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "SFO",
+          "destination": "LAS",
+          "departure": "2026-11-15T11:06:00",
+          "arrival": "2026-11-15T12:50:00",
+          "duration": "PT1H44M",
+          "marketing_airline": "F9",
+          "marketing_airline_name": "Frontier Airlines",
+          "operating_airline": "F9",
+          "operating_airline_name": "Frontier Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "R21PXP4"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "LAS",
+          "destination": "LAX",
+          "departure": "2026-11-15T13:45:00",
+          "arrival": "2026-11-15T15:07:00",
+          "duration": "PT1H22M",
+          "marketing_airline": "F9",
+          "marketing_airline_name": "Frontier Airlines",
+          "operating_airline": "F9",
+          "operating_airline_name": "Frontier Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "R21PXP4"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "110.99"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMZd",
+      "offer_request_id": null,
+      "total_amount": "128.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:05.284564Z",
+      "duration_minutes": 88,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_016",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T09:43:00",
+          "arrival": "2026-11-15T11:11:00",
+          "duration": "PT1H28M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "128.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMZn",
+      "offer_request_id": null,
+      "total_amount": "138.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:06.282490Z",
+      "duration_minutes": 93,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_028",
+          "origin": "SFO",
+          "destination": "SNA",
+          "departure": "2026-11-15T17:49:00",
+          "arrival": "2026-11-15T19:22:00",
+          "duration": "PT1H33M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "138.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMZu",
+      "offer_request_id": null,
+      "total_amount": "163.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:07.507503Z",
+      "duration_minutes": 88,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_035",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T06:40:00",
+          "arrival": "2026-11-15T08:08:00",
+          "duration": "PT1H28M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "163.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMa0",
+      "offer_request_id": null,
+      "total_amount": "173.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:08.294512Z",
+      "duration_minutes": 96,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_043",
+          "origin": "SFO",
+          "destination": "SNA",
+          "departure": "2026-11-15T13:29:00",
+          "arrival": "2026-11-15T15:05:00",
+          "duration": "PT1H36M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "173.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMaF",
+      "offer_request_id": null,
+      "total_amount": "233.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:09.185339Z",
+      "duration_minutes": 88,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_060",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T09:43:00",
+          "arrival": "2026-11-15T11:11:00",
+          "duration": "PT1H28M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "233.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMaC",
+      "offer_request_id": null,
+      "total_amount": "233.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:10.298752Z",
+      "duration_minutes": 89,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_057",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2026-11-15T22:06:00",
+          "arrival": "2026-11-15T23:35:00",
+          "duration": "PT1H29M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "233.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMaK",
+      "offer_request_id": null,
+      "total_amount": "243.40",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:11.370808Z",
+      "duration_minutes": 96,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_065",
+          "origin": "SFO",
+          "destination": "SNA",
+          "departure": "2026-11-15T13:29:00",
+          "arrival": "2026-11-15T15:05:00",
+          "duration": "PT1H36M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "243.40"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMaS",
+      "offer_request_id": null,
+      "total_amount": "351.19",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:12.333301Z",
+      "duration_minutes": 400,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_075",
+          "origin": "SFO",
+          "destination": "SEA",
+          "departure": "2026-11-15T08:33:00",
+          "arrival": "2026-11-15T10:52:00",
+          "duration": "PT2H19M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OAVBN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_076",
+          "origin": "SEA",
+          "destination": "ONT",
+          "departure": "2026-11-15T12:31:00",
+          "arrival": "2026-11-15T15:13:00",
+          "duration": "PT2H42M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "351.19"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMad",
+      "offer_request_id": null,
+      "total_amount": "443.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:13.547327Z",
+      "duration_minutes": 479,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_097",
+          "origin": "SFO",
+          "destination": "SEA",
+          "departure": "2026-11-15T06:08:00",
+          "arrival": "2026-11-15T08:22:00",
+          "duration": "PT2H14M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OASMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_098",
+          "origin": "SEA",
+          "destination": "LGB",
+          "departure": "2026-11-15T11:21:00",
+          "arrival": "2026-11-15T14:07:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "OH2OAVMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "443.20"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMaf",
+      "offer_request_id": null,
+      "total_amount": "471.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:14.831715Z",
+      "duration_minutes": 322,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_101",
+          "origin": "SFO",
+          "destination": "PDX",
+          "departure": "2026-11-15T14:47:00",
+          "arrival": "2026-11-15T16:34:00",
+          "duration": "PT1H47M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "OH2OASMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_102",
+          "origin": "PDX",
+          "destination": "BUR",
+          "departure": "2026-11-15T17:50:00",
+          "arrival": "2026-11-15T20:09:00",
+          "duration": "PT2H19M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OASMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "471.20"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMan",
+      "offer_request_id": null,
+      "total_amount": "556.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:15.844092Z",
+      "duration_minutes": 448,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_117",
+          "origin": "SFO",
+          "destination": "SEA",
+          "departure": "2026-11-15T06:08:00",
+          "arrival": "2026-11-15T08:22:00",
+          "duration": "PT2H14M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OASMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_118",
+          "origin": "SEA",
+          "destination": "BUR",
+          "departure": "2026-11-15T10:54:00",
+          "arrival": "2026-11-15T13:36:00",
+          "duration": "PT2H42M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OASMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "556.20"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMay",
+      "offer_request_id": null,
+      "total_amount": "631.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:16.992153Z",
+      "duration_minutes": 322,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_139",
+          "origin": "SFO",
+          "destination": "PDX",
+          "departure": "2026-11-15T14:47:00",
+          "arrival": "2026-11-15T16:34:00",
+          "duration": "PT1H47M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "OH2OASMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_140",
+          "origin": "PDX",
+          "destination": "BUR",
+          "departure": "2026-11-15T17:50:00",
+          "arrival": "2026-11-15T20:09:00",
+          "duration": "PT2H19M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OASMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "631.20"
+    },
+    {
+      "offer_id": "off_034mJJWCjth9ZE2zwOkMb6",
+      "offer_request_id": null,
+      "total_amount": "726.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:47:17.978762Z",
+      "duration_minutes": 448,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_155",
+          "origin": "SFO",
+          "destination": "SEA",
+          "departure": "2026-11-15T06:08:00",
+          "arrival": "2026-11-15T08:22:00",
+          "duration": "PT2H14M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VH4OASMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_156",
+          "origin": "SEA",
+          "destination": "BUR",
+          "departure": "2026-11-15T10:54:00",
+          "arrival": "2026-11-15T13:36:00",
+          "duration": "PT2H42M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH4OASMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "726.20"
+    }
+  ],
+  "content_hash": "d571a969fa2f0d67701119db5539e313e8e51392b66dc4bb4f4f13cd9ee17f7d"
+}

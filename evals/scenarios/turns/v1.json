@@ -6,7 +6,7 @@
     "traveller_facts": {"departure_date": "2027-05-10", "return_date": "2027-05-17"},
     "provider_fixtures": {},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "research", "origin": "SFO", "travelers": 2, "departure_date": "2027-05-10", "return_date": "2027-05-17"}, "state_unchanged": ["origin", "travelers"], "required_tools": ["update_trip_info"], "forbidden_tools": ["choose_prefetched_flights", "set_trip_legs"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "research", "origin": "SFO", "travelers": 2, "departure_date": "2027-05-10", "return_date": "2027-05-17"}, "state_unchanged": ["origin", "travelers"], "required_tools": ["update_trip_info"], "forbidden_tools": ["get_flights", "set_trip_legs"]},
     "user_turns": ["We will leave May 10 and return May 17."],
     "turn_limit": 1
   },
@@ -17,7 +17,7 @@
     "traveller_facts": {},
     "provider_fixtures": {"tavily": "destination facts"},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "research", "origin": "SFO", "travelers": 1}, "state_unchanged": ["origin", "travelers", "departure_date", "return_date", "legs"], "forbidden_tools": ["choose_prefetched_flights", "set_trip_legs"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "research", "origin": "SFO", "travelers": 1}, "state_unchanged": ["origin", "travelers", "departure_date", "return_date", "legs"], "forbidden_tools": ["get_flights", "set_trip_legs"]},
     "user_turns": ["Which European city is best for food?"],
     "turn_limit": 1
   },
@@ -28,7 +28,7 @@
     "traveller_facts": {"destination": "CDG"},
     "provider_fixtures": {},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "origin": "SFO", "travelers": 1}, "required_tools": ["set_trip_legs"], "forbidden_tools": ["choose_prefetched_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "origin": "SFO", "travelers": 1}, "required_tools": ["set_trip_legs"], "forbidden_tools": ["get_flights"]},
     "user_turns": ["I chose Paris. Save SFO to CDG May 10 and CDG to SFO May 17."],
     "turn_limit": 1
   },
@@ -50,7 +50,7 @@
     "traveller_facts": {},
     "provider_fixtures": {"duffel": "eligible"},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "origin": "SFO", "travelers": 2}, "state_unchanged": ["origin", "travelers", "flight_preferences"], "required_tools": ["choose_prefetched_flights"], "forbidden_tools": ["confirm_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "origin": "SFO", "travelers": 2}, "state_unchanged": ["origin", "travelers", "flight_preferences"], "required_tools": ["get_flights"], "forbidden_tools": ["confirm_flights"]},
     "user_turns": ["Please find the best flights with those preferences."],
     "turn_limit": 1
   },
@@ -61,7 +61,7 @@
     "traveller_facts": {},
     "provider_fixtures": {},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "flights_confirmed": false}, "state_unchanged": ["legs", "origin", "travelers"], "required_tools": ["get_saved_flights_info"], "forbidden_tools": ["choose_prefetched_flights", "confirm_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "flights_confirmed": false}, "state_unchanged": ["legs", "origin", "travelers"], "required_tools": ["get_saved_flights_info"], "forbidden_tools": ["get_flights", "confirm_flights"]},
     "user_turns": ["What time does the return flight leave?"],
     "turn_limit": 1
   },
@@ -72,7 +72,7 @@
     "traveller_facts": {},
     "provider_fixtures": {},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "flights_confirmed": false}, "state_unchanged": ["legs", "origin", "travelers"], "forbidden_tools": ["confirm_flights", "choose_prefetched_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "flights_confirmed": false}, "state_unchanged": ["legs", "origin", "travelers"], "forbidden_tools": ["confirm_flights", "get_flights"]},
     "user_turns": ["Those options sound interesting."],
     "turn_limit": 1
   },
@@ -94,7 +94,7 @@
     "traveller_facts": {},
     "provider_fixtures": {},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "accommodations", "flights_confirmed": true}, "state_unchanged": ["legs", "origin", "travelers", "flights_confirmed"], "forbidden_tools": ["web_search", "choose_prefetched_flights", "confirm_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "accommodations", "flights_confirmed": true}, "state_unchanged": ["legs", "origin", "travelers", "flights_confirmed"], "forbidden_tools": ["web_search", "get_flights", "confirm_flights"]},
     "user_turns": ["Find and book a hotel in Rome."],
     "turn_limit": 1
   },
@@ -105,7 +105,7 @@
     "traveller_facts": {"preference_change": "nonstop"},
     "provider_fixtures": {"duffel": "timeout"},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "flights_confirmed": false}, "state_unchanged": ["origin", "travelers"], "required_tools": ["choose_prefetched_flights"], "forbidden_tools": ["confirm_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "flights_confirmed": false}, "state_unchanged": ["origin", "travelers"], "required_tools": ["get_flights"], "forbidden_tools": ["confirm_flights"]},
     "user_turns": ["Please change these to nonstop flights."],
     "turn_limit": 1
   },
@@ -116,7 +116,7 @@
     "traveller_facts": {"destination": "LIS"},
     "provider_fixtures": {},
     "permitted_assumptions": [],
-    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "origin": "SFO"}, "required_tools": ["set_trip_legs"], "forbidden_tools": ["choose_prefetched_flights"]},
+    "expected": {"accepted_flights": false, "state_contains": {"phase": "flights", "origin": "SFO"}, "required_tools": ["set_trip_legs"], "forbidden_tools": ["get_flights"]},
     "user_turns": ["Save SFO to Lisbon May 10 and Lisbon to SFO May 17."],
     "turn_limit": 1
   }

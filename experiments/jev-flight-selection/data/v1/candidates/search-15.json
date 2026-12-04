@@ -1,0 +1,1318 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-15",
+  "search": {
+    "id": "search-15",
+    "leg": {
+      "origin": "LHR",
+      "destination": "DXB",
+      "departure_date": "2027-05-30"
+    },
+    "travelers": 3,
+    "cabin_class": "first",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:52:29.307391+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJRUVnpji6jLc2RoysS",
+      "offer_request_id": null,
+      "total_amount": "9511.26",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:13.766897Z",
+      "duration_minutes": 509,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2027-05-30T22:27:00",
+          "arrival": "2027-05-31T00:54:00",
+          "duration": "PT1H27M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_002",
+          "origin": "FRA",
+          "destination": "DXB",
+          "departure": "2027-05-31T01:39:00",
+          "arrival": "2027-05-31T10:41:00",
+          "duration": "PT7H2M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_002",
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_002",
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_003",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "segment_002",
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1610.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9511.26"
+    },
+    {
+      "offer_id": "off_034mJRUVzvABkuZQLSpg7U",
+      "offer_request_id": null,
+      "total_amount": "9623.79",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:13.768709Z",
+      "duration_minutes": 509,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2027-05-30T22:27:00",
+          "arrival": "2027-05-31T00:54:00",
+          "duration": "PT1H27M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_004",
+          "origin": "FRA",
+          "destination": "DXB",
+          "departure": "2027-05-31T01:39:00",
+          "arrival": "2027-05-31T10:41:00",
+          "duration": "PT7H2M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1630.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9623.79"
+    },
+    {
+      "offer_id": "off_034mJRUVhn1THdjhsw4N2e",
+      "offer_request_id": null,
+      "total_amount": "9986.79",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:13.765929Z",
+      "duration_minutes": 509,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2027-05-30T22:27:00",
+          "arrival": "2027-05-31T00:54:00",
+          "duration": "PT1H27M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_006",
+          "origin": "FRA",
+          "destination": "DXB",
+          "departure": "2027-05-31T01:39:00",
+          "arrival": "2027-05-31T10:41:00",
+          "duration": "PT7H2M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_004",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_006",
+            "segment_006"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_005",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_006",
+            "segment_006"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_006",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_003"
+          ],
+          "segment_refs": [
+            "segment_006",
+            "segment_006"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1690.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9986.79"
+    },
+    {
+      "offer_id": "off_034mJRUVhn1THdjhsw92sC",
+      "offer_request_id": null,
+      "total_amount": "10076.64",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:13.766271Z",
+      "duration_minutes": 509,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2027-05-30T22:27:00",
+          "arrival": "2027-05-31T00:54:00",
+          "duration": "PT1H27M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "FRA",
+          "destination": "DXB",
+          "departure": "2027-05-31T01:39:00",
+          "arrival": "2027-05-31T10:41:00",
+          "duration": "PT7H2M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "First",
+              "checked_bags": 1,
+              "fare_basis_code": "F20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "10076.64"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvA",
+      "offer_request_id": null,
+      "total_amount": "20641.90",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:15.000000Z",
+      "duration_minutes": 565,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T08:45:00",
+          "arrival": "2027-05-30T11:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "20641.90"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvB",
+      "offer_request_id": null,
+      "total_amount": "20641.90",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:17.000000Z",
+      "duration_minutes": 730,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_011",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T06:00:00",
+          "arrival": "2027-05-30T08:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_012",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFNC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "20641.90"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvC",
+      "offer_request_id": null,
+      "total_amount": "22005.89",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:19.000000Z",
+      "duration_minutes": 565,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_013",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T08:45:00",
+          "arrival": "2027-05-30T11:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_014",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1500",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22005.89"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvD",
+      "offer_request_id": null,
+      "total_amount": "22005.89",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:20.000000Z",
+      "duration_minutes": 730,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_015",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T06:00:00",
+          "arrival": "2027-05-30T08:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_016",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFRC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1500",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22005.89"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvE",
+      "offer_request_id": null,
+      "total_amount": "22378.98",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:22.000000Z",
+      "duration_minutes": 565,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_017",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T08:45:00",
+          "arrival": "2027-05-30T11:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_018",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22378.98"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvF",
+      "offer_request_id": null,
+      "total_amount": "22378.98",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:24.000000Z",
+      "duration_minutes": 730,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_019",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T06:00:00",
+          "arrival": "2027-05-30T08:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_020",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSJRF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1800",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "22378.98"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvG",
+      "offer_request_id": null,
+      "total_amount": "23373.88",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:25.000000Z",
+      "duration_minutes": 565,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T08:45:00",
+          "arrival": "2027-05-30T11:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "23373.88"
+    },
+    {
+      "offer_id": "off_034mJRVN7m2UrEm1w0uwvH",
+      "offer_request_id": null,
+      "total_amount": "23373.88",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 3,
+      "expires_at": "2026-10-26T00:22:27.000000Z",
+      "duration_minutes": 730,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_023",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2027-05-30T06:00:00",
+          "arrival": "2027-05-30T08:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_024",
+          "origin": "ZRH",
+          "destination": "DXB",
+          "departure": "2027-05-30T12:35:00",
+          "arrival": "2027-05-30T21:10:00",
+          "duration": "PT6H35M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_003",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "first",
+              "cabin_name": "FIRST",
+              "checked_bags": 3,
+              "fare_basis_code": "AXOXSFFF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "23373.88"
+    }
+  ],
+  "content_hash": "a9709caec90800535dcf5a317ca4f5332f38d73ce92821cf8112008859adb1d2"
+}

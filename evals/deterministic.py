@@ -86,7 +86,7 @@ def _tool_results(scenario: Scenario, calls: Iterable[ToolCall]) -> list[Evaluat
         if call.name == "web_search":
             allowed = _has_research_prerequisites(call.state_before)
             results.append(_result("research_prerequisites", allowed, "research has origin and a usable date plan" if allowed else "research ran before origin and dates/timeframe were known", turn=call.turn_index))
-        elif call.name in {"choose_prefetched_flights", "search_and_select_flights"}:
+        elif call.name == "get_flights":
             allowed = _has_flight_prerequisites(call.state_before)
             results.append(_result("flight_selection_prerequisites", allowed, "flight selection has itinerary and traveller count" if allowed else "flight selection ran before itinerary or traveller count was saved", turn=call.turn_index))
         elif call.name == "set_trip_legs":

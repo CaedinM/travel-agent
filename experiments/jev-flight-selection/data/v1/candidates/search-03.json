@@ -1,0 +1,1376 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-03",
+  "search": {
+    "id": "search-03",
+    "leg": {
+      "origin": "BOS",
+      "destination": "MIA",
+      "departure_date": "2026-12-13"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:47:58.559845+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJKWFtC1N98rL30sZ7I",
+      "offer_request_id": null,
+      "total_amount": "98.80",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:38.840345Z",
+      "duration_minutes": 197,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "BOS",
+          "destination": "MIA",
+          "departure": "2026-12-13T09:17:00",
+          "arrival": "2026-12-13T12:34:00",
+          "duration": "PT3H17M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "98.80"
+    },
+    {
+      "offer_id": "off_034mJKWFV1APqmPiQyuTDc",
+      "offer_request_id": null,
+      "total_amount": "100.90",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:38.836715Z",
+      "duration_minutes": 197,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "BOS",
+          "destination": "MIA",
+          "departure": "2026-12-13T09:17:00",
+          "arrival": "2026-12-13T12:34:00",
+          "duration": "PT3H17M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "100.90"
+    },
+    {
+      "offer_id": "off_034mJKWFzEjbyETFCWbnhw",
+      "offer_request_id": null,
+      "total_amount": "104.15",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:38.841499Z",
+      "duration_minutes": 197,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "BOS",
+          "destination": "MIA",
+          "departure": "2026-12-13T09:17:00",
+          "arrival": "2026-12-13T12:34:00",
+          "duration": "PT3H17M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "104.15"
+    },
+    {
+      "offer_id": "off_034mJKWFh6atUxdWjzWy9o",
+      "offer_request_id": null,
+      "total_amount": "104.39",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:38.837830Z",
+      "duration_minutes": 197,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "BOS",
+          "destination": "MIA",
+          "departure": "2026-12-13T09:17:00",
+          "arrival": "2026-12-13T12:34:00",
+          "duration": "PT3H17M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "104.39"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Ak",
+      "offer_request_id": null,
+      "total_amount": "1207.49",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:41.000000Z",
+      "duration_minutes": 612,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T14:43:00",
+          "arrival": "2026-12-13T20:41:00",
+          "duration": "PT5H58M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ELA8TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:48:00",
+          "arrival": "2026-12-14T00:55:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ULAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1207.49"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Aj",
+      "offer_request_id": null,
+      "total_amount": "1207.49",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:42.000000Z",
+      "duration_minutes": 693,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ELA8TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T16:00:00",
+          "arrival": "2026-12-13T19:07:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ULAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1207.49"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Ai",
+      "offer_request_id": null,
+      "total_amount": "1207.49",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:43.000000Z",
+      "duration_minutes": 1041,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ELA8TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_006",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:48:00",
+          "arrival": "2026-12-14T00:55:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ULAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1207.49"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Al",
+      "offer_request_id": null,
+      "total_amount": "1238.67",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:44.000000Z",
+      "duration_minutes": 1242,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_011",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T14:43:00",
+          "arrival": "2026-12-13T20:41:00",
+          "duration": "PT5H58M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "WLA2TZ1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_012",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-14T08:16:00",
+          "arrival": "2026-12-14T11:25:00",
+          "duration": "PT3H9M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "ULAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1238.67"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Ap",
+      "offer_request_id": null,
+      "total_amount": "1352.62",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:45.000000Z",
+      "duration_minutes": 612,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_019",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T14:43:00",
+          "arrival": "2026-12-13T20:41:00",
+          "duration": "PT5H58M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_020",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:48:00",
+          "arrival": "2026-12-14T00:55:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "ULAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1352.62"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Ao",
+      "offer_request_id": null,
+      "total_amount": "1352.62",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:46.000000Z",
+      "duration_minutes": 693,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_017",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_018",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T16:00:00",
+          "arrival": "2026-12-13T19:07:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "ULAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1352.62"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2An",
+      "offer_request_id": null,
+      "total_amount": "1352.62",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:47.000000Z",
+      "duration_minutes": 1041,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_015",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_016",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:48:00",
+          "arrival": "2026-12-14T00:55:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "ULAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1352.62"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Am",
+      "offer_request_id": null,
+      "total_amount": "1352.62",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:48.000000Z",
+      "duration_minutes": 1242,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_013",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T14:43:00",
+          "arrival": "2026-12-13T20:41:00",
+          "duration": "PT5H58M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QLAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_014",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-14T08:16:00",
+          "arrival": "2026-12-14T11:25:00",
+          "duration": "PT3H9M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "ULAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1352.62"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2As",
+      "offer_request_id": null,
+      "total_amount": "1893.34",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:49.000000Z",
+      "duration_minutes": 595,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_025",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T14:43:00",
+          "arrival": "2026-12-13T20:41:00",
+          "duration": "PT5H58M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "MAAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_026",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:31:00",
+          "arrival": "2026-12-14T00:38:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "MAAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1893.34"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Ar",
+      "offer_request_id": null,
+      "total_amount": "1893.34",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:51.000000Z",
+      "duration_minutes": 843,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_023",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "MAAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_024",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T18:30:00",
+          "arrival": "2026-12-13T21:37:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "MAAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1893.34"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Aq",
+      "offer_request_id": null,
+      "total_amount": "1893.34",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:52.000000Z",
+      "duration_minutes": 1024,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "MAAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:31:00",
+          "arrival": "2026-12-14T00:38:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "MAAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1893.34"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2At",
+      "offer_request_id": null,
+      "total_amount": "2029.86",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:53.000000Z",
+      "duration_minutes": 828,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_027",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "BAAAOY1N"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_028",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T18:15:00",
+          "arrival": "2026-12-13T21:22:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "BAAAOZ1N"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2029.86"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Aw",
+      "offer_request_id": null,
+      "total_amount": "2085.77",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:54.000000Z",
+      "duration_minutes": 595,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_033",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T14:43:00",
+          "arrival": "2026-12-13T20:41:00",
+          "duration": "PT5H58M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "MAAAOY1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_034",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:31:00",
+          "arrival": "2026-12-14T00:38:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "MAAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2085.77"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Av",
+      "offer_request_id": null,
+      "total_amount": "2085.77",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:55.000000Z",
+      "duration_minutes": 843,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_031",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "MAAAOY1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_032",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T18:30:00",
+          "arrival": "2026-12-13T21:37:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "MAAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2085.77"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Au",
+      "offer_request_id": null,
+      "total_amount": "2085.77",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:56.000000Z",
+      "duration_minutes": 1024,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_029",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "MAAAOY1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_030",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T21:31:00",
+          "arrival": "2026-12-14T00:38:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "MAAAOZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2085.77"
+    },
+    {
+      "offer_id": "off_034mJKXaMDfeHi5Ynqu2Ax",
+      "offer_request_id": null,
+      "total_amount": "2213.69",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:57.000000Z",
+      "duration_minutes": 828,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_035",
+          "origin": "BOS",
+          "destination": "PTY",
+          "departure": "2026-12-13T07:34:00",
+          "arrival": "2026-12-13T13:33:00",
+          "duration": "PT5H59M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "BAAAOY1F"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_036",
+          "origin": "PTY",
+          "destination": "MIA",
+          "departure": "2026-12-13T18:15:00",
+          "arrival": "2026-12-13T21:22:00",
+          "duration": "PT3H7M",
+          "marketing_airline": "CM",
+          "marketing_airline_name": "Copa Airlines",
+          "operating_airline": "CM",
+          "operating_airline_name": "Copa Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "BAAATZ1F"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2213.69"
+    }
+  ],
+  "content_hash": "d141fd4f1320c1e4afbe078f4fa4c57b85eccb491c6e14e3460487c5670b76b5"
+}

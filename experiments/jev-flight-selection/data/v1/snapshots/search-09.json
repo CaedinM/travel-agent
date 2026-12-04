@@ -1,0 +1,3022 @@
+{
+  "schema_version": 1,
+  "search": {
+    "id": "search-09",
+    "leg": {
+      "origin": "ORD",
+      "destination": "DEN",
+      "departure_date": "2027-03-07"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:50:02.944080+00:00",
+  "environment": "test",
+  "offer_request_id": "orq_0000BBmnkk7DjL0J97Amin",
+  "response": {
+    "id": "orq_0000BBmnkk7DjL0J97Amin",
+    "live_mode": false,
+    "offers": [
+      {
+        "id": "off_034mJNnZ25aWa1DooQPtdQ",
+        "total_amount": "78.96",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:48.150264Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT2H29M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T04:38:00",
+                "arriving_at": "2027-03-07T06:07:00",
+                "duration": "PT2H29M",
+                "marketing_carrier_flight_number": "118",
+                "operating_carrier_flight_number": "118",
+                "id": "segment_001",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AA",
+                  "name": "American Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AA",
+                  "name": "American Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNnYjxRo6kO6LtYXTs",
+        "total_amount": "79.47",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:48.147216Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT2H29M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T04:38:00",
+                "arriving_at": "2027-03-07T06:07:00",
+                "duration": "PT2H29M",
+                "marketing_carrier_flight_number": "1079",
+                "operating_carrier_flight_number": "1079",
+                "id": "segment_002",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNnYdujZHemCCO3KNs",
+        "total_amount": "80.80",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:48.146319Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT2H29M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T04:38:00",
+                "arriving_at": "2027-03-07T06:07:00",
+                "duration": "PT2H29M",
+                "marketing_carrier_flight_number": "0109",
+                "operating_carrier_flight_number": "0109",
+                "id": "segment_003",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "BA",
+                  "name": "British Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "BA",
+                  "name": "British Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNnYq0A2vq00VPBAtk",
+        "total_amount": "81.22",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:48.148207Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT2H29M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T04:38:00",
+                "arriving_at": "2027-03-07T06:07:00",
+                "duration": "PT2H29M",
+                "marketing_carrier_flight_number": "3179",
+                "operating_carrier_flight_number": "3179",
+                "id": "segment_004",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "IB",
+                  "name": "Iberia"
+                },
+                "operating_carrier": {
+                  "iata_code": "IB",
+                  "name": "Iberia"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO48",
+        "total_amount": "337.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.537222Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT9H57M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T14:54:00",
+                "arriving_at": "2027-03-07T17:19:00",
+                "duration": "PT4H25M",
+                "marketing_carrier_flight_number": "1447",
+                "operating_carrier_flight_number": "1447",
+                "id": "segment_005",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SAN",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "San Diego International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T20:29:00",
+                "arriving_at": "2027-03-07T23:51:00",
+                "duration": "PT2H22M",
+                "marketing_carrier_flight_number": "3021",
+                "operating_carrier_flight_number": "3021",
+                "id": "segment_006",
+                "origin": {
+                  "iata_code": "SAN",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "San Diego International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH2OASBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO49",
+        "total_amount": "378.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.538380Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT10H16M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T06:00:00",
+                "arriving_at": "2027-03-07T08:39:00",
+                "duration": "PT4H39M",
+                "marketing_carrier_flight_number": "0343",
+                "operating_carrier_flight_number": "0343",
+                "id": "segment_007",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T11:30:00",
+                "arriving_at": "2027-03-07T15:16:00",
+                "duration": "PT2H46M",
+                "marketing_carrier_flight_number": "0620",
+                "operating_carrier_flight_number": "0620",
+                "id": "segment_008",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4A",
+        "total_amount": "378.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.538154Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H31M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T15:09:00",
+                "arriving_at": "2027-03-07T17:51:00",
+                "duration": "PT4H42M",
+                "marketing_carrier_flight_number": "0407",
+                "operating_carrier_flight_number": "0407",
+                "id": "segment_009",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T18:50:00",
+                "arriving_at": "2027-03-07T22:40:00",
+                "duration": "PT2H50M",
+                "marketing_carrier_flight_number": "0602",
+                "operating_carrier_flight_number": "0602",
+                "id": "segment_010",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4B",
+        "total_amount": "378.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.537792Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H16M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T08:00:00",
+                "arriving_at": "2027-03-07T10:40:00",
+                "duration": "PT4H40M",
+                "marketing_carrier_flight_number": "0587",
+                "operating_carrier_flight_number": "0587",
+                "id": "segment_011",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T11:30:00",
+                "arriving_at": "2027-03-07T15:16:00",
+                "duration": "PT2H46M",
+                "marketing_carrier_flight_number": "0620",
+                "operating_carrier_flight_number": "0620",
+                "id": "segment_012",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVBN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4C",
+        "total_amount": "422.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.537418Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT9H57M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T14:54:00",
+                "arriving_at": "2027-03-07T17:19:00",
+                "duration": "PT4H25M",
+                "marketing_carrier_flight_number": "1447",
+                "operating_carrier_flight_number": "1447",
+                "id": "segment_013",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SAN",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "San Diego International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T20:29:00",
+                "arriving_at": "2027-03-07T23:51:00",
+                "duration": "PT2H22M",
+                "marketing_carrier_flight_number": "3021",
+                "operating_carrier_flight_number": "3021",
+                "id": "segment_014",
+                "origin": {
+                  "iata_code": "SAN",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "San Diego International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH2OASMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4D",
+        "total_amount": "473.21",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.539364Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT10H16M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T06:00:00",
+                "arriving_at": "2027-03-07T08:39:00",
+                "duration": "PT4H39M",
+                "marketing_carrier_flight_number": "0343",
+                "operating_carrier_flight_number": "0343",
+                "id": "segment_015",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T11:30:00",
+                "arriving_at": "2027-03-07T15:16:00",
+                "duration": "PT2H46M",
+                "marketing_carrier_flight_number": "0620",
+                "operating_carrier_flight_number": "0620",
+                "id": "segment_016",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4E",
+        "total_amount": "473.21",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.539059Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H31M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T15:09:00",
+                "arriving_at": "2027-03-07T17:51:00",
+                "duration": "PT4H42M",
+                "marketing_carrier_flight_number": "0407",
+                "operating_carrier_flight_number": "0407",
+                "id": "segment_017",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T18:50:00",
+                "arriving_at": "2027-03-07T22:40:00",
+                "duration": "PT2H50M",
+                "marketing_carrier_flight_number": "0602",
+                "operating_carrier_flight_number": "0602",
+                "id": "segment_018",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4F",
+        "total_amount": "473.21",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.538715Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H16M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T08:00:00",
+                "arriving_at": "2027-03-07T10:40:00",
+                "duration": "PT4H40M",
+                "marketing_carrier_flight_number": "0587",
+                "operating_carrier_flight_number": "0587",
+                "id": "segment_019",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T11:30:00",
+                "arriving_at": "2027-03-07T15:16:00",
+                "duration": "PT2H46M",
+                "marketing_carrier_flight_number": "0620",
+                "operating_carrier_flight_number": "0620",
+                "id": "segment_020",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVMN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4G",
+        "total_amount": "577.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.537638Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT9H57M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T14:54:00",
+                "arriving_at": "2027-03-07T17:19:00",
+                "duration": "PT4H25M",
+                "marketing_carrier_flight_number": "1447",
+                "operating_carrier_flight_number": "1447",
+                "id": "segment_021",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SAN",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "San Diego International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T20:29:00",
+                "arriving_at": "2027-03-07T23:51:00",
+                "duration": "PT2H22M",
+                "marketing_carrier_flight_number": "3021",
+                "operating_carrier_flight_number": "3021",
+                "id": "segment_022",
+                "origin": {
+                  "iata_code": "SAN",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "San Diego International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH2OASMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4H",
+        "total_amount": "633.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.540179Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT10H16M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T06:00:00",
+                "arriving_at": "2027-03-07T08:39:00",
+                "duration": "PT4H39M",
+                "marketing_carrier_flight_number": "0343",
+                "operating_carrier_flight_number": "0343",
+                "id": "segment_023",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T11:30:00",
+                "arriving_at": "2027-03-07T15:16:00",
+                "duration": "PT2H46M",
+                "marketing_carrier_flight_number": "0620",
+                "operating_carrier_flight_number": "0620",
+                "id": "segment_024",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4I",
+        "total_amount": "633.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.539857Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H31M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T15:09:00",
+                "arriving_at": "2027-03-07T17:51:00",
+                "duration": "PT4H42M",
+                "marketing_carrier_flight_number": "0407",
+                "operating_carrier_flight_number": "0407",
+                "id": "segment_025",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T18:50:00",
+                "arriving_at": "2027-03-07T22:40:00",
+                "duration": "PT2H50M",
+                "marketing_carrier_flight_number": "0602",
+                "operating_carrier_flight_number": "0602",
+                "id": "segment_026",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNpmBfWw0MR8bxUO4J",
+        "total_amount": "633.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:49.539681Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H16M",
+            "segments": [
+              {
+                "departing_at": "2027-03-07T08:00:00",
+                "arriving_at": "2027-03-07T10:40:00",
+                "duration": "PT4H40M",
+                "marketing_carrier_flight_number": "0587",
+                "operating_carrier_flight_number": "0587",
+                "id": "segment_027",
+                "origin": {
+                  "iata_code": "ORD",
+                  "time_zone": "America/Chicago",
+                  "name": "O'Hare International Airport"
+                },
+                "destination": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "QH5OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-03-07T11:30:00",
+                "arriving_at": "2027-03-07T15:16:00",
+                "duration": "PT2H46M",
+                "marketing_carrier_flight_number": "0620",
+                "operating_carrier_flight_number": "0620",
+                "id": "segment_028",
+                "origin": {
+                  "iata_code": "SEA",
+                  "time_zone": "America/Los_Angeles",
+                  "name": "Seattle-Tacoma International Airport"
+                },
+                "destination": {
+                  "iata_code": "DEN",
+                  "time_zone": "America/Denver",
+                  "name": "Denver International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AS",
+                  "name": "Alaska Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SH2OAVMR",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      }
+    ]
+  },
+  "details": {
+    "off_034mJNnZ25aWa1DooQPtdQ": {
+      "id": "off_034mJNnZ25aWa1DooQPtdQ",
+      "total_amount": "78.96",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:48.150264Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT2H29M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T04:38:00",
+              "arriving_at": "2027-03-07T06:07:00",
+              "duration": "PT2H29M",
+              "marketing_carrier_flight_number": "118",
+              "operating_carrier_flight_number": "118",
+              "id": "segment_001",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AA",
+                "name": "American Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AA",
+                "name": "American Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNnYjxRo6kO6LtYXTs": {
+      "id": "off_034mJNnYjxRo6kO6LtYXTs",
+      "total_amount": "79.47",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:48.147216Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT2H29M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T04:38:00",
+              "arriving_at": "2027-03-07T06:07:00",
+              "duration": "PT2H29M",
+              "marketing_carrier_flight_number": "1079",
+              "operating_carrier_flight_number": "1079",
+              "id": "segment_002",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_001",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_002"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    },
+    "off_034mJNnYdujZHemCCO3KNs": {
+      "id": "off_034mJNnYdujZHemCCO3KNs",
+      "total_amount": "80.80",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:48.146319Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT2H29M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T04:38:00",
+              "arriving_at": "2027-03-07T06:07:00",
+              "duration": "PT2H29M",
+              "marketing_carrier_flight_number": "0109",
+              "operating_carrier_flight_number": "0109",
+              "id": "segment_003",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "BA",
+                "name": "British Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "BA",
+                "name": "British Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_002",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_003"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    },
+    "off_034mJNnYq0A2vq00VPBAtk": {
+      "id": "off_034mJNnYq0A2vq00VPBAtk",
+      "total_amount": "81.22",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:48.148207Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT2H29M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T04:38:00",
+              "arriving_at": "2027-03-07T06:07:00",
+              "duration": "PT2H29M",
+              "marketing_carrier_flight_number": "3179",
+              "operating_carrier_flight_number": "3179",
+              "id": "segment_004",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "IB",
+                "name": "Iberia"
+              },
+              "operating_carrier": {
+                "iata_code": "IB",
+                "name": "Iberia"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO48": {
+      "id": "off_034mJNpmBfWw0MR8bxUO48",
+      "total_amount": "337.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:51.403171Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT9H57M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T14:54:00",
+              "arriving_at": "2027-03-07T17:19:00",
+              "duration": "PT4H25M",
+              "marketing_carrier_flight_number": "1447",
+              "operating_carrier_flight_number": "1447",
+              "id": "segment_005",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SAN",
+                "time_zone": "America/Los_Angeles",
+                "name": "San Diego International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T20:29:00",
+              "arriving_at": "2027-03-07T23:51:00",
+              "duration": "PT2H22M",
+              "marketing_carrier_flight_number": "3021",
+              "operating_carrier_flight_number": "3021",
+              "id": "segment_006",
+              "origin": {
+                "iata_code": "SAN",
+                "time_zone": "America/Los_Angeles",
+                "name": "San Diego International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH2OASBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4B": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4B",
+      "total_amount": "378.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:52.360609Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT8H16M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T08:00:00",
+              "arriving_at": "2027-03-07T10:40:00",
+              "duration": "PT4H40M",
+              "marketing_carrier_flight_number": "0587",
+              "operating_carrier_flight_number": "0587",
+              "id": "segment_011",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T11:30:00",
+              "arriving_at": "2027-03-07T15:16:00",
+              "duration": "PT2H46M",
+              "marketing_carrier_flight_number": "0620",
+              "operating_carrier_flight_number": "0620",
+              "id": "segment_012",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4A": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4A",
+      "total_amount": "378.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:53.313076Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT8H31M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T15:09:00",
+              "arriving_at": "2027-03-07T17:51:00",
+              "duration": "PT4H42M",
+              "marketing_carrier_flight_number": "0407",
+              "operating_carrier_flight_number": "0407",
+              "id": "segment_009",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T18:50:00",
+              "arriving_at": "2027-03-07T22:40:00",
+              "duration": "PT2H50M",
+              "marketing_carrier_flight_number": "0602",
+              "operating_carrier_flight_number": "0602",
+              "id": "segment_010",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO49": {
+      "id": "off_034mJNpmBfWw0MR8bxUO49",
+      "total_amount": "378.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:54.154197Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT10H16M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T06:00:00",
+              "arriving_at": "2027-03-07T08:39:00",
+              "duration": "PT4H39M",
+              "marketing_carrier_flight_number": "0343",
+              "operating_carrier_flight_number": "0343",
+              "id": "segment_007",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T11:30:00",
+              "arriving_at": "2027-03-07T15:16:00",
+              "duration": "PT2H46M",
+              "marketing_carrier_flight_number": "0620",
+              "operating_carrier_flight_number": "0620",
+              "id": "segment_008",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVBN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4C": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4C",
+      "total_amount": "422.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:55.060178Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT9H57M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T14:54:00",
+              "arriving_at": "2027-03-07T17:19:00",
+              "duration": "PT4H25M",
+              "marketing_carrier_flight_number": "1447",
+              "operating_carrier_flight_number": "1447",
+              "id": "segment_013",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SAN",
+                "time_zone": "America/Los_Angeles",
+                "name": "San Diego International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T20:29:00",
+              "arriving_at": "2027-03-07T23:51:00",
+              "duration": "PT2H22M",
+              "marketing_carrier_flight_number": "3021",
+              "operating_carrier_flight_number": "3021",
+              "id": "segment_014",
+              "origin": {
+                "iata_code": "SAN",
+                "time_zone": "America/Los_Angeles",
+                "name": "San Diego International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH2OASMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4F": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4F",
+      "total_amount": "473.21",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:56.436940Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT8H16M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T08:00:00",
+              "arriving_at": "2027-03-07T10:40:00",
+              "duration": "PT4H40M",
+              "marketing_carrier_flight_number": "0587",
+              "operating_carrier_flight_number": "0587",
+              "id": "segment_019",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T11:30:00",
+              "arriving_at": "2027-03-07T15:16:00",
+              "duration": "PT2H46M",
+              "marketing_carrier_flight_number": "0620",
+              "operating_carrier_flight_number": "0620",
+              "id": "segment_020",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4E": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4E",
+      "total_amount": "473.21",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:57.300445Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT8H31M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T15:09:00",
+              "arriving_at": "2027-03-07T17:51:00",
+              "duration": "PT4H42M",
+              "marketing_carrier_flight_number": "0407",
+              "operating_carrier_flight_number": "0407",
+              "id": "segment_017",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T18:50:00",
+              "arriving_at": "2027-03-07T22:40:00",
+              "duration": "PT2H50M",
+              "marketing_carrier_flight_number": "0602",
+              "operating_carrier_flight_number": "0602",
+              "id": "segment_018",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4D": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4D",
+      "total_amount": "473.21",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:58.161745Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT10H16M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T06:00:00",
+              "arriving_at": "2027-03-07T08:39:00",
+              "duration": "PT4H39M",
+              "marketing_carrier_flight_number": "0343",
+              "operating_carrier_flight_number": "0343",
+              "id": "segment_015",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T11:30:00",
+              "arriving_at": "2027-03-07T15:16:00",
+              "duration": "PT2H46M",
+              "marketing_carrier_flight_number": "0620",
+              "operating_carrier_flight_number": "0620",
+              "id": "segment_016",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVMN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4G": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4G",
+      "total_amount": "577.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:59.307521Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT9H57M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T14:54:00",
+              "arriving_at": "2027-03-07T17:19:00",
+              "duration": "PT4H25M",
+              "marketing_carrier_flight_number": "1447",
+              "operating_carrier_flight_number": "1447",
+              "id": "segment_021",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SAN",
+                "time_zone": "America/Los_Angeles",
+                "name": "San Diego International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T20:29:00",
+              "arriving_at": "2027-03-07T23:51:00",
+              "duration": "PT2H22M",
+              "marketing_carrier_flight_number": "3021",
+              "operating_carrier_flight_number": "3021",
+              "id": "segment_022",
+              "origin": {
+                "iata_code": "SAN",
+                "time_zone": "America/Los_Angeles",
+                "name": "San Diego International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH2OASMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4J": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4J",
+      "total_amount": "633.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:50:00.641344Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT8H16M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T08:00:00",
+              "arriving_at": "2027-03-07T10:40:00",
+              "duration": "PT4H40M",
+              "marketing_carrier_flight_number": "0587",
+              "operating_carrier_flight_number": "0587",
+              "id": "segment_027",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T11:30:00",
+              "arriving_at": "2027-03-07T15:16:00",
+              "duration": "PT2H46M",
+              "marketing_carrier_flight_number": "0620",
+              "operating_carrier_flight_number": "0620",
+              "id": "segment_028",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4I": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4I",
+      "total_amount": "633.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:50:01.873163Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT8H31M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T15:09:00",
+              "arriving_at": "2027-03-07T17:51:00",
+              "duration": "PT4H42M",
+              "marketing_carrier_flight_number": "0407",
+              "operating_carrier_flight_number": "0407",
+              "id": "segment_025",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T18:50:00",
+              "arriving_at": "2027-03-07T22:40:00",
+              "duration": "PT2H50M",
+              "marketing_carrier_flight_number": "0602",
+              "operating_carrier_flight_number": "0602",
+              "id": "segment_026",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNpmBfWw0MR8bxUO4H": {
+      "id": "off_034mJNpmBfWw0MR8bxUO4H",
+      "total_amount": "633.20",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:50:02.822278Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT10H16M",
+          "segments": [
+            {
+              "departing_at": "2027-03-07T06:00:00",
+              "arriving_at": "2027-03-07T08:39:00",
+              "duration": "PT4H39M",
+              "marketing_carrier_flight_number": "0343",
+              "operating_carrier_flight_number": "0343",
+              "id": "segment_023",
+              "origin": {
+                "iata_code": "ORD",
+                "time_zone": "America/Chicago",
+                "name": "O'Hare International Airport"
+              },
+              "destination": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "QH5OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-03-07T11:30:00",
+              "arriving_at": "2027-03-07T15:16:00",
+              "duration": "PT2H46M",
+              "marketing_carrier_flight_number": "0620",
+              "operating_carrier_flight_number": "0620",
+              "id": "segment_024",
+              "origin": {
+                "iata_code": "SEA",
+                "time_zone": "America/Los_Angeles",
+                "name": "Seattle-Tacoma International Airport"
+              },
+              "destination": {
+                "iata_code": "DEN",
+                "time_zone": "America/Denver",
+                "name": "Denver International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AS",
+                "name": "Alaska Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SH2OAVMR",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 0
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    }
+  },
+  "detail_errors": {},
+  "selected_offer_ids": [
+    "off_034mJNnZ25aWa1DooQPtdQ",
+    "off_034mJNnYjxRo6kO6LtYXTs",
+    "off_034mJNnYdujZHemCCO3KNs",
+    "off_034mJNnYq0A2vq00VPBAtk",
+    "off_034mJNpmBfWw0MR8bxUO48",
+    "off_034mJNpmBfWw0MR8bxUO4B",
+    "off_034mJNpmBfWw0MR8bxUO4A",
+    "off_034mJNpmBfWw0MR8bxUO49",
+    "off_034mJNpmBfWw0MR8bxUO4C",
+    "off_034mJNpmBfWw0MR8bxUO4F",
+    "off_034mJNpmBfWw0MR8bxUO4E",
+    "off_034mJNpmBfWw0MR8bxUO4D",
+    "off_034mJNpmBfWw0MR8bxUO4G",
+    "off_034mJNpmBfWw0MR8bxUO4J",
+    "off_034mJNpmBfWw0MR8bxUO4I",
+    "off_034mJNpmBfWw0MR8bxUO4H"
+  ]
+}

@@ -1,0 +1,1496 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-06",
+  "search": {
+    "id": "search-06",
+    "leg": {
+      "origin": "AMS",
+      "destination": "BCN",
+      "departure_date": "2027-01-24"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:49:19.767131+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJMQL1fm0e2dSxFnyQy",
+      "offer_request_id": null,
+      "total_amount": "71.66",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:53.943510Z",
+      "duration_minutes": 134,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "AMS",
+          "destination": "BCN",
+          "departure": "2027-01-24T17:48:00",
+          "arrival": "2027-01-24T20:02:00",
+          "duration": "PT2H14M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "71.66"
+    },
+    {
+      "offer_id": "off_034mJMQL1fm0e2dSxFtCMa",
+      "offer_request_id": null,
+      "total_amount": "74.02",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:53.944296Z",
+      "duration_minutes": 134,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "AMS",
+          "destination": "BCN",
+          "departure": "2027-01-24T17:48:00",
+          "arrival": "2027-01-24T20:02:00",
+          "duration": "PT2H14M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "74.02"
+    },
+    {
+      "offer_id": "off_034mJMQL1fm0e2dSxFuIYi",
+      "offer_request_id": null,
+      "total_amount": "74.14",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:53.944490Z",
+      "duration_minutes": 134,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "AMS",
+          "destination": "BCN",
+          "departure": "2027-01-24T17:48:00",
+          "arrival": "2027-01-24T20:02:00",
+          "duration": "PT2H14M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "74.14"
+    },
+    {
+      "offer_id": "off_034mJMQg57tedah65FxiO8",
+      "offer_request_id": null,
+      "total_amount": "75.94",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:48:59.077109Z",
+      "duration_minutes": 135,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "AMS",
+          "destination": "BCN",
+          "departure": "2027-01-24T11:45:00",
+          "arrival": "2027-01-24T14:00:00",
+          "duration": "PT2H15M",
+          "marketing_airline": "HV",
+          "marketing_airline_name": "Transavia Holland",
+          "operating_airline": "HV",
+          "operating_airline_name": "Transavia Holland",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "ABAHV"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_003",
+          "total_amount": "28.01",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": null,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "carry_on"
+          }
+        },
+        {
+          "service_ref": "service_004",
+          "total_amount": "35.85",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 15,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_005",
+          "total_amount": "41.46",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 20,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_006",
+          "total_amount": "43.70",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 25,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_007",
+          "total_amount": "67.14",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 30,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_008",
+          "total_amount": "75.08",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 40,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_009",
+          "total_amount": "101.98",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 50,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "75.94"
+    },
+    {
+      "offer_id": "off_034mJMQzs0kBuxnxDdXujo",
+      "offer_request_id": null,
+      "total_amount": "90.66",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:04:00.740592Z",
+      "duration_minutes": 139,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "AMS",
+          "destination": "BCN",
+          "departure": "2027-01-24T21:40:00",
+          "arrival": "2027-01-24T23:59:00",
+          "duration": "PT2H19M",
+          "marketing_airline": "VY",
+          "marketing_airline_name": "Vueling",
+          "operating_airline": "VY",
+          "operating_airline_name": "Vueling",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "DBALCVY"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "90.66"
+    },
+    {
+      "offer_id": "off_034mJMQzs0kBuxnxDdXujt",
+      "offer_request_id": null,
+      "total_amount": "90.66",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:04:01.788508Z",
+      "duration_minutes": 140,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_010",
+          "origin": "AMS",
+          "destination": "BCN",
+          "departure": "2027-01-24T07:00:00",
+          "arrival": "2027-01-24T09:20:00",
+          "duration": "PT2H20M",
+          "marketing_airline": "VY",
+          "marketing_airline_name": "Vueling",
+          "operating_airline": "VY",
+          "operating_airline_name": "Vueling",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "DBALCVY"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "90.66"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68TB",
+      "offer_request_id": null,
+      "total_amount": "151.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:02.730473Z",
+      "duration_minutes": 320,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_014",
+          "origin": "AMS",
+          "destination": "CPH",
+          "departure": "2027-01-24T14:40:00",
+          "arrival": "2027-01-24T16:00:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "D8",
+          "marketing_airline_name": "Norwegian Air Sweden",
+          "operating_airline": "D8",
+          "operating_airline_name": "Norwegian Air Sweden",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QCALF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_015",
+          "origin": "CPH",
+          "destination": "BCN",
+          "departure": "2027-01-24T17:10:00",
+          "arrival": "2027-01-24T20:00:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "D8",
+          "marketing_airline_name": "Norwegian Air Sweden",
+          "operating_airline": "D8",
+          "operating_airline_name": "Norwegian Air Sweden",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QLCALF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "151.00"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68TC",
+      "offer_request_id": null,
+      "total_amount": "181.06",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:03.000000Z",
+      "duration_minutes": 320,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_017",
+          "origin": "AMS",
+          "destination": "FCO",
+          "departure": "2027-01-24T17:55:00",
+          "arrival": "2027-01-24T20:10:00",
+          "duration": "PT2H15M",
+          "marketing_airline": "AZ",
+          "marketing_airline_name": "ITA",
+          "operating_airline": "AZ",
+          "operating_airline_name": "ITA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "K07LGTU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_018",
+          "origin": "FCO",
+          "destination": "BCN",
+          "departure": "2027-01-24T21:25:00",
+          "arrival": "2027-01-24T23:15:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "AZ",
+          "marketing_airline_name": "ITA",
+          "operating_airline": "AZ",
+          "operating_airline_name": "ITA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "K07LGTU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "100",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "180.93"
+    },
+    {
+      "offer_id": "off_034mJMSSinl1vJc4AGtFa4",
+      "offer_request_id": null,
+      "total_amount": "192.99",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:54.000000Z",
+      "duration_minutes": 425,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "AMS",
+          "destination": "ZRH",
+          "departure": "2027-01-24T07:00:00",
+          "arrival": "2027-01-24T08:25:00",
+          "duration": "PT1H25M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "K01NHBU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "ZRH",
+          "destination": "BCN",
+          "departure": "2027-01-24T12:20:00",
+          "arrival": "2027-01-24T14:05:00",
+          "duration": "PT1H45M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "K01NHBU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "error",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68TE",
+      "offer_request_id": null,
+      "total_amount": "222.52",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:05.000000Z",
+      "duration_minutes": 320,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_026",
+          "origin": "AMS",
+          "destination": "FCO",
+          "departure": "2027-01-24T17:55:00",
+          "arrival": "2027-01-24T20:10:00",
+          "duration": "PT2H15M",
+          "marketing_airline": "AZ",
+          "marketing_airline_name": "ITA",
+          "operating_airline": "AZ",
+          "operating_airline_name": "ITA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "K07CLSE9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_027",
+          "origin": "FCO",
+          "destination": "BCN",
+          "departure": "2027-01-24T21:25:00",
+          "arrival": "2027-01-24T23:15:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "AZ",
+          "marketing_airline_name": "ITA",
+          "operating_airline": "AZ",
+          "operating_airline_name": "ITA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "K07CLSE9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "80",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "222.40"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68TJ",
+      "offer_request_id": null,
+      "total_amount": "224.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:08.119980Z",
+      "duration_minutes": 400,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_036",
+          "origin": "AMS",
+          "destination": "LIS",
+          "departure": "2027-01-24T13:40:00",
+          "arrival": "2027-01-24T15:50:00",
+          "duration": "PT3H10M",
+          "marketing_airline": "TP",
+          "marketing_airline_name": "TAP Air Portugal",
+          "operating_airline": "TP",
+          "operating_airline_name": "TAP Air Portugal",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "UF0DSC00"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_037",
+          "origin": "LIS",
+          "destination": "BCN",
+          "departure": "2027-01-24T17:25:00",
+          "arrival": "2027-01-24T20:20:00",
+          "duration": "PT1H55M",
+          "marketing_airline": "TP",
+          "marketing_airline_name": "TAP Air Portugal",
+          "operating_airline": "TP",
+          "operating_airline_name": "TAP Air Portugal",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "UF0DSC00"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "224.00"
+    },
+    {
+      "offer_id": "off_034mJMSSinl1vJc4AGtFa6",
+      "offer_request_id": null,
+      "total_amount": "233.75",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:08.000000Z",
+      "duration_minutes": 420,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_038",
+          "origin": "AMS",
+          "destination": "MUC",
+          "departure": "2027-01-24T08:55:00",
+          "arrival": "2027-01-24T10:20:00",
+          "duration": "PT1H25M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "KETLGTU0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_039",
+          "origin": "MUC",
+          "destination": "FCO",
+          "departure": "2027-01-24T11:45:00",
+          "arrival": "2027-01-24T13:15:00",
+          "duration": "PT1H30M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "KETLGTU0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_040",
+          "origin": "FCO",
+          "destination": "BCN",
+          "departure": "2027-01-24T14:05:00",
+          "arrival": "2027-01-24T15:55:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "AZ",
+          "marketing_airline_name": "ITA",
+          "operating_airline": "AZ",
+          "operating_airline_name": "ITA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "LEULGTX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_010",
+          "total_amount": "38.78",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_038",
+            "segment_039",
+            "segment_040"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "233.94"
+    },
+    {
+      "offer_id": "off_034mJMSSinl1vJc4AGtFa8",
+      "offer_request_id": null,
+      "total_amount": "252.60",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:09.000000Z",
+      "duration_minutes": 320,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_055",
+          "origin": "AMS",
+          "destination": "MUC",
+          "departure": "2027-01-24T17:45:00",
+          "arrival": "2027-01-24T19:10:00",
+          "duration": "PT1H25M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "TETNHBU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_056",
+          "origin": "MUC",
+          "destination": "BCN",
+          "departure": "2027-01-24T20:55:00",
+          "arrival": "2027-01-24T23:05:00",
+          "duration": "PT2H10M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "TETNHBU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_011",
+          "total_amount": "38.78",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_055",
+            "segment_056"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "252.52"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68TQ",
+      "offer_request_id": null,
+      "total_amount": "255.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:12.022326Z",
+      "duration_minutes": 455,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_059",
+          "origin": "AMS",
+          "destination": "ATH",
+          "departure": "2027-01-24T14:10:00",
+          "arrival": "2027-01-24T18:20:00",
+          "duration": "PT3H10M",
+          "marketing_airline": "GQ",
+          "marketing_airline_name": "Sky Express",
+          "operating_airline": "GQ",
+          "operating_airline_name": "Sky Express",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VILJOW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_060",
+          "origin": "ATH",
+          "destination": "BCN",
+          "departure": "2027-01-24T19:30:00",
+          "arrival": "2027-01-24T21:45:00",
+          "duration": "PT3H15M",
+          "marketing_airline": "GQ",
+          "marketing_airline_name": "Sky Express",
+          "operating_airline": "GQ",
+          "operating_airline_name": "Sky Express",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "VILJOW"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "255.00"
+    },
+    {
+      "offer_id": "off_034mJMSSinl1vJc4AGtFaB",
+      "offer_request_id": null,
+      "total_amount": "260.23",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:12.000000Z",
+      "duration_minutes": 790,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_063",
+          "origin": "AMS",
+          "destination": "VIE",
+          "departure": "2027-01-24T20:00:00",
+          "arrival": "2027-01-24T21:50:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "TETNHBU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_064",
+          "origin": "VIE",
+          "destination": "BCN",
+          "departure": "2027-01-25T06:50:00",
+          "arrival": "2027-01-25T09:10:00",
+          "duration": "PT2H20M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "TETNHBU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_012",
+          "total_amount": "38.78",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_063",
+            "segment_064"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "260.61"
+    },
+    {
+      "offer_id": "off_034mJMSSinl1vJc4AGtFaF",
+      "offer_request_id": null,
+      "total_amount": "262.23",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:13.000000Z",
+      "duration_minutes": 465,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_071",
+          "origin": "AMS",
+          "destination": "FRA",
+          "departure": "2027-01-24T08:45:00",
+          "arrival": "2027-01-24T09:50:00",
+          "duration": "PT1H5M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "TETNHBU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_072",
+          "origin": "FRA",
+          "destination": "BCN",
+          "departure": "2027-01-24T14:30:00",
+          "arrival": "2027-01-24T16:30:00",
+          "duration": "PT2H",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "TETNHBU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_013",
+          "total_amount": "38.78",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_071",
+            "segment_072"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "262.15"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68TR",
+      "offer_request_id": null,
+      "total_amount": "282.70",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:15.852446Z",
+      "duration_minutes": 470,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_094",
+          "origin": "AMS",
+          "destination": "CPH",
+          "departure": "2027-01-24T10:30:00",
+          "arrival": "2027-01-24T11:50:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "SK",
+          "marketing_airline_name": "SAS",
+          "operating_airline": "SK",
+          "operating_airline_name": "SAS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "TEOES"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_095",
+          "origin": "CPH",
+          "destination": "BCN",
+          "departure": "2027-01-24T15:30:00",
+          "arrival": "2027-01-24T18:20:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "SK",
+          "marketing_airline_name": "SAS",
+          "operating_airline": "SK",
+          "operating_airline_name": "SAS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "TEOES"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "282.70"
+    },
+    {
+      "offer_id": "off_034mJMSSinl1vJc4AGtFad",
+      "offer_request_id": null,
+      "total_amount": "308.63",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:16.000000Z",
+      "duration_minutes": 420,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_139",
+          "origin": "AMS",
+          "destination": "MUC",
+          "departure": "2027-01-24T08:55:00",
+          "arrival": "2027-01-24T10:20:00",
+          "duration": "PT1H25M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "KETCLSE0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_140",
+          "origin": "MUC",
+          "destination": "FCO",
+          "departure": "2027-01-24T11:45:00",
+          "arrival": "2027-01-24T13:15:00",
+          "duration": "PT1H30M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "KETCLSE0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_141",
+          "origin": "FCO",
+          "destination": "BCN",
+          "departure": "2027-01-24T14:05:00",
+          "arrival": "2027-01-24T15:55:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "AZ",
+          "marketing_airline_name": "ITA",
+          "operating_airline": "AZ",
+          "operating_airline_name": "ITA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "LEUCLSP0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "160",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "309.04"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68Tc",
+      "offer_request_id": null,
+      "total_amount": "353.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:18.418435Z",
+      "duration_minutes": 320,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_211",
+          "origin": "AMS",
+          "destination": "CPH",
+          "departure": "2027-01-24T14:40:00",
+          "arrival": "2027-01-24T16:00:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "D8",
+          "marketing_airline_name": "Norwegian Air Sweden",
+          "operating_airline": "D8",
+          "operating_airline_name": "Norwegian Air Sweden",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "ABX"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_212",
+          "origin": "CPH",
+          "destination": "BCN",
+          "departure": "2027-01-24T17:10:00",
+          "arrival": "2027-01-24T20:00:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "D8",
+          "marketing_airline_name": "Norwegian Air Sweden",
+          "operating_airline": "D8",
+          "operating_airline_name": "Norwegian Air Sweden",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "ALBX"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "353.00"
+    },
+    {
+      "offer_id": "off_034mJMVPCjUcWk7XHc68U8",
+      "offer_request_id": null,
+      "total_amount": "666.60",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:19.648702Z",
+      "duration_minutes": 745,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_307",
+          "origin": "AMS",
+          "destination": "IST",
+          "departure": "2027-01-24T22:30:00",
+          "arrival": "2027-01-25T03:50:00",
+          "duration": "PT3H20M",
+          "marketing_airline": "TK",
+          "marketing_airline_name": "Turkish Airlines",
+          "operating_airline": "TK",
+          "operating_airline_name": "Turkish Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "QYFLR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_308",
+          "origin": "IST",
+          "destination": "BCN",
+          "departure": "2027-01-25T09:10:00",
+          "arrival": "2027-01-25T10:55:00",
+          "duration": "PT3H45M",
+          "marketing_airline": "TK",
+          "marketing_airline_name": "Turkish Airlines",
+          "operating_airline": "TK",
+          "operating_airline_name": "Turkish Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "LLTFLR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "666.60"
+    }
+  ],
+  "content_hash": "438271fdb8dc6e3e0b9f1335ce80ce46e8a0ed9fcd40c4aea00549c24b79a61a"
+}

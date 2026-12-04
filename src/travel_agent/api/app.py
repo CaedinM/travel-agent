@@ -4,6 +4,7 @@ import asyncio
 import logging
 import os
 import uuid
+from types import SimpleNamespace
 from contextlib import asynccontextmanager
 
 import redis.asyncio as redis
@@ -22,9 +23,10 @@ from travel_agent.api.health import router as health_router
 from travel_agent.api.security import client_ip, content_security_policy
 from travel_agent.api.webhooks import handle_clerk_webhook
 from travel_agent.core.models import BestOffer, FlightPipelineMetric, FlightSearchPreferences
-from travel_agent.core.models import HotelOption, Leg
+from travel_agent.core.models import FlightOffer, HotelOption, Leg
 from travel_agent.core.responses import DestinationSuggestion, PlannerResponse
 from travel_agent.core.state import INITIAL_TRIP_PHASE, TripPhase, TripSnapshot
+from travel_agent.core.workflow import legs_ready_for_flight_selection
 from travel_agent.core.token_limits import (
     CHAT_TOKEN_RESERVATION,
     FLIGHT_SELECTION_TOKENS_PER_LEG,
@@ -46,7 +48,8 @@ from travel_agent.infrastructure.database import (
 )
 from travel_agent.infrastructure.resources import open_resources, validate_chat_message_length
 from travel_agent.infrastructure.phoenix import configure_runtime_tracing, runtime_chat_turn
-from travel_agent.tools.trip import select_from_prefetched_requests
+from travel_agent.tools.trip import get_flights
+from travel_agent.flights.background import FlightSearchTasks, collect_selection_measurements
 
 load_dotenv()
 redis_url = os.environ["REDIS_URL"]
@@ -88,11 +91,11 @@ class ResumeTripResponse(BaseModel):
 
 
 class FlightSelectionRequest(BaseModel):
-    """Preferences submitted after the flight-search prefetch has begun."""
+    """Typed and natural-language preferences submitted for flight selection."""
 
     preferences: FlightSearchPreferences = Field(
         default_factory=FlightSearchPreferences,
-        description="Structured preferences using Duffel's filter vocabulary.",
+        description="Typed flight constraints and natural-language requirements.",
     )
 
 
@@ -139,7 +142,7 @@ class FlightOfferCardResponse(BaseModel):
 
 
 class FlightMetricsResponse(BaseModel):
-    """Persisted per-leg measurements for the bounded flight-selection workflow."""
+    """Recent runtime measurements; these are not checkpointed trip facts."""
 
     thread_id: str
     metrics: list[FlightPipelineMetric] = Field(default_factory=list)
@@ -229,6 +232,41 @@ async def save_current_trip_state(request: Request, clerk_user_id: str, trip_id:
         raise HTTPException(status_code=404, detail="Trip not found")
 
 
+def _start_background_flights(request: Request, user_id: str, trip_id: str, config: dict, state: dict) -> None:
+    """Schedule searches and safely publish results without touching selected flights."""
+    resources = request.app.state.resources
+    coordinator = resources.flight_searches
+    key = config["configurable"]["thread_id"]
+    legs = [Leg.model_validate(leg) for leg in state.get("legs", [])]
+    travelers = state.get("travelers")
+    if not legs or not isinstance(travelers, int) or travelers < 1 or resources.duffel_client is None:
+        coordinator.forget(key)
+        return
+    preferences = FlightSearchPreferences.model_validate(state.get("flight_preferences") or {})
+
+    async def publish(signature: tuple, results: list[Leg | Exception]) -> None:
+        async with coordinator.lock(key):
+            if not coordinator.is_current(key, search_task):
+                return
+            snapshot = await request.app.state.agent.aget_state(config)
+            current = dict(snapshot.values or {})
+            current_legs = [Leg.model_validate(leg) for leg in current.get("legs", [])]
+            current_preferences = FlightSearchPreferences.model_validate(current.get("flight_preferences") or {})
+            if coordinator.signature(current_legs, current.get("travelers"), current_preferences) != signature:
+                return
+            merged = [leg.model_copy(update={
+                "flight_options": result.flight_options,
+                "flight_search_parameters": result.flight_search_parameters,
+            }) if isinstance(result, Leg) else leg for leg, result in zip(current_legs, results)]
+            await request.app.state.agent.aupdate_state(config, {"legs": merged})
+            await save_current_trip_state(request, user_id, trip_id, {**current, "legs": merged})
+
+    search_task = coordinator.start(
+        key, legs=legs, client=resources.duffel_client, travelers=travelers,
+        preferences=preferences, publish=publish,
+    )
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Open shared service connections once and close them at shutdown."""
@@ -240,6 +278,7 @@ async def lifespan(app: FastAPI):
         serde = JsonPlusSerializer(
             allowed_msgpack_modules=[
                 Leg,
+                FlightOffer,
                 BestOffer,
                 FlightSearchPreferences,
                 HotelOption,
@@ -322,31 +361,6 @@ def _reported_token_count(value: object) -> int:
     )
 
 
-def _token_usage_from_result(
-    result: dict, previous_message_count: int, previous_metric_count: int
-) -> int:
-    """Count only model calls made by the current request, not prior chat history."""
-    messages = list(result.get("messages") or [])
-    metrics = list(result.get("flight_pipeline_metrics") or [])
-    message_tokens = sum(
-        _reported_token_count(message) for message in messages[previous_message_count:]
-    )
-    metric_tokens = sum(
-        _reported_token_count(
-            {
-                "input_tokens": getattr(metric, "input_tokens", None)
-                if not isinstance(metric, dict)
-                else metric.get("input_tokens"),
-                "output_tokens": getattr(metric, "output_tokens", None)
-                if not isinstance(metric, dict)
-                else metric.get("output_tokens"),
-            }
-        )
-        for metric in metrics[previous_metric_count:]
-    )
-    return message_tokens + metric_tokens
-
-
 async def reserve_token_budget(clerk_user_id: str, reservation_tokens: int):
     """Hold monthly token budget before work that can invoke an OpenAI model."""
     reservation = await asyncio.to_thread(
@@ -421,10 +435,11 @@ async def resume_trip(
     state = await asyncio.to_thread(load_trip_state, user_id, trip_id)
     if state is None:
         raise HTTPException(status_code=404, detail="Trip not found")
-    await request.app.state.agent.aupdate_state(
-        {"configurable": {"thread_id": f"{user_id}:{thread_id}"}},
-        persisted_trip_state(state),
-    )
+    config = {"configurable": {"thread_id": f"{user_id}:{thread_id}"}}
+    # Keep nested Pydantic models intact for tools that read the graph state.
+    restored_state = dict(TripSnapshot.model_validate(state))
+    await request.app.state.agent.aupdate_state(config, restored_state)
+    _start_background_flights(request, user_id, trip_id, config, restored_state)
     return ResumeTripResponse(trip_id=trip_id, thread_id=thread_id)
 
 
@@ -467,7 +482,7 @@ async def get_flight_metrics(
         raise HTTPException(status_code=404, detail="Trip not found")
     return FlightMetricsResponse(
         thread_id=thread_id,
-        metrics=list(state.get("flight_pipeline_metrics") or []),
+        metrics=request.app.state.resources.flight_searches.metrics.get(config["configurable"]["thread_id"], []),
     )
 
 
@@ -482,103 +497,53 @@ async def select_flights_from_preferences(
     request: Request,
     user_id: str = Depends(current_user_id),
 ) -> ChatResponse:
-    """Finish a prefetched flight search without a preliminary chat-model turn."""
+    """Use the shared get_flights workflow without a preliminary chat-model turn."""
     trip_id = await asyncio.to_thread(trip_for_thread, user_id, thread_id)
     if trip_id is None:
         raise HTTPException(status_code=404, detail="Trip not found")
     config = {"configurable": {"thread_id": f"{user_id}:{thread_id}"}}
-    snapshot = await request.app.state.agent.aget_state(config)
-    state = dict(snapshot.values or {})
-    if not state:
-        raise HTTPException(status_code=404, detail="Trip not found")
-    if state.get("phase") != TripPhase.FLIGHTS:
-        raise HTTPException(status_code=409, detail="Flight preferences can only be submitted in the flights phase.")
-    if request.app.state.resources.pipeline != "deterministic":
-        raise HTTPException(status_code=503, detail="Flight selection is unavailable.")
-    legs = list(state.get("legs") or [])
-    travelers = state.get("travelers")
-    client = request.app.state.resources.duffel_client
-    selector_model = request.app.state.resources.flight_selector_model
-    if not legs or not isinstance(travelers, int) or travelers < 1:
-        raise HTTPException(status_code=409, detail="The itinerary and traveler count must be saved before searching flights.")
-    if not isinstance(client, DuffelClient) or selector_model is None:
-        raise HTTPException(status_code=503, detail="Flight-search services are unavailable.")
-
-    cache = request.app.state.resources.flight_prefetch
-    preferences = payload.preferences
-    cached = await cache.take(
-        config["configurable"]["thread_id"],
-        legs=legs,
-        travelers=travelers,
-        preferences=preferences,
-    )
-    if cached is None:
-        cache.start(
-            config["configurable"]["thread_id"],
-            client=client,
-            legs=legs,
-            travelers=travelers,
-            preferences=preferences,
-        )
-        cached = await cache.take(
-            config["configurable"]["thread_id"],
-            legs=legs,
-            travelers=travelers,
-            preferences=preferences,
-        )
-    if cached is None:  # Defensive: start always creates an entry for valid uncovered legs.
-        raise HTTPException(status_code=500, detail="Could not start the flight search.")
-
-    token_reservation = await reserve_token_budget(
-        user_id, len(legs) * FLIGHT_SELECTION_TOKENS_PER_LEG
-    )
-    metrics: list[FlightPipelineMetric] = []
-    try:
-        selected_legs, metrics, notes = await select_from_prefetched_requests(
-            client=client, selector_model=selector_model, legs=legs, travelers=travelers,
-            preferences=preferences, requests=cached, include_selected=True,
-        )
-    finally:
-        actual_tokens = sum(
-            _reported_token_count(
-                {
-                    "input_tokens": metric.input_tokens,
-                    "output_tokens": metric.output_tokens,
-                }
+    async with request.app.state.resources.flight_searches.lock(config["configurable"]["thread_id"]):
+        snapshot = await request.app.state.agent.aget_state(config)
+        state = dict(snapshot.values or {})
+        if not state:
+            raise HTTPException(status_code=404, detail="Trip not found")
+        if state.get("phase") != TripPhase.FLIGHTS:
+            raise HTTPException(status_code=409, detail="Flight preferences can only be submitted in the flights phase.")
+        resources = request.app.state.resources
+        if not state.get("legs") or not state.get("travelers"):
+            raise HTTPException(status_code=409, detail="Save the itinerary and traveler count before searching flights.")
+        if resources.duffel_client is None or resources.flight_selector_model is None:
+            raise HTTPException(status_code=503, detail="Flight-search services are unavailable.")
+        preferences = payload.preferences
+        if not legs_ready_for_flight_selection(state["legs"]):
+            raise HTTPException(
+                status_code=409,
+                detail="Ask whether nonstop is preferred and save prefer_nonstop on every leg before selecting flights.",
             )
-            for metric in metrics
+        token_reservation = await reserve_token_budget(
+            user_id, len(state["legs"]) * FLIGHT_SELECTION_TOKENS_PER_LEG,
         )
-        await settle_token_budget(user_id, token_reservation, actual_tokens)
-    await request.app.state.agent.aupdate_state(
-        config,
-        {
-            "legs": selected_legs,
-            "flight_preferences": preferences,
-            "flights_confirmed": False,
-            "flight_pipeline_metrics": [
-                *(state.get("flight_pipeline_metrics") or []), *metrics
-            ][-100:],
-        },
-    )
-    updated_snapshot = await request.app.state.agent.aget_state(config)
-    await save_current_trip_state(
-        request, user_id, str(trip_id), dict(updated_snapshot.values or {})
-    )
-    selected_lines = []
-    for index, leg in enumerate(selected_legs):
-        if leg.offer is not None:
-            selected_lines.append(
-                f"[{index}] {leg.origin} → {leg.destination}: "
-                f"{leg.offer.price} {leg.offer.currency} ({leg.offer.offer_id})"
-            )
-    summary = "Selected flights:\n" + "\n".join(selected_lines)
-    if notes:
-        summary += " Some legs could not be selected: " + "; ".join(notes)
-    else:
-        summary += " Review the recommendations and tell me if you want changes or would like to confirm them."
-    summary += "\n\nApplied flight filters: " + preferences.applied_filter_summary()
-    summary += "\nYou can revise any of these filters if they do not match your intent."
-    return ChatResponse(response=summary, thread_id=thread_id, trip_id=str(trip_id))
+        with collect_selection_measurements() as measurements:
+            try:
+                runtime = SimpleNamespace(
+                    state=state, context=resources, tool_call_id=str(uuid.uuid4()),
+                    config={"configurable": {**config["configurable"], "trip_id": str(trip_id)}},
+                )
+                command = await get_flights.coroutine(runtime, flight_preferences=preferences)
+                if isinstance(command, str):
+                    raise HTTPException(status_code=409, detail=command)
+                await request.app.state.agent.aupdate_state(config, command.update)
+                updated_snapshot = await request.app.state.agent.aget_state(config)
+                await save_current_trip_state(request, user_id, str(trip_id), dict(updated_snapshot.values or {}))
+            finally:
+                resources.flight_searches.metrics[config["configurable"]["thread_id"]] = measurements.metrics
+                await settle_token_budget(user_id, token_reservation, sum(
+                    (metric.input_tokens or 0) + (metric.output_tokens or 0)
+                    for metric in measurements.metrics
+                ))
+        return ChatResponse(
+            response=command.update["messages"][0].content, thread_id=thread_id, trip_id=str(trip_id),
+        )
 
 
 @app.post("/chat", response_model=ChatResponse, dependencies=[Depends(rate_limit)])
@@ -624,61 +589,49 @@ async def chat(
 
     # The browser only sees the opaque UUID. Prefixing the persisted key with the
     # Clerk user ID prevents a guessed UUID from reading another user's trip.
-    config = {"configurable": {"thread_id": f"{user_id}:{thread_id}"}}
-    previous_snapshot = await request.app.state.agent.aget_state(config)
-    previous_state = dict(previous_snapshot.values or {})
-    previous_message_count = len(previous_state.get("messages") or [])
-    previous_metric_count = len(previous_state.get("flight_pipeline_metrics") or [])
-    agent_input = {"messages": [HumanMessage(content=message)]}
-    if restored_state is not None:
-        # A new chat receives planning facts but never historical chat messages.
-        agent_input.update(persisted_trip_state(restored_state))
-    elif is_new_thread:
-        agent_input["phase"] = INITIAL_TRIP_PHASE
+    config = {"configurable": {"thread_id": f"{user_id}:{thread_id}", "trip_id": trip_id}}
+    async with request.app.state.resources.flight_searches.lock(config["configurable"]["thread_id"]):
+        previous_snapshot = await request.app.state.agent.aget_state(config)
+        previous_state = dict(previous_snapshot.values or {})
+        previous_message_count = len(previous_state.get("messages") or [])
+        agent_input = {"messages": [HumanMessage(content=message)]}
+        if restored_state is not None:
+            agent_input.update(dict(TripSnapshot.model_validate(restored_state)))
+        elif is_new_thread:
+            agent_input["phase"] = INITIAL_TRIP_PHASE
 
-    result: dict = {}
-    with runtime_chat_turn(thread_id, message, turn_index=previous_message_count // 2) as turn_span:
-        try:
-            result = await request.app.state.agent.ainvoke(
-                agent_input,
-                config=config,
-                context=request.app.state.resources,
-            )
-        finally:
-            await settle_token_budget(
-                user_id,
-                token_reservation,
-                _token_usage_from_result(
-                    result, previous_message_count, previous_metric_count
-                ),
-            )
-        structured_response = result.get("structured_response")
-        if isinstance(structured_response, PlannerResponse):
-            structured_response = structured_response.for_trip_state(result)
-            response = structured_response.response
-            destination_suggestions = structured_response.destination_suggestions
-        else:
-            content = result["messages"][-1].content
-            response = content if isinstance(content, str) else str(content)
-            destination_suggestions = []
-        if turn_span is not None:
-            turn_span.set_attribute("output.value", response)
-    await save_current_trip_state(request, user_id, trip_id, result)
+        result: dict = {}
+        with collect_selection_measurements() as measurements, runtime_chat_turn(
+            thread_id, message, turn_index=previous_message_count // 2
+        ) as turn_span:
+            try:
+                result = await request.app.state.agent.ainvoke(
+                    agent_input,
+                    config=config,
+                    context=request.app.state.resources,
+                )
+            finally:
+                await settle_token_budget(
+                    user_id,
+                    token_reservation,
+                    sum(_reported_token_count(msg) for msg in result.get("messages", [])[previous_message_count:])
+                    + sum((metric.input_tokens or 0) + (metric.output_tokens or 0) for metric in measurements.metrics),
+                )
+            request.app.state.resources.flight_searches.metrics[config["configurable"]["thread_id"]] = measurements.metrics
+            structured_response = result.get("structured_response")
+            if isinstance(structured_response, PlannerResponse):
+                structured_response = structured_response.for_trip_state(result)
+                response = structured_response.response
+                destination_suggestions = structured_response.destination_suggestions
+            else:
+                content = result["messages"][-1].content
+                response = content if isinstance(content, str) else str(content)
+                destination_suggestions = []
+            if turn_span is not None:
+                turn_span.set_attribute("output.value", response)
+        await save_current_trip_state(request, user_id, trip_id, result)
 
-    # As soon as the itinerary reaches flights, begin Duffel work while the user is
-    # reading the prompt for airline/cabin/connection preferences.
-    if result.get("phase") == TripPhase.FLIGHTS:
-        legs = list(result.get("legs") or [])
-        travelers = result.get("travelers")
-        client = request.app.state.resources.duffel_client
-        if isinstance(client, DuffelClient) and isinstance(travelers, int) and travelers > 0:
-            prefetch = request.app.state.resources.flight_prefetch
-            if prefetch is None:
-                return ChatResponse(response=response, thread_id=thread_id, trip_id=trip_id,
-                                    destination_suggestions=destination_suggestions)
-            prefetch.start(
-                config["configurable"]["thread_id"], client=client, legs=legs, travelers=travelers
-            )
+        _start_background_flights(request, user_id, trip_id, config, result)
 
-    return ChatResponse(response=response, thread_id=thread_id, trip_id=trip_id,
-                        destination_suggestions=destination_suggestions)
+        return ChatResponse(response=response, thread_id=thread_id, trip_id=trip_id,
+                            destination_suggestions=destination_suggestions)

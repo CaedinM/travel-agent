@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-11",
+  "search": {
+    "id": "search-11",
+    "leg": {
+      "origin": "SFO",
+      "destination": "NRT",
+      "departure_date": "2027-04-04"
+    },
+    "travelers": 2,
+    "cabin_class": "premium_economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:50:57.255527+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-11_E",
+      "offer_request_id": null,
+      "total_amount": "893.79",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 840,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "SFO",
+          "destination": "SEA",
+          "departure": "2027-04-04T11:00:00",
+          "arrival": "2027-04-04T16:30:00",
+          "duration": "PT330M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "SEA",
+          "destination": "NRT",
+          "departure": "2027-04-04T18:00:00",
+          "arrival": "2027-04-05T17:00:00",
+          "duration": "PT420M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "E_bag_passenger_002",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-11_A",
+      "offer_request_id": null,
+      "total_amount": "938.86",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 660,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T06:10:00",
+          "arrival": "2027-04-05T09:10:00",
+          "duration": "PT660M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "A_bag_passenger_002",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-11_D",
+      "offer_request_id": null,
+      "total_amount": "1074.06",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 660,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T08:30:00",
+          "arrival": "2027-04-05T11:30:00",
+          "duration": "PT660M",
+          "marketing_airline": "NH",
+          "marketing_airline_name": "ANA",
+          "operating_airline": "NH",
+          "operating_airline_name": "ANA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "D_bag_passenger_002",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-11_C",
+      "offer_request_id": null,
+      "total_amount": "998.95",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 680,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T10:00:00",
+          "arrival": "2027-04-05T13:20:00",
+          "duration": "PT680M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "C_bag_passenger_002",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-11_B",
+      "offer_request_id": null,
+      "total_amount": "1013.97",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 670,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T09:30:00",
+          "arrival": "2027-04-05T12:40:00",
+          "duration": "PT670M",
+          "marketing_airline": "NH",
+          "marketing_airline_name": "ANA",
+          "operating_airline": "NH",
+          "operating_airline_name": "ANA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "B_bag_passenger_002",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-11_F",
+      "offer_request_id": null,
+      "total_amount": "968.90",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 665,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T17:00:00",
+          "arrival": "2027-04-05T20:05:00",
+          "duration": "PT665M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "F_bag_passenger_002",
+          "total_amount": "31.92",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "2dc03505c75782fe916f4f850ae79a7a68a874fff38da7810cd8be1e7d0936b6"
+}

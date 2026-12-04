@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-07",
+  "search": {
+    "id": "search-07",
+    "leg": {
+      "origin": "NRT",
+      "destination": "ICN",
+      "departure_date": "2027-02-07"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:49:46.061723+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-07_B",
+      "offer_request_id": null,
+      "total_amount": "93.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 175,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T09:30:00",
+          "arrival": "2027-02-07T12:25:00",
+          "duration": "PT175M",
+          "marketing_airline": "KE",
+          "marketing_airline_name": "Korean Air",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-07_F",
+      "offer_request_id": null,
+      "total_amount": "81.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 170,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T17:00:00",
+          "arrival": "2027-02-07T19:50:00",
+          "duration": "PT170M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-07_E",
+      "offer_request_id": null,
+      "total_amount": "61.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 345,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "NRT",
+          "destination": "KIX",
+          "departure": "2027-02-07T11:00:00",
+          "arrival": "2027-02-07T12:22:00",
+          "duration": "PT82M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "KIX",
+          "destination": "ICN",
+          "departure": "2027-02-07T13:52:00",
+          "arrival": "2027-02-07T16:45:00",
+          "duration": "PT173M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-07_A",
+      "offer_request_id": null,
+      "total_amount": "73.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 165,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T06:10:00",
+          "arrival": "2027-02-07T08:55:00",
+          "duration": "PT165M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-07_C",
+      "offer_request_id": null,
+      "total_amount": "89.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 185,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T10:00:00",
+          "arrival": "2027-02-07T13:05:00",
+          "duration": "PT185M",
+          "marketing_airline": "7C",
+          "marketing_airline_name": "Jeju Air",
+          "operating_airline": "7C",
+          "operating_airline_name": "Jeju Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-07_D",
+      "offer_request_id": null,
+      "total_amount": "109.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 165,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "NRT",
+          "destination": "ICN",
+          "departure": "2027-02-07T08:30:00",
+          "arrival": "2027-02-07T11:15:00",
+          "duration": "PT165M",
+          "marketing_airline": "KE",
+          "marketing_airline_name": "Korean Air",
+          "operating_airline": "KE",
+          "operating_airline_name": "Korean Air",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "06ee35c451b42ad482defb1857135b00acf349ee076f01cfd025c2275ee2daf4"
+}

@@ -1,28 +1,20 @@
 from dataclasses import dataclass
 from typing import Literal
 
-from pydantic import BaseModel, Field, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 
 DuffelCabinClass = Literal["economy", "premium_economy", "business", "first"]
 
 
 class FlightSearchPreferences(BaseModel):
-    """Typed traveller preferences used in Duffel searches and deterministic ranking."""
+    """Traveller constraints and natural-language requirements for flight selection."""
 
     cabin_class: DuffelCabinClass | None = Field(
         default=None,
         description=(
             "Required cabin for Duffel's `cabin_class` filter. Use exactly one of: "
             "economy, premium_economy, business, first. Leave null when unspecified."
-        ),
-    )
-    max_connections: int | None = Field(
-        default=None,
-        ge=0,
-        description=(
-            "Hard maximum connections per flight slice for Duffel's `max_connections` "
-            "filter. Use 0 only for nonstop-only. Leave null when connections are acceptable."
         ),
     )
     departure_time_from: str | None = Field(
@@ -74,6 +66,10 @@ class FlightSearchPreferences(BaseModel):
         default=False,
         description="True only when the checked-bag allowance is a hard requirement; false means bag cost/allowance is a preference, not a filter.",
     )
+    requirements: str | None = Field(
+        default=None,
+        description="Complete natural-language flight preferences and tradeoffs that do not fit the typed fields.",
+    )
     summary: str = Field(
         default="No additional preferences stated.",
         max_length=500,
@@ -115,15 +111,10 @@ class FlightSearchPreferences(BaseModel):
         return self
 
     def applied_filter_summary(self) -> str:
-        """Return the exact deterministic filters applied to a flight search."""
+        """Describe the applied filters and the traveller's selection preferences."""
         filters: list[str] = []
         if self.cabin_class:
             filters.append(f"cabin: {self.cabin_class.replace('_', ' ')}")
-        if self.max_connections is not None:
-            filters.append(
-                "nonstop only" if self.max_connections == 0
-                else f"at most {self.max_connections} connection(s)"
-            )
         if self.departure_time_from or self.departure_time_to:
             filters.append(
                 "departure " + "–".join(
@@ -157,10 +148,9 @@ class FlightSearchPreferences(BaseModel):
 class Resources:
     """Runtime services for the production direct-Duffel flight workflow."""
 
-    pipeline: str
     duffel_client: object | None = None
     flight_selector_model: object | None = None
-    flight_prefetch: object | None = None
+    flight_searches: object | None = None
 
 
 class BestOffer(BaseModel):
@@ -253,9 +243,30 @@ class HotelOption(BaseModel):
     )
 
 
-class Leg(BaseModel):
-    """One one-way hop of the itinerary."""
+class FlightOffer(BaseModel):
+    """A complete Duffel offer, retaining provider fields without schema loss."""
+
+    model_config = ConfigDict(extra="allow")
+    id: str
+    offer_request_id: str | None = None
+
+
+class LegInput(BaseModel):
+    """Planner-owned itinerary fields; provider data is populated internally."""
+
+    model_config = ConfigDict(extra="forbid")
     origin: str = Field(description="Origin as a 3-letter IATA code, e.g. LHR or LON. Never a city name.")
     destination: str = Field(description="Destination as a 3-letter IATA code, e.g. CDG or PAR. Never a city name.")
     departure_date: str | None = Field(None, description="Future calendar date formatted exactly as YYYY-MM-DD. Required when saving itinerary legs; never a month, season, or timestamp.")
-    offer: BestOffer | None = Field(None, description="The flight offer found for this leg. Leave unset; the flights search fills it in.")
+    prefer_nonstop: bool | None = Field(
+        default=None, strict=True,
+        description="Explicit traveller answer for this leg: true selects only nonstop offers; false allows connections; null until asked. Not needed for searching or prefetching. Save before selecting flights.",
+    )
+
+
+class Leg(LegInput):
+    """One one-way hop, its provider options, and the selected flight."""
+
+    offer: BestOffer | None = None
+    flight_options: list[FlightOffer] = Field(default_factory=list)
+    flight_search_parameters: dict[str, str | int | None] = Field(default_factory=dict)

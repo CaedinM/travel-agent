@@ -1,0 +1,1565 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-04",
+  "search": {
+    "id": "search-04",
+    "leg": {
+      "origin": "LHR",
+      "destination": "CDG",
+      "departure_date": "2026-12-27"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:48:23.411015+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJL1WZcmXf81tNFmXZo",
+      "offer_request_id": null,
+      "total_amount": "41.83",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:58.728043Z",
+      "duration_minutes": 62,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "LHR",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:07:00",
+          "arrival": "2026-12-27T22:09:00",
+          "duration": "PT1H2M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "41.83"
+    },
+    {
+      "offer_id": "off_034mJL1WrkvG8OrbpmhkPo",
+      "offer_request_id": null,
+      "total_amount": "42.22",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:58.731549Z",
+      "duration_minutes": 62,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "LHR",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:07:00",
+          "arrival": "2026-12-27T22:09:00",
+          "duration": "PT1H2M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "42.22"
+    },
+    {
+      "offer_id": "off_034mJL1WffUmUDdnWlPS2i",
+      "offer_request_id": null,
+      "total_amount": "42.64",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:17:58.729293Z",
+      "duration_minutes": 62,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "LHR",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:07:00",
+          "arrival": "2026-12-27T22:09:00",
+          "duration": "PT1H2M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "42.64"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DI",
+      "offer_request_id": null,
+      "total_amount": "254.81",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:00.000000Z",
+      "duration_minutes": 235,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T13:30:00",
+          "arrival": "2026-12-27T16:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_005",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T17:10:00",
+          "arrival": "2026-12-27T18:25:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "WEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_003",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004",
+            "segment_005"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "254.81"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DL",
+      "offer_request_id": null,
+      "total_amount": "254.81",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:02.000000Z",
+      "duration_minutes": 250,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_010",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T08:30:00",
+          "arrival": "2026-12-27T11:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_011",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T12:25:00",
+          "arrival": "2026-12-27T13:40:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "WEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_004",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_010",
+            "segment_011"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "254.81"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DM",
+      "offer_request_id": null,
+      "total_amount": "254.81",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:03.000000Z",
+      "duration_minutes": 310,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_012",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T07:30:00",
+          "arrival": "2026-12-27T10:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_013",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T12:25:00",
+          "arrival": "2026-12-27T13:40:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "WEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_005",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_012",
+            "segment_013"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "254.81"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DJ",
+      "offer_request_id": null,
+      "total_amount": "254.81",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:05.000000Z",
+      "duration_minutes": 355,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_006",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T11:30:00",
+          "arrival": "2026-12-27T14:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_007",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T17:10:00",
+          "arrival": "2026-12-27T18:25:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "WEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_006",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_006",
+            "segment_007"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "254.81"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DP",
+      "offer_request_id": null,
+      "total_amount": "277.54",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:06.000000Z",
+      "duration_minutes": 355,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_018",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T11:30:00",
+          "arrival": "2026-12-27T14:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEULGTX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_019",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T17:10:00",
+          "arrival": "2026-12-27T18:25:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "WEULGTX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_007",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_018",
+            "segment_019"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "277.54"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DX",
+      "offer_request_id": null,
+      "total_amount": "306.83",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:07.000000Z",
+      "duration_minutes": 470,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_034",
+          "origin": "LHR",
+          "destination": "MUC",
+          "departure": "2026-12-27T08:45:00",
+          "arrival": "2026-12-27T11:35:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLSE9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_035",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2026-12-27T15:55:00",
+          "arrival": "2026-12-27T17:35:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLSE9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "80",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "306.83"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2DZ",
+      "offer_request_id": null,
+      "total_amount": "327.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:08.000000Z",
+      "duration_minutes": 235,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_038",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T13:30:00",
+          "arrival": "2026-12-27T16:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLSE9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_039",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T17:10:00",
+          "arrival": "2026-12-27T18:25:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLSE9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "80",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "327.96"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2Df",
+      "offer_request_id": null,
+      "total_amount": "329.56",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:10.000000Z",
+      "duration_minutes": 470,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_050",
+          "origin": "LHR",
+          "destination": "MUC",
+          "departure": "2026-12-27T08:45:00",
+          "arrival": "2026-12-27T11:35:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLCU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_051",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2026-12-27T15:55:00",
+          "arrival": "2026-12-27T17:35:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLCU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "80",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "329.24"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2Di",
+      "offer_request_id": null,
+      "total_amount": "350.69",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:11.000000Z",
+      "duration_minutes": 475,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_056",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T09:30:00",
+          "arrival": "2026-12-27T12:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLCU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_057",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T17:10:00",
+          "arrival": "2026-12-27T18:25:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05CLCU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "80",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "350.37"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2Dt",
+      "offer_request_id": null,
+      "total_amount": "397.49",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:12.000000Z",
+      "duration_minutes": 370,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_078",
+          "origin": "LHR",
+          "destination": "FRA",
+          "departure": "2026-12-27T06:30:00",
+          "arrival": "2026-12-27T09:05:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "VL",
+          "operating_airline_name": "City Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05FLXE9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_079",
+          "origin": "FRA",
+          "destination": "CDG",
+          "departure": "2026-12-27T12:25:00",
+          "arrival": "2026-12-27T13:40:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "T05FLXE9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "150",
+          "penalty_currency": "EUR"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "397.49"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2Dv",
+      "offer_request_id": null,
+      "total_amount": "483.21",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:14.000000Z",
+      "duration_minutes": 245,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_082",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2026-12-27T17:10:00",
+          "arrival": "2026-12-27T20:00:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_083",
+          "origin": "ZRH",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:55:00",
+          "arrival": "2026-12-27T22:15:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "QEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_008",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_082",
+            "segment_083"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "483.21"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2Dz",
+      "offer_request_id": null,
+      "total_amount": "483.21",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:15.000000Z",
+      "duration_minutes": 430,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_090",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2026-12-27T06:00:00",
+          "arrival": "2026-12-27T08:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "SEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_091",
+          "origin": "ZRH",
+          "destination": "CDG",
+          "departure": "2026-12-27T12:50:00",
+          "arrival": "2026-12-27T14:10:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "QEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_009",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_090",
+            "segment_091"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "483.21"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2E0",
+      "offer_request_id": null,
+      "total_amount": "500.60",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:16.000000Z",
+      "duration_minutes": 325,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_092",
+          "origin": "LHR",
+          "destination": "MUC",
+          "departure": "2026-12-27T11:10:00",
+          "arrival": "2026-12-27T14:00:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "WEUFLXP0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_093",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2026-12-27T15:55:00",
+          "arrival": "2026-12-27T17:35:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "TEUFLXP0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "300",
+          "penalty_currency": "EUR"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "500.60"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2E6",
+      "offer_request_id": null,
+      "total_amount": "524.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:18.000000Z",
+      "duration_minutes": 350,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_104",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2026-12-27T12:05:00",
+          "arrival": "2026-12-27T14:45:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "WEUNHBX0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_105",
+          "origin": "ZRH",
+          "destination": "CDG",
+          "departure": "2026-12-27T17:40:00",
+          "arrival": "2026-12-27T18:55:00",
+          "duration": "PT1H15M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 0,
+              "fare_basis_code": "QEUNHBX0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_010",
+          "total_amount": "45.47",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_104",
+            "segment_105"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "524.00"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2E9",
+      "offer_request_id": null,
+      "total_amount": "592.87",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:19.000000Z",
+      "duration_minutes": 450,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_110",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2026-12-27T13:45:00",
+          "arrival": "2026-12-27T16:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "SEUCLSP0"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_111",
+          "origin": "ZRH",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:55:00",
+          "arrival": "2026-12-27T22:15:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QEUCLSP0"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "160",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "592.87"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2EF",
+      "offer_request_id": null,
+      "total_amount": "642.88",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:21.000000Z",
+      "duration_minutes": 450,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_122",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2026-12-27T13:45:00",
+          "arrival": "2026-12-27T16:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QETCLCU9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_123",
+          "origin": "ZRH",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:55:00",
+          "arrival": "2026-12-27T22:15:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QETCLCU9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "80",
+          "penalty_currency": "EUR"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "642.56"
+    },
+    {
+      "offer_id": "off_034mJL2r2eQonhG785g2EL",
+      "offer_request_id": null,
+      "total_amount": "688.34",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:18:22.000000Z",
+      "duration_minutes": 450,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_134",
+          "origin": "LHR",
+          "destination": "ZRH",
+          "departure": "2026-12-27T13:45:00",
+          "arrival": "2026-12-27T16:45:00",
+          "duration": "PT2H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QETFLXE9"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_135",
+          "origin": "ZRH",
+          "destination": "CDG",
+          "departure": "2026-12-27T20:55:00",
+          "arrival": "2026-12-27T22:15:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "QETFLXE9"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "150",
+          "penalty_currency": "EUR"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "688.34"
+    }
+  ],
+  "content_hash": "b9e1d20324f059827df4bf7b219fd5a9e319c80a02dd02cbb963fdb430d71a0c"
+}

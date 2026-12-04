@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "source": "user_instruction",
+  "cost_basis": "Total for all travelers including requested checked bags",
+  "nonstop_rule": "When prefer_nonstop is true, choose nonstop unless no eligible nonstop exists, or the cheapest eligible nonstop costs strictly more than 3 times the cheapest eligible connection and that connection takes at most 1.5 times the cheapest nonstop duration.",
+  "price_multiplier": 3,
+  "maximum_duration_multiplier": 1.5,
+  "comparison_baseline": "Cheapest eligible nonstop versus cheapest eligible connection; whole itinerary duration including layovers.",
+  "then": "Use the case preferences to choose among policy-permitted offers. Soft preferences remain subjective.",
+  "interpretation": "3x more is interpreted as three times the total cost, not four times.",
+  "scope": "Dataset labeling. Production selection behavior is unchanged.",
+  "current_exception_coverage": "No current nonstop-only fixture meets the exception thresholds or lacks a nonstop offer; exception boundaries are unit-tested only."
+}

@@ -1,0 +1,1190 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "schema_version": 1,
+      "id": "search-01-airline_value",
+      "leg": {
+        "origin": "SFO",
+        "destination": "LAX",
+        "departure_date": "2026-11-15"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-01",
+      "traveler_wording": "Fly economy. Prefer Alaska Airlines, but keep the fare reasonable and don't make me leave too early.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "AS"
+        ],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Prefer Alaska Airlines, but keep the fare reasonable and don't make me leave too early.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh airline value"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "airlines",
+        "airline_value",
+        "sparse"
+      ],
+      "optimal_offer_id": "synthetic_search-01_F",
+      "human_label_notes": "Cheapest nonstop option that does not depart early in the morning.",
+      "input_hash": "cb8979b3932f34fd595e9797dc989d55069be72e5a4e0150cd9f98bea66652db"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-01-bags_and_schedule",
+      "leg": {
+        "origin": "SFO",
+        "destination": "LAX",
+        "departure_date": "2026-11-15"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-01",
+      "traveler_wording": "Fly economy. I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline.",
+        "summary": "economy; 1 checked bag(s) per traveler; weigh bags and schedule"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "bags_and_schedule",
+        "moderate"
+      ],
+      "optimal_offer_id": "synthetic_search-01_C",
+      "human_label_notes": "Cheapest nonstop option that does not depart too early in the morning.",
+      "input_hash": "d5e926a35e7243e043cec76e405fda37a6d87bd626ae710ec387b001c8992c45"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-02-connection_saving",
+      "leg": {
+        "origin": "JFK",
+        "destination": "LAX",
+        "departure_date": "2026-11-29"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-02",
+      "traveler_wording": "Fly economy. Connections are okay for a worthwhile saving, but don't make the trip much longer for a small discount.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": 1,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Connections are okay for a worthwhile saving, but don't make the trip much longer for a small discount.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh connection saving"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "connection_saving",
+        "sparse"
+      ],
+      "optimal_offer_id": "synthetic_search-02_F",
+      "human_label_notes": "The connecting flight is not meaningfully cheaper, and the cheapest nonstop option is only $8 cheaper but departs early in the morning.",
+      "input_hash": "4f1034dba6e6985c7453f7038a96b9998b4a7613bcf37bbf76de148fdd91d23a"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-02-loyalty_and_two_bags",
+      "leg": {
+        "origin": "JFK",
+        "destination": "LAX",
+        "departure_date": "2026-11-29"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-02",
+      "traveler_wording": "Fly economy. I'll check two bags and prefer American Airlines. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "AA"
+        ],
+        "checked_bags_per_traveler": 2,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check two bags and prefer American Airlines. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price.",
+        "summary": "economy; 2 checked bag(s) per traveler; weigh loyalty and two bags"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "loyalty_and_two_bags",
+        "moderate",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "b8246b5c1de951a2f0a494a250399651c69c800e012e58eb96b0993b3502ebee"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-03-workday_vs_cost",
+      "leg": {
+        "origin": "BOS",
+        "destination": "MIA",
+        "departure_date": "2026-12-13"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-03",
+      "traveler_wording": "Fly economy. I'd like to work most of the day before flying, unless leaving earlier saves enough to be worth it.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "I'd like to work most of the day before flying, unless leaving earlier saves enough to be worth it.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh workday vs cost"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "timing",
+        "workday_vs_cost",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "53d9b475e8da3358c8e1f25d287f9d3dda194d156a2cd9974443f9365317ee50"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-03-nonstop_value",
+      "leg": {
+        "origin": "BOS",
+        "destination": "MIA",
+        "departure_date": "2026-12-13"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-03",
+      "traveler_wording": "Fly economy. Nonstop only. I'll check one bag and prefer American Airlines, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": 0,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "AA"
+        ],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "Nonstop only. I'll check one bag and prefer American Airlines, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start.",
+        "summary": "economy; 1 checked bag(s) per traveler; weigh nonstop value"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "nonstop_value",
+        "moderate",
+        "baggage",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "1e11b75f479aa468c7f97eb2c641b65d7cdb8adbaea4f3ab42e3821946dbaadf"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-04-airline_value",
+      "leg": {
+        "origin": "LHR",
+        "destination": "CDG",
+        "departure_date": "2026-12-27"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-04",
+      "traveler_wording": "Fly economy. Prefer British Airways, but keep the fare reasonable and don't make me leave too early.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "BA"
+        ],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Prefer British Airways, but keep the fare reasonable and don't make me leave too early.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh airline value"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "airlines",
+        "airline_value",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "0353d76dee5a8a21e0dbe4c58ce1299aeeae104f9e446eb2c313ffd78be84125"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-04-bags_and_schedule",
+      "leg": {
+        "origin": "LHR",
+        "destination": "CDG",
+        "departure_date": "2026-12-27"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-04",
+      "traveler_wording": "Fly economy. I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline.",
+        "summary": "economy; 1 checked bag(s) per traveler; weigh bags and schedule"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "bags_and_schedule",
+        "moderate"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "77895ef7168d755e9eea4fdffc5ee737241c0e0b2434c27693f75d5057da2dc5"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-05-connection_saving",
+      "leg": {
+        "origin": "CDG",
+        "destination": "FCO",
+        "departure_date": "2027-01-10"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-05",
+      "traveler_wording": "Fly economy. Connections are okay for a worthwhile saving, but don't make the trip much longer for a small discount.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": 1,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Connections are okay for a worthwhile saving, but don't make the trip much longer for a small discount.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh connection saving"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "connection_saving",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "9e1e463aea6c2c318d192febcb8d1833bc3f2408f1ce2ce64967055c93355042"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-05-loyalty_and_two_bags",
+      "leg": {
+        "origin": "CDG",
+        "destination": "FCO",
+        "departure_date": "2027-01-10"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-05",
+      "traveler_wording": "Fly economy. I'll check two bags and prefer Air France. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "AF"
+        ],
+        "checked_bags_per_traveler": 2,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check two bags and prefer Air France. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price.",
+        "summary": "economy; 2 checked bag(s) per traveler; weigh loyalty and two bags"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "loyalty_and_two_bags",
+        "moderate",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "317dce187c869c180c8b63f32e4ee06ace34b9cd23817f2481b52bba66c66cc8"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-06-workday_vs_cost",
+      "leg": {
+        "origin": "AMS",
+        "destination": "BCN",
+        "departure_date": "2027-01-24"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-06",
+      "traveler_wording": "Fly economy. I'd like to work most of the day before flying, unless leaving earlier saves enough to be worth it.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "I'd like to work most of the day before flying, unless leaving earlier saves enough to be worth it.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh workday vs cost"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "timing",
+        "workday_vs_cost",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "ad78887caff0cddae4d778586ed5656ceca86cc9bda1c107875185efca3e478b"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-06-nonstop_value",
+      "leg": {
+        "origin": "AMS",
+        "destination": "BCN",
+        "departure_date": "2027-01-24"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-06",
+      "traveler_wording": "Fly economy. Nonstop only. I'll check one bag and prefer KLM, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": 0,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "KL"
+        ],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "Nonstop only. I'll check one bag and prefer KLM, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "economy; 1 checked bag(s) per traveler; weigh nonstop value"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "nonstop_value",
+        "detailed",
+        "baggage",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "bf933f2af1f696bdf3fce5f4137369f33d9dabeee0612f2cfdb87b3d7ec1c1bd"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-07-airline_value",
+      "leg": {
+        "origin": "NRT",
+        "destination": "ICN",
+        "departure_date": "2027-02-07"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-07",
+      "traveler_wording": "Fly economy. Prefer Korean Air, but keep the fare reasonable and don't make me leave too early.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "KE"
+        ],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Prefer Korean Air, but keep the fare reasonable and don't make me leave too early.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh airline value"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "airlines",
+        "airline_value",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "27e87188f2de85bd104637ed89248c28666624df61caf5c2f4b1f0ef5251d1f0"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-07-bags_and_schedule",
+      "leg": {
+        "origin": "NRT",
+        "destination": "ICN",
+        "departure_date": "2027-02-07"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-07",
+      "traveler_wording": "Fly economy. I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "economy; 1 checked bag(s) per traveler; weigh bags and schedule"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "bags_and_schedule",
+        "detailed"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "958c88d24dac617de6899542a65e194bf79f5fb4304f932d338a42760615b1e4"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-08-connection_saving",
+      "leg": {
+        "origin": "SYD",
+        "destination": "MEL",
+        "departure_date": "2027-02-21"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-08",
+      "traveler_wording": "Fly economy. Connections are okay for a worthwhile saving, but don't make the trip much longer for a small discount.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": 1,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Connections are okay for a worthwhile saving, but don't make the trip much longer for a small discount.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh connection saving"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "connection_saving",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "a39db6da5593b9d2fdabb2a9da6c74aebbb447f1941f20366312ba2fbea6bcb9"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-08-loyalty_and_two_bags",
+      "leg": {
+        "origin": "SYD",
+        "destination": "MEL",
+        "departure_date": "2027-02-21"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-08",
+      "traveler_wording": "Fly economy. I'll check two bags and prefer Qantas. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "QF"
+        ],
+        "checked_bags_per_traveler": 2,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check two bags and prefer Qantas. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "economy; 2 checked bag(s) per traveler; weigh loyalty and two bags"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "loyalty_and_two_bags",
+        "detailed",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "14ef1307a15e2e6b82bccc8fe87873b4974f1fa74d698fa511cb8b323ef8c933"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-09-workday_vs_cost",
+      "leg": {
+        "origin": "ORD",
+        "destination": "DEN",
+        "departure_date": "2027-03-07"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-09",
+      "traveler_wording": "Fly economy. I'd like to work most of the day before flying, unless leaving earlier saves enough to be worth it.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "I'd like to work most of the day before flying, unless leaving earlier saves enough to be worth it.",
+        "summary": "economy; 0 checked bag(s) per traveler; weigh workday vs cost"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "timing",
+        "workday_vs_cost",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "0b450eca2d76678bf1be410afb3ae03e059b0ac182c7be0dfda1638eee8ccf2f"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-09-nonstop_value",
+      "leg": {
+        "origin": "ORD",
+        "destination": "DEN",
+        "departure_date": "2027-03-07"
+      },
+      "travelers": 1,
+      "candidate_set_id": "search-09",
+      "traveler_wording": "Fly economy. Nonstop only. I'll check one bag and prefer United Airlines, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "economy",
+        "max_connections": 0,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "UA"
+        ],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "Nonstop only. I'll check one bag and prefer United Airlines, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "economy; 1 checked bag(s) per traveler; weigh nonstop value"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "nonstop_value",
+        "detailed",
+        "baggage",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "402e933ccfa55aa99cfbc8f7c2c7d08f90f7392c8bde8355e897ff34da6def75"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-10-airline_value",
+      "leg": {
+        "origin": "LHR",
+        "destination": "JFK",
+        "departure_date": "2027-03-21"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-10",
+      "traveler_wording": "Fly premium economy. Prefer British Airways, but keep the fare reasonable and don't make me leave too early.",
+      "preferences": {
+        "cabin_class": "premium_economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "BA"
+        ],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "Prefer British Airways, but keep the fare reasonable and don't make me leave too early.",
+        "summary": "premium economy; 0 checked bag(s) per traveler; weigh airline value"
+      },
+      "specificity": "sparse",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "airlines",
+        "airline_value",
+        "sparse"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "45f6c2ed534480406e99cdf296f26a08562b5f93761868bd940f922b1c98ba9e"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-10-bags_and_schedule",
+      "leg": {
+        "origin": "LHR",
+        "destination": "JFK",
+        "departure_date": "2027-03-21"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-10",
+      "traveler_wording": "Fly premium economy. I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "premium_economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "premium economy; 1 checked bag(s) per traveler; weigh bags and schedule"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "bags_and_schedule",
+        "detailed"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "29d2f5af7eecd6dfb12fa1b8b87e8db31febdee6dd08150115cbacf88542ec97"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-11-connection_saving",
+      "leg": {
+        "origin": "SFO",
+        "destination": "NRT",
+        "departure_date": "2027-04-04"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-11",
+      "traveler_wording": "Fly premium economy. A connection is fine if the savings are worthwhile, but I'd rather avoid a long travel day. Balance the saving against the extra time and departure time.",
+      "preferences": {
+        "cabin_class": "premium_economy",
+        "max_connections": 1,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "A connection is fine if the savings are worthwhile, but I'd rather avoid a long travel day. Balance the saving against the extra time and departure time.",
+        "summary": "premium economy; 0 checked bag(s) per traveler; weigh connection saving"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "connection_saving",
+        "moderate"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "a54855d6e912d0ecc4e0a0ae8fdaf1e7c4b164a34fe0488777e0fc53a618f34e"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-11-loyalty_and_two_bags",
+      "leg": {
+        "origin": "SFO",
+        "destination": "NRT",
+        "departure_date": "2027-04-04"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-11",
+      "traveler_wording": "Fly premium economy. I'll check two bags and prefer ANA. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "premium_economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "NH"
+        ],
+        "checked_bags_per_traveler": 2,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check two bags and prefer ANA. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "premium economy; 2 checked bag(s) per traveler; weigh loyalty and two bags"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "loyalty_and_two_bags",
+        "detailed",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "dbbea0b1c1d3f196fe8706912d425fdcb027d9472a9f013eeb64a695dc0a4a09"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-12-workday_vs_cost",
+      "leg": {
+        "origin": "JFK",
+        "destination": "CDG",
+        "departure_date": "2027-04-18"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-12",
+      "traveler_wording": "Fly premium economy. I'd rather finish most of my working day before heading to the airport. I can leave earlier to save a worthwhile amount, and I'd prefer a short journey.",
+      "preferences": {
+        "cabin_class": "premium_economy",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "I'd rather finish most of my working day before heading to the airport. I can leave earlier to save a worthwhile amount, and I'd prefer a short journey.",
+        "summary": "premium economy; 0 checked bag(s) per traveler; weigh workday vs cost"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "timing",
+        "workday_vs_cost",
+        "moderate"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "34fea65562f4a4f1eb5316f1abde1ed049a2248e3a59e1c617c666454f648a5c"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-12-nonstop_value",
+      "leg": {
+        "origin": "JFK",
+        "destination": "CDG",
+        "departure_date": "2027-04-18"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-12",
+      "traveler_wording": "Fly premium economy. Nonstop only. I'll check one bag and prefer Air France, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "premium_economy",
+        "max_connections": 0,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "AF"
+        ],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "Nonstop only. I'll check one bag and prefer Air France, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "premium economy; 1 checked bag(s) per traveler; weigh nonstop value"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "nonstop_value",
+        "detailed",
+        "baggage",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "fa4637f4efcaf093845f3825515d177fbb838313866d92f6a8bd4d52e3a1478f"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-13-airline_value",
+      "leg": {
+        "origin": "JFK",
+        "destination": "LHR",
+        "departure_date": "2027-05-02"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-13",
+      "traveler_wording": "Fly business. I prefer British Airways because I collect their miles, but I don't want to pay a lot extra just for the airline. A reasonable departure time matters too.",
+      "preferences": {
+        "cabin_class": "business",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "BA"
+        ],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "I prefer British Airways because I collect their miles, but I don't want to pay a lot extra just for the airline. A reasonable departure time matters too.",
+        "summary": "business; 0 checked bag(s) per traveler; weigh airline value"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "airlines",
+        "airline_value",
+        "moderate"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "38c9f3a1139e11cfe41c7c29027acc45bc83f325167f1516bfe98dee0f024cd3"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-13-bags_and_schedule",
+      "leg": {
+        "origin": "JFK",
+        "destination": "LHR",
+        "departure_date": "2027-05-02"
+      },
+      "travelers": 2,
+      "candidate_set_id": "search-13",
+      "traveler_wording": "Fly business. I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "business",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check one bag. Compare what I'll actually pay including the bag, and avoid a very early start if the extra cost is modest. I don't mind which airline. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "business; 1 checked bag(s) per traveler; weigh bags and schedule"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "bags_and_schedule",
+        "detailed"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "9966743598bde3e611a4e88de7ace74624bbd55af204bf57e3504713c0bad031"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-14-connection_saving",
+      "leg": {
+        "origin": "LAX",
+        "destination": "SYD",
+        "departure_date": "2027-05-16"
+      },
+      "travelers": 3,
+      "candidate_set_id": "search-14",
+      "traveler_wording": "Fly business. A connection is fine if the savings are worthwhile, but I'd rather avoid a long travel day. Balance the saving against the extra time and departure time.",
+      "preferences": {
+        "cabin_class": "business",
+        "max_connections": 1,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "A connection is fine if the savings are worthwhile, but I'd rather avoid a long travel day. Balance the saving against the extra time and departure time.",
+        "summary": "business; 0 checked bag(s) per traveler; weigh connection saving"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "connection_saving",
+        "moderate"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "b56ae46665a3728de7defdfbe2dd38328f315b36a594ce2f1aed2090c4d2860a"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-14-loyalty_and_two_bags",
+      "leg": {
+        "origin": "LAX",
+        "destination": "SYD",
+        "departure_date": "2027-05-16"
+      },
+      "travelers": 3,
+      "candidate_set_id": "search-14",
+      "traveler_wording": "Fly business. I'll check two bags and prefer Qantas. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "business",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "QF"
+        ],
+        "checked_bags_per_traveler": 2,
+        "require_included_checked_bags": false,
+        "requirements": "I'll check two bags and prefer Qantas. I can pay a modest premium for them, but compare the final cost with both bags rather than just the ticket price. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "business; 2 checked bag(s) per traveler; weigh loyalty and two bags"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "baggage",
+        "loyalty_and_two_bags",
+        "detailed",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "38d9ed341912eda3b4b3b5510da8c4382256b588c11d6a0cb5efed270504db7f"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-15-workday_vs_cost",
+      "leg": {
+        "origin": "LHR",
+        "destination": "DXB",
+        "departure_date": "2027-05-30"
+      },
+      "travelers": 3,
+      "candidate_set_id": "search-15",
+      "traveler_wording": "Fly first. I'd rather finish most of my working day before heading to the airport. I can leave earlier to save a worthwhile amount, and I'd prefer a short journey.",
+      "preferences": {
+        "cabin_class": "first",
+        "max_connections": null,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [],
+        "checked_bags_per_traveler": 0,
+        "require_included_checked_bags": false,
+        "requirements": "I'd rather finish most of my working day before heading to the airport. I can leave earlier to save a worthwhile amount, and I'd prefer a short journey.",
+        "summary": "first; 0 checked bag(s) per traveler; weigh workday vs cost"
+      },
+      "specificity": "moderate",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "timing",
+        "workday_vs_cost",
+        "moderate"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "285c34e0aec7da626f71ec85aacb260b6c8c84daf308d70a5f04034250fec159"
+    },
+    {
+      "schema_version": 1,
+      "id": "search-15-nonstop_value",
+      "leg": {
+        "origin": "LHR",
+        "destination": "DXB",
+        "departure_date": "2027-05-30"
+      },
+      "travelers": 3,
+      "candidate_set_id": "search-15",
+      "traveler_wording": "Fly first. Nonstop only. I'll check one bag and prefer Emirates, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+      "preferences": {
+        "cabin_class": "first",
+        "max_connections": 0,
+        "departure_time_from": null,
+        "departure_time_to": null,
+        "arrival_time_from": null,
+        "arrival_time_to": null,
+        "required_airline_iata_codes": [],
+        "excluded_airline_iata_codes": [],
+        "preferred_airline_iata_codes": [
+          "EK"
+        ],
+        "checked_bags_per_traveler": 1,
+        "require_included_checked_bags": false,
+        "requirements": "Nonstop only. I'll check one bag and prefer Emirates, but loyalty shouldn't outweigh a much better overall deal. I'd rather avoid a very early start. I am paying for this trip myself, so I want the extra spending to make a noticeable difference to the journey.",
+        "summary": "first; 1 checked bag(s) per traveler; weigh nonstop value"
+      },
+      "specificity": "detailed",
+      "coverage_tags": [
+        "synthetic_counterfactual",
+        "judgment",
+        "connections",
+        "nonstop_value",
+        "detailed",
+        "baggage",
+        "airlines"
+      ],
+      "optimal_offer_id": null,
+      "human_label_notes": null,
+      "input_hash": "286aa9fbd6ed43d4cdb865e441544bd971d826be9d987607472be21aebc34701"
+    }
+  ]
+}

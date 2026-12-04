@@ -1,0 +1,1695 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-11",
+  "search": {
+    "id": "search-11",
+    "leg": {
+      "origin": "SFO",
+      "destination": "NRT",
+      "departure_date": "2027-04-04"
+    },
+    "travelers": 2,
+    "cabin_class": "premium_economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:50:57.255527+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJOpsGqkrXT4BVMyj3o",
+      "offer_request_id": null,
+      "total_amount": "938.86",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:29.052911Z",
+      "duration_minutes": 693,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T02:19:00",
+          "arrival": "2027-04-05T05:52:00",
+          "duration": "PT11H33M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_001"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "160.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "160.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "938.86"
+    },
+    {
+      "offer_id": "off_034mJOpsSwBLBeHzoOFvEm",
+      "offer_request_id": null,
+      "total_amount": "940.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:29.055740Z",
+      "duration_minutes": 693,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T02:19:00",
+          "arrival": "2027-04-05T05:52:00",
+          "duration": "PT11H33M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "160.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "940.96"
+    },
+    {
+      "offer_id": "off_034mJOpsGqkrXT4BVN5bHc",
+      "offer_request_id": null,
+      "total_amount": "974.84",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:29.053606Z",
+      "duration_minutes": 693,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T02:19:00",
+          "arrival": "2027-04-05T05:52:00",
+          "duration": "PT11H33M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "974.84"
+    },
+    {
+      "offer_id": "off_034mJOpsGqkrXT4BVMzYCu",
+      "offer_request_id": null,
+      "total_amount": "1007.88",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:29.053107Z",
+      "duration_minutes": 693,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T02:19:00",
+          "arrival": "2027-04-05T05:52:00",
+          "duration": "PT11H33M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_003",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_004",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "170.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "170.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1007.88"
+    },
+    {
+      "offer_id": "off_034mJOuhjIjMzVEUfpRaFM",
+      "offer_request_id": null,
+      "total_amount": "2052.80",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:34.190109Z",
+      "duration_minutes": 1580,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "SFO",
+          "destination": "ICN",
+          "departure": "2027-04-04T17:00:00",
+          "arrival": "2027-04-05T21:40:00",
+          "duration": "PT12H40M",
+          "marketing_airline": "YP",
+          "marketing_airline_name": "Air Premia",
+          "operating_airline": "YP",
+          "operating_airline_name": "Air Premia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLCNT1"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLCNT1"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_006",
+          "origin": "ICN",
+          "destination": "NRT",
+          "departure": "2027-04-06T08:50:00",
+          "arrival": "2027-04-06T11:20:00",
+          "duration": "PT2H30M",
+          "marketing_airline": "YP",
+          "marketing_airline_name": "Air Premia",
+          "operating_airline": "YP",
+          "operating_airline_name": "Air Premia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLCNT1"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLCNT1"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "2052.80"
+    },
+    {
+      "offer_id": "off_034mJOuhjIjMzVEUfpRaFN",
+      "offer_request_id": null,
+      "total_amount": "3052.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:35.652080Z",
+      "duration_minutes": 1205,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "SFO",
+          "destination": "TPE",
+          "departure": "2027-04-04T00:50:00",
+          "arrival": "2027-04-05T05:25:00",
+          "duration": "PT13H35M",
+          "marketing_airline": "JX",
+          "marketing_airline_name": "Starlux Airlines",
+          "operating_airline": "JX",
+          "operating_airline_name": "Starlux Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "ELUOT"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "ELUOT"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "TPE",
+          "destination": "NRT",
+          "departure": "2027-04-05T08:30:00",
+          "arrival": "2027-04-05T12:55:00",
+          "duration": "PT3H25M",
+          "marketing_airline": "JX",
+          "marketing_airline_name": "Starlux Airlines",
+          "operating_airline": "JX",
+          "operating_airline_name": "Starlux Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "ELUOT"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "ELUOT"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "3052.00"
+    },
+    {
+      "offer_id": "off_034mJOsTJ9Vqqz4OsfwtsH",
+      "offer_request_id": null,
+      "total_amount": "3243.07",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:38.131440Z",
+      "duration_minutes": 1695,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_011",
+          "origin": "SFO",
+          "destination": "SIN",
+          "departure": "2027-04-04T11:45:00",
+          "arrival": "2027-04-05T19:10:00",
+          "duration": "PT16H25M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_012",
+          "origin": "SIN",
+          "destination": "NRT",
+          "departure": "2027-04-05T23:55:00",
+          "arrival": "2027-04-06T08:00:00",
+          "duration": "PT7H5M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1200",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "3243.07"
+    },
+    {
+      "offer_id": "off_034mJOsTJ9Vqqz4OsfwtsG",
+      "offer_request_id": null,
+      "total_amount": "3243.07",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:40.523067Z",
+      "duration_minutes": 2495,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "SFO",
+          "destination": "SIN",
+          "departure": "2027-04-04T22:25:00",
+          "arrival": "2027-04-06T05:30:00",
+          "duration": "PT16H5M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "SIN",
+          "destination": "NRT",
+          "departure": "2027-04-06T23:55:00",
+          "arrival": "2027-04-07T08:00:00",
+          "duration": "PT7H5M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USOBAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1200",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "3243.07"
+    },
+    {
+      "offer_id": "off_034mJOsTJ9Vqqz4OsfwtsM",
+      "offer_request_id": null,
+      "total_amount": "3602.25",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:42.252687Z",
+      "duration_minutes": 885,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_023",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2027-04-04T11:05:00",
+          "arrival": "2027-04-04T12:37:00",
+          "duration": "PT1H32M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_024",
+          "origin": "LAX",
+          "destination": "NRT",
+          "departure": "2027-04-04T14:20:00",
+          "arrival": "2027-04-05T17:50:00",
+          "duration": "PT11H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1200",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "3602.25"
+    },
+    {
+      "offer_id": "off_034mJOsTJ9Vqqz4OsfwtsL",
+      "offer_request_id": null,
+      "total_amount": "3602.25",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:43.971160Z",
+      "duration_minutes": 1130,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2027-04-04T07:00:00",
+          "arrival": "2027-04-04T08:29:00",
+          "duration": "PT1H29M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "LAX",
+          "destination": "NRT",
+          "departure": "2027-04-04T14:20:00",
+          "arrival": "2027-04-05T17:50:00",
+          "duration": "PT11H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "L14USO1ZPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1200",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "3602.25"
+    },
+    {
+      "offer_id": "off_034mJOuhjIjMzVEUfpRaFP",
+      "offer_request_id": null,
+      "total_amount": "3883.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:44.890894Z",
+      "duration_minutes": 1845,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_025",
+          "origin": "SFO",
+          "destination": "YYC",
+          "departure": "2027-04-04T17:40:00",
+          "arrival": "2027-04-04T21:25:00",
+          "duration": "PT2H45M",
+          "marketing_airline": "WS",
+          "marketing_airline_name": "WestJet",
+          "operating_airline": "WS",
+          "operating_airline_name": "WestJet",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "RS0G6OPS"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "RS0G6OPS"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_026",
+          "origin": "YYC",
+          "destination": "NRT",
+          "departure": "2027-04-05T14:40:00",
+          "arrival": "2027-04-06T16:25:00",
+          "duration": "PT10H45M",
+          "marketing_airline": "WS",
+          "marketing_airline_name": "WestJet",
+          "operating_airline": "WS",
+          "operating_airline_name": "WestJet",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "RS0G6OPS"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "RS0G6OPS"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "3883.00"
+    },
+    {
+      "offer_id": "off_034mJOuhjIjMzVEUfpRaFR",
+      "offer_request_id": null,
+      "total_amount": "4018.60",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:45.826088Z",
+      "duration_minutes": 665,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_030",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T12:20:00",
+          "arrival": "2027-04-05T15:25:00",
+          "duration": "PT11H5M",
+          "marketing_airline": "NH",
+          "marketing_airline_name": "ANA",
+          "operating_airline": "NH",
+          "operating_airline_name": "ANA",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "NHX4IVOV"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "NHX4IVOV"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "4018.60"
+    },
+    {
+      "offer_id": "off_034mJOuhjIjMzVEUfpRaFQ",
+      "offer_request_id": null,
+      "total_amount": "4018.60",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:46.986951Z",
+      "duration_minutes": 680,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_029",
+          "origin": "SFO",
+          "destination": "NRT",
+          "departure": "2027-04-04T11:40:00",
+          "arrival": "2027-04-05T15:00:00",
+          "duration": "PT11H20M",
+          "marketing_airline": "NH",
+          "marketing_airline_name": "ANA",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "NHX4IVOV"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "NHX4IVOV"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "4018.60"
+    },
+    {
+      "offer_id": "off_034mJOsTJ9Vqqz4OsfwtsO",
+      "offer_request_id": null,
+      "total_amount": "5379.18",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:48.518328Z",
+      "duration_minutes": 1130,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_033",
+          "origin": "SFO",
+          "destination": "LAX",
+          "departure": "2027-04-04T07:00:00",
+          "arrival": "2027-04-04T08:29:00",
+          "duration": "PT1H29M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USO1APO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_034",
+          "origin": "LAX",
+          "destination": "NRT",
+          "departure": "2027-04-04T14:20:00",
+          "arrival": "2027-04-05T17:50:00",
+          "duration": "PT11H30M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USO1APO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USO1APO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5379.18"
+    },
+    {
+      "offer_id": "off_034mJOsTJ9Vqqz4OsfwtsV",
+      "offer_request_id": null,
+      "total_amount": "5643.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:50:50.858905Z",
+      "duration_minutes": 3135,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_047",
+          "origin": "SFO",
+          "destination": "SIN",
+          "departure": "2027-04-04T11:45:00",
+          "arrival": "2027-04-05T19:10:00",
+          "duration": "PT16H25M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USOBAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "ECOPREMIUM",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USOBAPO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_048",
+          "origin": "SIN",
+          "destination": "NRT",
+          "departure": "2027-04-06T23:55:00",
+          "arrival": "2027-04-07T08:00:00",
+          "duration": "PT7H5M",
+          "marketing_airline": "SQ",
+          "marketing_airline_name": "Singapore Airlines",
+          "operating_airline": "SQ",
+          "operating_airline_name": "Singapore Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USOBAPO"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECO",
+              "checked_bags": 2,
+              "fare_basis_code": "T12USOBAPO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "800",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0",
+          "penalty_currency": "AUD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5643.96"
+    },
+    {
+      "offer_id": "off_034mJOra2KwHcfPruv8xnc",
+      "offer_request_id": null,
+      "total_amount": "7000.72",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:51.000000Z",
+      "duration_minutes": 2460,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_053",
+          "origin": "SFO",
+          "destination": "ORD",
+          "departure": "2027-04-04T23:50:00",
+          "arrival": "2027-04-05T06:18:00",
+          "duration": "PT4H28M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJENC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJENC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_054",
+          "origin": "ORD",
+          "destination": "VIE",
+          "departure": "2027-04-05T16:20:00",
+          "arrival": "2027-04-06T08:15:00",
+          "duration": "PT8H55M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJENC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJENC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_055",
+          "origin": "VIE",
+          "destination": "NRT",
+          "departure": "2027-04-06T13:30:00",
+          "arrival": "2027-04-07T08:50:00",
+          "duration": "PT12H20M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJENC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJENC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "500",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "7000.26"
+    },
+    {
+      "offer_id": "off_034mJOra2KwHcfPruv8xnd",
+      "offer_request_id": null,
+      "total_amount": "7252.12",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:52.000000Z",
+      "duration_minutes": 2460,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_056",
+          "origin": "SFO",
+          "destination": "ORD",
+          "departure": "2027-04-04T23:50:00",
+          "arrival": "2027-04-05T06:18:00",
+          "duration": "PT4H28M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJERC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJERC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_057",
+          "origin": "ORD",
+          "destination": "VIE",
+          "departure": "2027-04-05T16:20:00",
+          "arrival": "2027-04-06T08:15:00",
+          "duration": "PT8H55M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJERC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJERC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_058",
+          "origin": "VIE",
+          "destination": "NRT",
+          "departure": "2027-04-06T13:30:00",
+          "arrival": "2027-04-07T08:50:00",
+          "duration": "PT12H20M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJERC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "EXOXJERC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "500",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "400",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "7251.91"
+    },
+    {
+      "offer_id": "off_034mJOra2KwHcfPruv8xng",
+      "offer_request_id": null,
+      "total_amount": "12143.74",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:53.000000Z",
+      "duration_minutes": 2455,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_069",
+          "origin": "SFO",
+          "destination": "EWR",
+          "departure": "2027-04-04T23:55:00",
+          "arrival": "2027-04-05T08:37:00",
+          "duration": "PT5H42M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJERC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJERC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_070",
+          "origin": "EWR",
+          "destination": "VIE",
+          "departure": "2027-04-05T17:40:00",
+          "arrival": "2027-04-06T07:50:00",
+          "duration": "PT8H10M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJERC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJERC"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_071",
+          "origin": "VIE",
+          "destination": "NRT",
+          "departure": "2027-04-06T13:30:00",
+          "arrival": "2027-04-07T08:50:00",
+          "duration": "PT12H20M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJERC"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJERC"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "500",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "400",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "12144.84"
+    },
+    {
+      "offer_id": "off_034mJOra2KwHcfPruv8xnh",
+      "offer_request_id": null,
+      "total_amount": "12397.82",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:54.000000Z",
+      "duration_minutes": 2455,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_072",
+          "origin": "SFO",
+          "destination": "EWR",
+          "departure": "2027-04-04T23:55:00",
+          "arrival": "2027-04-05T08:37:00",
+          "duration": "PT5H42M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJWFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJWFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_073",
+          "origin": "EWR",
+          "destination": "VIE",
+          "departure": "2027-04-05T17:40:00",
+          "arrival": "2027-04-06T07:50:00",
+          "duration": "PT8H10M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJWFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJWFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_074",
+          "origin": "VIE",
+          "destination": "NRT",
+          "departure": "2027-04-06T13:30:00",
+          "arrival": "2027-04-07T08:50:00",
+          "duration": "PT12H20M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJWFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GXOXJWFF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "12396.48"
+    },
+    {
+      "offer_id": "off_034mJOra2KwHcfPruv8xni",
+      "offer_request_id": null,
+      "total_amount": "18322.59",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:56.000000Z",
+      "duration_minutes": 3375,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_075",
+          "origin": "SFO",
+          "destination": "FRA",
+          "departure": "2027-04-04T14:40:00",
+          "arrival": "2027-04-05T10:25:00",
+          "duration": "PT10H45M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GFF77WW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GFF77WW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_076",
+          "origin": "FRA",
+          "destination": "YVR",
+          "departure": "2027-04-05T13:20:00",
+          "arrival": "2027-04-05T14:20:00",
+          "duration": "PT10H",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GFF77WW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GFF77WW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_077",
+          "origin": "YVR",
+          "destination": "NRT",
+          "departure": "2027-04-06T13:00:00",
+          "arrival": "2027-04-07T14:55:00",
+          "duration": "PT9H55M",
+          "marketing_airline": "AC",
+          "marketing_airline_name": "Air Canada",
+          "operating_airline": "AC",
+          "operating_airline_name": "Air Canada",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GFF77WW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "GFF77WW"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "18321.79"
+    }
+  ],
+  "content_hash": "33b02c800c3809c083e5528b36952d1eac327566480e38bf5704f82174490172"
+}

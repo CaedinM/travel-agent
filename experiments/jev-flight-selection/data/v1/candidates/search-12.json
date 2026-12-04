@@ -1,0 +1,1500 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-12",
+  "search": {
+    "id": "search-12",
+    "leg": {
+      "origin": "JFK",
+      "destination": "CDG",
+      "departure_date": "2027-04-18"
+    },
+    "travelers": 2,
+    "cabin_class": "premium_economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:51:21.870165+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJPYWhp7EHqK3MTBNwW",
+      "offer_request_id": null,
+      "total_amount": "678.26",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:57.452919Z",
+      "duration_minutes": 501,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T13:09:00",
+          "arrival": "2027-04-19T03:30:00",
+          "duration": "PT8H21M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "110.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "678.26"
+    },
+    {
+      "offer_id": "off_034mJPYWbmOzSki9CxVizI",
+      "offer_request_id": null,
+      "total_amount": "704.84",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:57.451572Z",
+      "duration_minutes": 501,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T13:09:00",
+          "arrival": "2027-04-19T03:30:00",
+          "duration": "PT8H21M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "120.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "704.84"
+    },
+    {
+      "offer_id": "off_034mJPYXO86u3TbOR263vM",
+      "offer_request_id": null,
+      "total_amount": "707.98",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:57.459721Z",
+      "duration_minutes": 501,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T13:09:00",
+          "arrival": "2027-04-19T03:30:00",
+          "duration": "PT8H21M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "120.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "120.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "707.98"
+    },
+    {
+      "offer_id": "off_034mJPYXC2gQPINa81FoXY",
+      "offer_request_id": null,
+      "total_amount": "715.48",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:20:57.458138Z",
+      "duration_minutes": 501,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T13:09:00",
+          "arrival": "2027-04-19T03:30:00",
+          "duration": "PT8H21M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "P20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_003",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_004",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_004"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "120.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "120.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "715.48"
+    },
+    {
+      "offer_id": "off_034mJPaimvD0eBoPTOzSHw",
+      "offer_request_id": null,
+      "total_amount": "1702.57",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:01.000000Z",
+      "duration_minutes": 705,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "JFK",
+          "destination": "MUC",
+          "departure": "2027-04-18T17:30:00",
+          "arrival": "2027-04-19T07:20:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_006",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2027-04-19T09:40:00",
+          "arrival": "2027-04-19T11:15:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "800",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1702.28"
+    },
+    {
+      "offer_id": "off_034mJPaimvD0eBoPTOzSHx",
+      "offer_request_id": null,
+      "total_amount": "1709.79",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:02.000000Z",
+      "duration_minutes": 680,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "JFK",
+          "destination": "VIE",
+          "departure": "2027-04-18T21:45:00",
+          "arrival": "2027-04-19T11:55:00",
+          "duration": "PT8H10M",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "VIE",
+          "destination": "CDG",
+          "departure": "2027-04-19T13:05:00",
+          "arrival": "2027-04-19T15:05:00",
+          "duration": "PT2H",
+          "marketing_airline": "OS",
+          "marketing_airline_name": "Austrian",
+          "operating_airline": "OS",
+          "operating_airline_name": "Austrian",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "800",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1709.50"
+    },
+    {
+      "offer_id": "off_034mJPaimvD0eBoPTOzSHy",
+      "offer_request_id": null,
+      "total_amount": "1791.63",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:03.000000Z",
+      "duration_minutes": 805,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "JFK",
+          "destination": "FRA",
+          "departure": "2027-04-18T21:50:00",
+          "arrival": "2027-04-19T11:45:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "FRA",
+          "destination": "MUC",
+          "departure": "2027-04-19T13:15:00",
+          "arrival": "2027-04-19T14:10:00",
+          "duration": "PT55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_011",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2027-04-19T15:40:00",
+          "arrival": "2027-04-19T17:15:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 1,
+              "fare_basis_code": "NLI90TBO"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "800",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "1791.34"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLB",
+      "offer_request_id": null,
+      "total_amount": "1969.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:05.728705Z",
+      "duration_minutes": 465,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_013",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T22:30:00",
+          "arrival": "2027-04-19T12:15:00",
+          "duration": "PT7H45M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KLX91NP1"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KLX91NP1"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "1969.00"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLA",
+      "offer_request_id": null,
+      "total_amount": "1969.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:07.218680Z",
+      "duration_minutes": 470,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_012",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T19:15:00",
+          "arrival": "2027-04-19T09:05:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KLX91NP1"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KLX91NP1"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "1969.00"
+    },
+    {
+      "offer_id": "off_034mJPaimvD0eBoPTOzSHz",
+      "offer_request_id": null,
+      "total_amount": "2381.89",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:07.000000Z",
+      "duration_minutes": 705,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_014",
+          "origin": "JFK",
+          "destination": "MUC",
+          "departure": "2027-04-18T17:30:00",
+          "arrival": "2027-04-19T07:20:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_015",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2027-04-19T09:40:00",
+          "arrival": "2027-04-19T11:15:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2381.30"
+    },
+    {
+      "offer_id": "off_034mJPaimvD0eBoPTOzSI1",
+      "offer_request_id": null,
+      "total_amount": "2470.95",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:08.000000Z",
+      "duration_minutes": 805,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_018",
+          "origin": "JFK",
+          "destination": "FRA",
+          "departure": "2027-04-18T21:50:00",
+          "arrival": "2027-04-19T11:45:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_019",
+          "origin": "FRA",
+          "destination": "MUC",
+          "departure": "2027-04-19T13:15:00",
+          "arrival": "2027-04-19T14:10:00",
+          "duration": "PT55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_020",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2027-04-19T15:40:00",
+          "arrival": "2027-04-19T17:15:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TRG"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2470.36"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLD",
+      "offer_request_id": null,
+      "total_amount": "2529.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:11.125303Z",
+      "duration_minutes": 465,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_022",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T22:30:00",
+          "arrival": "2027-04-19T12:15:00",
+          "duration": "PT7H45M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KLX91RP1"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "KLX91RP1"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "2529.00"
+    },
+    {
+      "offer_id": "off_034mJPaimvD0eBoPTOzSI4",
+      "offer_request_id": null,
+      "total_amount": "2789.21",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:11.000000Z",
+      "duration_minutes": 805,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_027",
+          "origin": "JFK",
+          "destination": "FRA",
+          "departure": "2027-04-18T21:50:00",
+          "arrival": "2027-04-19T11:45:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "PREMIUM-ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_028",
+          "origin": "FRA",
+          "destination": "MUC",
+          "departure": "2027-04-19T13:15:00",
+          "arrival": "2027-04-19T14:10:00",
+          "duration": "PT55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_029",
+          "origin": "MUC",
+          "destination": "CDG",
+          "departure": "2027-04-19T15:40:00",
+          "arrival": "2027-04-19T17:15:00",
+          "duration": "PT1H35M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "ECONOMY",
+              "checked_bags": 2,
+              "fare_basis_code": "NLE50TFF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2789.88"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLG",
+      "offer_request_id": null,
+      "total_amount": "5409.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:13.727198Z",
+      "duration_minutes": 470,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_041",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T20:10:00",
+          "arrival": "2027-04-19T10:00:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "5409.00"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLQ",
+      "offer_request_id": null,
+      "total_amount": "5418.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:14.800446Z",
+      "duration_minutes": 870,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_060",
+          "origin": "JFK",
+          "destination": "MSP",
+          "departure": "2027-04-18T11:25:00",
+          "arrival": "2027-04-18T13:39:00",
+          "duration": "PT3H14M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_061",
+          "origin": "MSP",
+          "destination": "CDG",
+          "departure": "2027-04-18T16:30:00",
+          "arrival": "2027-04-19T07:55:00",
+          "duration": "PT8H25M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "5418.00"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLK",
+      "offer_request_id": null,
+      "total_amount": "5418.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:16.282568Z",
+      "duration_minutes": 1215,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_048",
+          "origin": "JFK",
+          "destination": "ATL",
+          "departure": "2027-04-18T06:00:00",
+          "arrival": "2027-04-18T08:32:00",
+          "duration": "PT2H32M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_049",
+          "origin": "ATL",
+          "destination": "CDG",
+          "departure": "2027-04-18T17:35:00",
+          "arrival": "2027-04-19T08:15:00",
+          "duration": "PT8H40M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09KPJ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "5418.00"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLR",
+      "offer_request_id": null,
+      "total_amount": "6199.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:17.427684Z",
+      "duration_minutes": 470,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_062",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T20:10:00",
+          "arrival": "2027-04-19T10:00:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09HPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09HPJ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "6199.00"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLV",
+      "offer_request_id": null,
+      "total_amount": "6208.00",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:18.822788Z",
+      "duration_minutes": 940,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_069",
+          "origin": "JFK",
+          "destination": "ATL",
+          "departure": "2027-04-18T14:55:00",
+          "arrival": "2027-04-18T17:30:00",
+          "duration": "PT2H35M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09HPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09HPJ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_070",
+          "origin": "ATL",
+          "destination": "CDG",
+          "departure": "2027-04-18T21:55:00",
+          "arrival": "2027-04-19T12:35:00",
+          "duration": "PT8H40M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09HPJ"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "WLN09HPJ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "6208.00"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLc",
+      "offer_request_id": null,
+      "total_amount": "7118.80",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:20.215088Z",
+      "duration_minutes": 740,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_083",
+          "origin": "JFK",
+          "destination": "OSL",
+          "departure": "2027-04-18T17:10:00",
+          "arrival": "2027-04-19T06:45:00",
+          "duration": "PT7H35M",
+          "marketing_airline": "SK",
+          "marketing_airline_name": "SAS",
+          "operating_airline": "SK",
+          "operating_airline_name": "SAS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_084",
+          "origin": "OSL",
+          "destination": "CDG",
+          "departure": "2027-04-19T09:00:00",
+          "arrival": "2027-04-19T11:30:00",
+          "duration": "PT2H30M",
+          "marketing_airline": "SK",
+          "marketing_airline_name": "SAS",
+          "operating_airline": "SK",
+          "operating_airline_name": "SAS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "7118.80"
+    },
+    {
+      "offer_id": "off_034mJPbq62X0XXVMWUGWLd",
+      "offer_request_id": null,
+      "total_amount": "7151.80",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:51:21.756707Z",
+      "duration_minutes": 660,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_085",
+          "origin": "JFK",
+          "destination": "CPH",
+          "departure": "2027-04-18T17:25:00",
+          "arrival": "2027-04-19T07:10:00",
+          "duration": "PT7H45M",
+          "marketing_airline": "SK",
+          "marketing_airline_name": "SAS",
+          "operating_airline": "SK",
+          "operating_airline_name": "SAS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_086",
+          "origin": "CPH",
+          "destination": "CDG",
+          "departure": "2027-04-19T08:25:00",
+          "arrival": "2027-04-19T10:25:00",
+          "duration": "PT2H",
+          "marketing_airline": "SK",
+          "marketing_airline_name": "SAS",
+          "operating_airline": "SK",
+          "operating_airline_name": "SAS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "Premium Economy",
+              "checked_bags": 2,
+              "fare_basis_code": "YAEOWPF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "7151.80"
+    }
+  ],
+  "content_hash": "404e1b9f2d8981fff2156beb651ce8b93e492b188c5c417e2563fad9003c6881"
+}

@@ -12,7 +12,10 @@ from evals.contracts import EvaluationReport, Scenario
 from evals.state import validate_state
 
 
-def load_scenarios(path: Path = Path("evals/scenarios/v1.json")) -> tuple[Scenario, ...]:
+SCENARIO_DIRECTORY = Path(__file__).resolve().parent / "scenarios"
+
+
+def load_scenarios(path: Path = SCENARIO_DIRECTORY / "conversations" / "v1.json") -> tuple[Scenario, ...]:
     raw = json.loads(path.read_text())
     scenarios = tuple(
         Scenario(
@@ -25,7 +28,7 @@ def load_scenarios(path: Path = Path("evals/scenarios/v1.json")) -> tuple[Scenar
     return scenarios
 
 
-def load_turn_cases(path: Path = Path("evals/scenarios/turns/v1.json")) -> tuple[Scenario, ...]:
+def load_turn_cases(path: Path = SCENARIO_DIRECTORY / "turns" / "v1.json") -> tuple[Scenario, ...]:
     """Load turn-level fixtures whose custom state is validated before execution."""
     return load_scenarios(path)
 

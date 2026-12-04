@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {
+      "case_id": "search-01-bags_and_schedule",
+      "previous_input_hash": "d5e926a35e7243e043cec76e405fda37a6d87bd626ae710ec387b001c8992c45",
+      "new_input_hash": "0e6b55efb26ea7b4493209e49684b4563810248a0ec99ccf1915d5bae3f5098b",
+      "previous_optimal_offer_id": "synthetic_search-01_C",
+      "previous_human_label_notes": "Cheapest nonstop option that does not depart too early in the morning.",
+      "status": "needs_human_reconfirmation_after_prompt_change"
+    }
+  ]
+}

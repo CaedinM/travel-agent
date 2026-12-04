@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-09",
+  "search": {
+    "id": "search-09",
+    "leg": {
+      "origin": "ORD",
+      "destination": "DEN",
+      "departure_date": "2027-03-07"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:50:02.944080+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-09_F",
+      "offer_request_id": null,
+      "total_amount": "86.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 165,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T17:00:00",
+          "arrival": "2027-03-07T18:45:00",
+          "duration": "PT165M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-09_A",
+      "offer_request_id": null,
+      "total_amount": "78.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 160,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T06:10:00",
+          "arrival": "2027-03-07T07:50:00",
+          "duration": "PT160M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-09_B",
+      "offer_request_id": null,
+      "total_amount": "98.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 170,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T09:30:00",
+          "arrival": "2027-03-07T11:20:00",
+          "duration": "PT170M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-09_D",
+      "offer_request_id": null,
+      "total_amount": "114.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 160,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T08:30:00",
+          "arrival": "2027-03-07T10:10:00",
+          "duration": "PT160M",
+          "marketing_airline": "UA",
+          "marketing_airline_name": "United Airlines",
+          "operating_airline": "UA",
+          "operating_airline_name": "United Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-09_E",
+      "offer_request_id": null,
+      "total_amount": "66.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 340,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "ORD",
+          "destination": "DFW",
+          "departure": "2027-03-07T11:00:00",
+          "arrival": "2027-03-07T12:20:00",
+          "duration": "PT80M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "DFW",
+          "destination": "DEN",
+          "departure": "2027-03-07T13:50:00",
+          "arrival": "2027-03-07T15:40:00",
+          "duration": "PT170M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-09_C",
+      "offer_request_id": null,
+      "total_amount": "94.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 180,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T10:00:00",
+          "arrival": "2027-03-07T12:00:00",
+          "duration": "PT180M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "3b70b7377228fb9fea35341d907bf54419dd08c9bc22139c32b09b884ea38d36"
+}

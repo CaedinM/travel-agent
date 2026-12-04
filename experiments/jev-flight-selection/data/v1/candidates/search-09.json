@@ -1,0 +1,964 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-09",
+  "search": {
+    "id": "search-09",
+    "leg": {
+      "origin": "ORD",
+      "destination": "DEN",
+      "departure_date": "2027-03-07"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:50:02.944080+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJNnZ25aWa1DooQPtdQ",
+      "offer_request_id": null,
+      "total_amount": "78.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:48.150264Z",
+      "duration_minutes": 149,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T04:38:00",
+          "arrival": "2027-03-07T06:07:00",
+          "duration": "PT2H29M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "78.96"
+    },
+    {
+      "offer_id": "off_034mJNnYjxRo6kO6LtYXTs",
+      "offer_request_id": null,
+      "total_amount": "79.47",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:48.147216Z",
+      "duration_minutes": 149,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T04:38:00",
+          "arrival": "2027-03-07T06:07:00",
+          "duration": "PT2H29M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "79.47"
+    },
+    {
+      "offer_id": "off_034mJNnYdujZHemCCO3KNs",
+      "offer_request_id": null,
+      "total_amount": "80.80",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:48.146319Z",
+      "duration_minutes": 149,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T04:38:00",
+          "arrival": "2027-03-07T06:07:00",
+          "duration": "PT2H29M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "80.80"
+    },
+    {
+      "offer_id": "off_034mJNnYq0A2vq00VPBAtk",
+      "offer_request_id": null,
+      "total_amount": "81.22",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:19:48.148207Z",
+      "duration_minutes": 149,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "ORD",
+          "destination": "DEN",
+          "departure": "2027-03-07T04:38:00",
+          "arrival": "2027-03-07T06:07:00",
+          "duration": "PT2H29M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 1,
+              "fare_basis_code": "Y20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "10.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "81.22"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO48",
+      "offer_request_id": null,
+      "total_amount": "337.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:51.403171Z",
+      "duration_minutes": 597,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_005",
+          "origin": "ORD",
+          "destination": "SAN",
+          "departure": "2027-03-07T14:54:00",
+          "arrival": "2027-03-07T17:19:00",
+          "duration": "PT4H25M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVBN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_006",
+          "origin": "SAN",
+          "destination": "DEN",
+          "departure": "2027-03-07T20:29:00",
+          "arrival": "2027-03-07T23:51:00",
+          "duration": "PT2H22M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "337.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4B",
+      "offer_request_id": null,
+      "total_amount": "378.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:52.360609Z",
+      "duration_minutes": 496,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_011",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T08:00:00",
+          "arrival": "2027-03-07T10:40:00",
+          "duration": "PT4H40M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVBN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_012",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T11:30:00",
+          "arrival": "2027-03-07T15:16:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "378.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4A",
+      "offer_request_id": null,
+      "total_amount": "378.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:53.313076Z",
+      "duration_minutes": 511,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_009",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T15:09:00",
+          "arrival": "2027-03-07T17:51:00",
+          "duration": "PT4H42M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVBN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_010",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T18:50:00",
+          "arrival": "2027-03-07T22:40:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "378.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO49",
+      "offer_request_id": null,
+      "total_amount": "378.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:54.154197Z",
+      "duration_minutes": 616,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T06:00:00",
+          "arrival": "2027-03-07T08:39:00",
+          "duration": "PT4H39M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVBN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T11:30:00",
+          "arrival": "2027-03-07T15:16:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVBN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "378.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4C",
+      "offer_request_id": null,
+      "total_amount": "422.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:55.060178Z",
+      "duration_minutes": 597,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_013",
+          "origin": "ORD",
+          "destination": "SAN",
+          "departure": "2027-03-07T14:54:00",
+          "arrival": "2027-03-07T17:19:00",
+          "duration": "PT4H25M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_014",
+          "origin": "SAN",
+          "destination": "DEN",
+          "departure": "2027-03-07T20:29:00",
+          "arrival": "2027-03-07T23:51:00",
+          "duration": "PT2H22M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "422.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4F",
+      "offer_request_id": null,
+      "total_amount": "473.21",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:56.436940Z",
+      "duration_minutes": 496,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_019",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T08:00:00",
+          "arrival": "2027-03-07T10:40:00",
+          "duration": "PT4H40M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_020",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T11:30:00",
+          "arrival": "2027-03-07T15:16:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "473.21"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4E",
+      "offer_request_id": null,
+      "total_amount": "473.21",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:57.300445Z",
+      "duration_minutes": 511,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_017",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T15:09:00",
+          "arrival": "2027-03-07T17:51:00",
+          "duration": "PT4H42M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_018",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T18:50:00",
+          "arrival": "2027-03-07T22:40:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "473.21"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4D",
+      "offer_request_id": null,
+      "total_amount": "473.21",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:58.161745Z",
+      "duration_minutes": 616,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_015",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T06:00:00",
+          "arrival": "2027-03-07T08:39:00",
+          "duration": "PT4H39M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMN"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_016",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T11:30:00",
+          "arrival": "2027-03-07T15:16:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVMN"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "473.21"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4G",
+      "offer_request_id": null,
+      "total_amount": "577.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:49:59.307521Z",
+      "duration_minutes": 597,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "ORD",
+          "destination": "SAN",
+          "departure": "2027-03-07T14:54:00",
+          "arrival": "2027-03-07T17:19:00",
+          "duration": "PT4H25M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "SAN",
+          "destination": "DEN",
+          "departure": "2027-03-07T20:29:00",
+          "arrival": "2027-03-07T23:51:00",
+          "duration": "PT2H22M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH2OASMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "577.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4J",
+      "offer_request_id": null,
+      "total_amount": "633.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:50:00.641344Z",
+      "duration_minutes": 496,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_027",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T08:00:00",
+          "arrival": "2027-03-07T10:40:00",
+          "duration": "PT4H40M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_028",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T11:30:00",
+          "arrival": "2027-03-07T15:16:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "633.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4I",
+      "offer_request_id": null,
+      "total_amount": "633.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:50:01.873163Z",
+      "duration_minutes": 511,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_025",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T15:09:00",
+          "arrival": "2027-03-07T17:51:00",
+          "duration": "PT4H42M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_026",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T18:50:00",
+          "arrival": "2027-03-07T22:40:00",
+          "duration": "PT2H50M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "633.20"
+    },
+    {
+      "offer_id": "off_034mJNpmBfWw0MR8bxUO4H",
+      "offer_request_id": null,
+      "total_amount": "633.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": "2026-10-26T00:50:02.822278Z",
+      "duration_minutes": 616,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_023",
+          "origin": "ORD",
+          "destination": "SEA",
+          "departure": "2027-03-07T06:00:00",
+          "arrival": "2027-03-07T08:39:00",
+          "duration": "PT4H39M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "QH5OAVMR"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_024",
+          "origin": "SEA",
+          "destination": "DEN",
+          "departure": "2027-03-07T11:30:00",
+          "arrival": "2027-03-07T15:16:00",
+          "duration": "PT2H46M",
+          "marketing_airline": "AS",
+          "marketing_airline_name": "Alaska Airlines",
+          "operating_airline": "AS",
+          "operating_airline_name": "Alaska Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "Economy",
+              "checked_bags": 0,
+              "fare_basis_code": "SH2OAVMR"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {},
+      "details_status": "ok",
+      "price_before_details": "633.20"
+    }
+  ],
+  "content_hash": "e893a830a22742ddcf4c0573f2dcbb3eb6ea4ce14ae5b2a232a538d20a40c503"
+}

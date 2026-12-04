@@ -23,3 +23,6 @@ FLIGHT_SELECTOR_LLM = ChatOpenAI(
 # Slower and pricier. Reserved for the reasoning that carries the conversation:
 # the orchestrator, which juggles state, itinerary rules and the user.
 POWERFUL_LLM = "openai:gpt-5"
+
+# Explicit input budget for the per-leg selector; never truncate candidate offers.
+FLIGHT_SELECTION_MAX_INPUT_TOKENS = 100_000

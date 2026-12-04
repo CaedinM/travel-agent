@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "dataset_version": "v4",
+  "created_on": "2026-10-25",
+  "environment": "test",
+  "searches": [
+    {
+      "id": "search-01",
+      "leg": {
+        "origin": "SFO",
+        "destination": "LAX",
+        "departure_date": "2026-11-15"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-02",
+      "leg": {
+        "origin": "JFK",
+        "destination": "LAX",
+        "departure_date": "2026-11-29"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-03",
+      "leg": {
+        "origin": "BOS",
+        "destination": "MIA",
+        "departure_date": "2026-12-13"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-04",
+      "leg": {
+        "origin": "LHR",
+        "destination": "CDG",
+        "departure_date": "2026-12-27"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-05",
+      "leg": {
+        "origin": "CDG",
+        "destination": "FCO",
+        "departure_date": "2027-01-10"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-06",
+      "leg": {
+        "origin": "AMS",
+        "destination": "BCN",
+        "departure_date": "2027-01-24"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-07",
+      "leg": {
+        "origin": "NRT",
+        "destination": "ICN",
+        "departure_date": "2027-02-07"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-08",
+      "leg": {
+        "origin": "SYD",
+        "destination": "MEL",
+        "departure_date": "2027-02-21"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-09",
+      "leg": {
+        "origin": "ORD",
+        "destination": "DEN",
+        "departure_date": "2027-03-07"
+      },
+      "travelers": 1,
+      "cabin_class": "economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-10",
+      "leg": {
+        "origin": "LHR",
+        "destination": "JFK",
+        "departure_date": "2027-03-21"
+      },
+      "travelers": 2,
+      "cabin_class": "premium_economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-11",
+      "leg": {
+        "origin": "SFO",
+        "destination": "NRT",
+        "departure_date": "2027-04-04"
+      },
+      "travelers": 2,
+      "cabin_class": "premium_economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-12",
+      "leg": {
+        "origin": "JFK",
+        "destination": "CDG",
+        "departure_date": "2027-04-18"
+      },
+      "travelers": 2,
+      "cabin_class": "premium_economy",
+      "max_connections": 2
+    },
+    {
+      "id": "search-13",
+      "leg": {
+        "origin": "JFK",
+        "destination": "LHR",
+        "departure_date": "2027-05-02"
+      },
+      "travelers": 2,
+      "cabin_class": "business",
+      "max_connections": 2
+    },
+    {
+      "id": "search-14",
+      "leg": {
+        "origin": "LAX",
+        "destination": "SYD",
+        "departure_date": "2027-05-16"
+      },
+      "travelers": 3,
+      "cabin_class": "business",
+      "max_connections": 2
+    },
+    {
+      "id": "search-15",
+      "leg": {
+        "origin": "LHR",
+        "destination": "DXB",
+        "departure_date": "2027-05-30"
+      },
+      "travelers": 3,
+      "cabin_class": "first",
+      "max_connections": 2
+    }
+  ]
+}

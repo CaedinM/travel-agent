@@ -1,0 +1,4298 @@
+{
+  "schema_version": 1,
+  "search": {
+    "id": "search-03",
+    "leg": {
+      "origin": "BOS",
+      "destination": "MIA",
+      "departure_date": "2026-12-13"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:47:58.559845+00:00",
+  "environment": "test",
+  "offer_request_id": "orq_0000BBmnYol2jDb9zCF0F6",
+  "response": {
+    "id": "orq_0000BBmnYol2jDb9zCF0F6",
+    "live_mode": false,
+    "offers": [
+      {
+        "id": "off_034mJKWFtC1N98rL30sZ7I",
+        "total_amount": "98.80",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:38.840345Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "20.00",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "20.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT3H17M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T09:17:00",
+                "arriving_at": "2026-12-13T12:34:00",
+                "duration": "PT3H17M",
+                "marketing_carrier_flight_number": "3179",
+                "operating_carrier_flight_number": "3179",
+                "id": "segment_001",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "IB",
+                  "name": "Iberia"
+                },
+                "operating_carrier": {
+                  "iata_code": "IB",
+                  "name": "Iberia"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKWFV1APqmPiQyuTDc",
+        "total_amount": "100.90",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:38.836715Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "20.00",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT3H17M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T09:17:00",
+                "arriving_at": "2026-12-13T12:34:00",
+                "duration": "PT3H17M",
+                "marketing_carrier_flight_number": "1079",
+                "operating_carrier_flight_number": "1079",
+                "id": "segment_002",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKWFzEjbyETFCWbnhw",
+        "total_amount": "104.15",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:38.841499Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT3H17M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T09:17:00",
+                "arriving_at": "2026-12-13T12:34:00",
+                "duration": "PT3H17M",
+                "marketing_carrier_flight_number": "118",
+                "operating_carrier_flight_number": "118",
+                "id": "segment_003",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AA",
+                  "name": "American Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AA",
+                  "name": "American Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKWFh6atUxdWjzWy9o",
+        "total_amount": "104.39",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:38.837830Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "20.00",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT3H17M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T09:17:00",
+                "arriving_at": "2026-12-13T12:34:00",
+                "duration": "PT3H17M",
+                "marketing_carrier_flight_number": "0109",
+                "operating_carrier_flight_number": "0109",
+                "id": "segment_004",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "BA",
+                  "name": "British Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "BA",
+                  "name": "British Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Ai",
+        "total_amount": "1207.49",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT17H21M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_005",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ELA8TZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:48:00",
+                "arriving_at": "2026-12-14T00:55:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0740",
+                "operating_carrier_flight_number": "0740",
+                "id": "segment_006",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Aj",
+        "total_amount": "1207.49",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT11H33M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_007",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ELA8TZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T16:00:00",
+                "arriving_at": "2026-12-13T19:07:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0240",
+                "operating_carrier_flight_number": "0240",
+                "id": "segment_008",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Ak",
+        "total_amount": "1207.49",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT10H12M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T14:43:00",
+                "arriving_at": "2026-12-13T20:41:00",
+                "duration": "PT5H58M",
+                "marketing_carrier_flight_number": "0705",
+                "operating_carrier_flight_number": "0705",
+                "id": "segment_009",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ELA8TZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:48:00",
+                "arriving_at": "2026-12-14T00:55:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0740",
+                "operating_carrier_flight_number": "0740",
+                "id": "segment_010",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Al",
+        "total_amount": "1238.67",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT20H42M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T14:43:00",
+                "arriving_at": "2026-12-13T20:41:00",
+                "duration": "PT5H58M",
+                "marketing_carrier_flight_number": "0705",
+                "operating_carrier_flight_number": "0705",
+                "id": "segment_011",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "WLA2TZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-14T08:16:00",
+                "arriving_at": "2026-12-14T11:25:00",
+                "duration": "PT3H9M",
+                "marketing_carrier_flight_number": "0226",
+                "operating_carrier_flight_number": "0226",
+                "id": "segment_012",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Am",
+        "total_amount": "1352.62",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT20H42M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T14:43:00",
+                "arriving_at": "2026-12-13T20:41:00",
+                "duration": "PT5H58M",
+                "marketing_carrier_flight_number": "0705",
+                "operating_carrier_flight_number": "0705",
+                "id": "segment_013",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "QLAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-14T08:16:00",
+                "arriving_at": "2026-12-14T11:25:00",
+                "duration": "PT3H9M",
+                "marketing_carrier_flight_number": "0226",
+                "operating_carrier_flight_number": "0226",
+                "id": "segment_014",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2An",
+        "total_amount": "1352.62",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT17H21M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_015",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "QLAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:48:00",
+                "arriving_at": "2026-12-14T00:55:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0740",
+                "operating_carrier_flight_number": "0740",
+                "id": "segment_016",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Ao",
+        "total_amount": "1352.62",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT11H33M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_017",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "QLAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T16:00:00",
+                "arriving_at": "2026-12-13T19:07:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0240",
+                "operating_carrier_flight_number": "0240",
+                "id": "segment_018",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Ap",
+        "total_amount": "1352.62",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT10H12M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T14:43:00",
+                "arriving_at": "2026-12-13T20:41:00",
+                "duration": "PT5H58M",
+                "marketing_carrier_flight_number": "0705",
+                "operating_carrier_flight_number": "0705",
+                "id": "segment_019",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "QLAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:48:00",
+                "arriving_at": "2026-12-14T00:55:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0740",
+                "operating_carrier_flight_number": "0740",
+                "id": "segment_020",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "ULAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Aq",
+        "total_amount": "1893.34",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT17H4M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_021",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:31:00",
+                "arriving_at": "2026-12-14T00:38:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0432",
+                "operating_carrier_flight_number": "0432",
+                "id": "segment_022",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Ar",
+        "total_amount": "1893.34",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT14H3M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_023",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T18:30:00",
+                "arriving_at": "2026-12-13T21:37:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0441",
+                "operating_carrier_flight_number": "0441",
+                "id": "segment_024",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2As",
+        "total_amount": "1893.34",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT9H55M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T14:43:00",
+                "arriving_at": "2026-12-13T20:41:00",
+                "duration": "PT5H58M",
+                "marketing_carrier_flight_number": "0705",
+                "operating_carrier_flight_number": "0705",
+                "id": "segment_025",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:31:00",
+                "arriving_at": "2026-12-14T00:38:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0432",
+                "operating_carrier_flight_number": "0432",
+                "id": "segment_026",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2At",
+        "total_amount": "2029.86",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "200",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT13H48M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_027",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "BAAAOY1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T18:15:00",
+                "arriving_at": "2026-12-13T21:22:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0427",
+                "operating_carrier_flight_number": "0427",
+                "id": "segment_028",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "BAAAOZ1N",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Au",
+        "total_amount": "2085.77",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT17H4M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_029",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOY1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:31:00",
+                "arriving_at": "2026-12-14T00:38:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0432",
+                "operating_carrier_flight_number": "0432",
+                "id": "segment_030",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Av",
+        "total_amount": "2085.77",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT14H3M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_031",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOY1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T18:30:00",
+                "arriving_at": "2026-12-13T21:37:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0441",
+                "operating_carrier_flight_number": "0441",
+                "id": "segment_032",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Aw",
+        "total_amount": "2085.77",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT9H55M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T14:43:00",
+                "arriving_at": "2026-12-13T20:41:00",
+                "duration": "PT5H58M",
+                "marketing_carrier_flight_number": "0705",
+                "operating_carrier_flight_number": "0705",
+                "id": "segment_033",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOY1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T21:31:00",
+                "arriving_at": "2026-12-14T00:38:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0432",
+                "operating_carrier_flight_number": "0432",
+                "id": "segment_034",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "MAAAOZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJKXaMDfeHi5Ynqu2Ax",
+        "total_amount": "2213.69",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:17:39.000000Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "600",
+            "penalty_currency": "USD"
+          },
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "0.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT13H48M",
+            "segments": [
+              {
+                "departing_at": "2026-12-13T07:34:00",
+                "arriving_at": "2026-12-13T13:33:00",
+                "duration": "PT5H59M",
+                "marketing_carrier_flight_number": "0312",
+                "operating_carrier_flight_number": "0312",
+                "id": "segment_035",
+                "origin": {
+                  "iata_code": "BOS",
+                  "time_zone": "America/New_York",
+                  "name": "General Edward Lawrence Logan International Airport"
+                },
+                "destination": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "BAAAOY1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2026-12-13T18:15:00",
+                "arriving_at": "2026-12-13T21:22:00",
+                "duration": "PT3H7M",
+                "marketing_carrier_flight_number": "0427",
+                "operating_carrier_flight_number": "0427",
+                "id": "segment_036",
+                "origin": {
+                  "iata_code": "PTY",
+                  "time_zone": "America/Panama",
+                  "name": "Tocumen International Airport"
+                },
+                "destination": {
+                  "iata_code": "MIA",
+                  "time_zone": "America/New_York",
+                  "name": "Miami International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CM",
+                  "name": "Copa Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "ECONOMY",
+                    "fare_basis_code": "BAAATZ1F",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      }
+    ]
+  },
+  "details": {
+    "off_034mJKWFtC1N98rL30sZ7I": {
+      "id": "off_034mJKWFtC1N98rL30sZ7I",
+      "total_amount": "98.80",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:38.840345Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT3H17M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T09:17:00",
+              "arriving_at": "2026-12-13T12:34:00",
+              "duration": "PT3H17M",
+              "marketing_carrier_flight_number": "3179",
+              "operating_carrier_flight_number": "3179",
+              "id": "segment_001",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "IB",
+                "name": "Iberia"
+              },
+              "operating_carrier": {
+                "iata_code": "IB",
+                "name": "Iberia"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKWFV1APqmPiQyuTDc": {
+      "id": "off_034mJKWFV1APqmPiQyuTDc",
+      "total_amount": "100.90",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:38.836715Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT3H17M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T09:17:00",
+              "arriving_at": "2026-12-13T12:34:00",
+              "duration": "PT3H17M",
+              "marketing_carrier_flight_number": "1079",
+              "operating_carrier_flight_number": "1079",
+              "id": "segment_002",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_001",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_002"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    },
+    "off_034mJKWFzEjbyETFCWbnhw": {
+      "id": "off_034mJKWFzEjbyETFCWbnhw",
+      "total_amount": "104.15",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:38.841499Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT3H17M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T09:17:00",
+              "arriving_at": "2026-12-13T12:34:00",
+              "duration": "PT3H17M",
+              "marketing_carrier_flight_number": "118",
+              "operating_carrier_flight_number": "118",
+              "id": "segment_003",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AA",
+                "name": "American Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AA",
+                "name": "American Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKWFh6atUxdWjzWy9o": {
+      "id": "off_034mJKWFh6atUxdWjzWy9o",
+      "total_amount": "104.39",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:38.837830Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "20.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT3H17M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T09:17:00",
+              "arriving_at": "2026-12-13T12:34:00",
+              "duration": "PT3H17M",
+              "marketing_carrier_flight_number": "0109",
+              "operating_carrier_flight_number": "0109",
+              "id": "segment_004",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "BA",
+                "name": "British Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "BA",
+                "name": "British Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_002",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_004"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Ak": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Ak",
+      "total_amount": "1207.49",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:41.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT10H12M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T14:43:00",
+              "arriving_at": "2026-12-13T20:41:00",
+              "duration": "PT5H58M",
+              "marketing_carrier_flight_number": "0705",
+              "operating_carrier_flight_number": "0705",
+              "id": "segment_009",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ELA8TZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:48:00",
+              "arriving_at": "2026-12-14T00:55:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0740",
+              "operating_carrier_flight_number": "0740",
+              "id": "segment_010",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Aj": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Aj",
+      "total_amount": "1207.49",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:42.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT11H33M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_007",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ELA8TZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T16:00:00",
+              "arriving_at": "2026-12-13T19:07:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0240",
+              "operating_carrier_flight_number": "0240",
+              "id": "segment_008",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Ai": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Ai",
+      "total_amount": "1207.49",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:43.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT17H21M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_005",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ELA8TZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:48:00",
+              "arriving_at": "2026-12-14T00:55:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0740",
+              "operating_carrier_flight_number": "0740",
+              "id": "segment_006",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Al": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Al",
+      "total_amount": "1238.67",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:44.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT20H42M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T14:43:00",
+              "arriving_at": "2026-12-13T20:41:00",
+              "duration": "PT5H58M",
+              "marketing_carrier_flight_number": "0705",
+              "operating_carrier_flight_number": "0705",
+              "id": "segment_011",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "WLA2TZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-14T08:16:00",
+              "arriving_at": "2026-12-14T11:25:00",
+              "duration": "PT3H9M",
+              "marketing_carrier_flight_number": "0226",
+              "operating_carrier_flight_number": "0226",
+              "id": "segment_012",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Ap": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Ap",
+      "total_amount": "1352.62",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:45.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT10H12M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T14:43:00",
+              "arriving_at": "2026-12-13T20:41:00",
+              "duration": "PT5H58M",
+              "marketing_carrier_flight_number": "0705",
+              "operating_carrier_flight_number": "0705",
+              "id": "segment_019",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "QLAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:48:00",
+              "arriving_at": "2026-12-14T00:55:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0740",
+              "operating_carrier_flight_number": "0740",
+              "id": "segment_020",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Ao": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Ao",
+      "total_amount": "1352.62",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:46.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT11H33M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_017",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "QLAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T16:00:00",
+              "arriving_at": "2026-12-13T19:07:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0240",
+              "operating_carrier_flight_number": "0240",
+              "id": "segment_018",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2An": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2An",
+      "total_amount": "1352.62",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:47.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT17H21M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_015",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "QLAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:48:00",
+              "arriving_at": "2026-12-14T00:55:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0740",
+              "operating_carrier_flight_number": "0740",
+              "id": "segment_016",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Am": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Am",
+      "total_amount": "1352.62",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:48.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT20H42M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T14:43:00",
+              "arriving_at": "2026-12-13T20:41:00",
+              "duration": "PT5H58M",
+              "marketing_carrier_flight_number": "0705",
+              "operating_carrier_flight_number": "0705",
+              "id": "segment_013",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "QLAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-14T08:16:00",
+              "arriving_at": "2026-12-14T11:25:00",
+              "duration": "PT3H9M",
+              "marketing_carrier_flight_number": "0226",
+              "operating_carrier_flight_number": "0226",
+              "id": "segment_014",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "ULAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2As": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2As",
+      "total_amount": "1893.34",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:49.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT9H55M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T14:43:00",
+              "arriving_at": "2026-12-13T20:41:00",
+              "duration": "PT5H58M",
+              "marketing_carrier_flight_number": "0705",
+              "operating_carrier_flight_number": "0705",
+              "id": "segment_025",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:31:00",
+              "arriving_at": "2026-12-14T00:38:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0432",
+              "operating_carrier_flight_number": "0432",
+              "id": "segment_026",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Ar": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Ar",
+      "total_amount": "1893.34",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:51.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT14H3M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_023",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T18:30:00",
+              "arriving_at": "2026-12-13T21:37:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0441",
+              "operating_carrier_flight_number": "0441",
+              "id": "segment_024",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Aq": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Aq",
+      "total_amount": "1893.34",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:52.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT17H4M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_021",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:31:00",
+              "arriving_at": "2026-12-14T00:38:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0432",
+              "operating_carrier_flight_number": "0432",
+              "id": "segment_022",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2At": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2At",
+      "total_amount": "2029.86",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:53.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "200",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT13H48M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_027",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "BAAAOY1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T18:15:00",
+              "arriving_at": "2026-12-13T21:22:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0427",
+              "operating_carrier_flight_number": "0427",
+              "id": "segment_028",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "BAAAOZ1N",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Aw": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Aw",
+      "total_amount": "2085.77",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:54.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT9H55M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T14:43:00",
+              "arriving_at": "2026-12-13T20:41:00",
+              "duration": "PT5H58M",
+              "marketing_carrier_flight_number": "0705",
+              "operating_carrier_flight_number": "0705",
+              "id": "segment_033",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOY1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:31:00",
+              "arriving_at": "2026-12-14T00:38:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0432",
+              "operating_carrier_flight_number": "0432",
+              "id": "segment_034",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Av": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Av",
+      "total_amount": "2085.77",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:55.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT14H3M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_031",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOY1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T18:30:00",
+              "arriving_at": "2026-12-13T21:37:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0441",
+              "operating_carrier_flight_number": "0441",
+              "id": "segment_032",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Au": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Au",
+      "total_amount": "2085.77",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:56.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT17H4M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_029",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOY1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T21:31:00",
+              "arriving_at": "2026-12-14T00:38:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0432",
+              "operating_carrier_flight_number": "0432",
+              "id": "segment_030",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "MAAAOZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJKXaMDfeHi5Ynqu2Ax": {
+      "id": "off_034mJKXaMDfeHi5Ynqu2Ax",
+      "total_amount": "2213.69",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:17:57.000000Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "600",
+          "penalty_currency": "USD"
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT13H48M",
+          "segments": [
+            {
+              "departing_at": "2026-12-13T07:34:00",
+              "arriving_at": "2026-12-13T13:33:00",
+              "duration": "PT5H59M",
+              "marketing_carrier_flight_number": "0312",
+              "operating_carrier_flight_number": "0312",
+              "id": "segment_035",
+              "origin": {
+                "iata_code": "BOS",
+                "time_zone": "America/New_York",
+                "name": "General Edward Lawrence Logan International Airport"
+              },
+              "destination": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "BAAAOY1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2026-12-13T18:15:00",
+              "arriving_at": "2026-12-13T21:22:00",
+              "duration": "PT3H7M",
+              "marketing_carrier_flight_number": "0427",
+              "operating_carrier_flight_number": "0427",
+              "id": "segment_036",
+              "origin": {
+                "iata_code": "PTY",
+                "time_zone": "America/Panama",
+                "name": "Tocumen International Airport"
+              },
+              "destination": {
+                "iata_code": "MIA",
+                "time_zone": "America/New_York",
+                "name": "Miami International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "CM",
+                "name": "Copa Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "ECONOMY",
+                  "fare_basis_code": "BAAATZ1F",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    }
+  },
+  "detail_errors": {},
+  "selected_offer_ids": [
+    "off_034mJKWFtC1N98rL30sZ7I",
+    "off_034mJKWFV1APqmPiQyuTDc",
+    "off_034mJKWFzEjbyETFCWbnhw",
+    "off_034mJKWFh6atUxdWjzWy9o",
+    "off_034mJKXaMDfeHi5Ynqu2Ak",
+    "off_034mJKXaMDfeHi5Ynqu2Aj",
+    "off_034mJKXaMDfeHi5Ynqu2Ai",
+    "off_034mJKXaMDfeHi5Ynqu2Al",
+    "off_034mJKXaMDfeHi5Ynqu2Ap",
+    "off_034mJKXaMDfeHi5Ynqu2Ao",
+    "off_034mJKXaMDfeHi5Ynqu2An",
+    "off_034mJKXaMDfeHi5Ynqu2Am",
+    "off_034mJKXaMDfeHi5Ynqu2As",
+    "off_034mJKXaMDfeHi5Ynqu2Ar",
+    "off_034mJKXaMDfeHi5Ynqu2Aq",
+    "off_034mJKXaMDfeHi5Ynqu2At",
+    "off_034mJKXaMDfeHi5Ynqu2Aw",
+    "off_034mJKXaMDfeHi5Ynqu2Av",
+    "off_034mJKXaMDfeHi5Ynqu2Au",
+    "off_034mJKXaMDfeHi5Ynqu2Ax"
+  ]
+}

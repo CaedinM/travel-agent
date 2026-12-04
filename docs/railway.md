@@ -37,7 +37,7 @@ database URLs into the application when all three services run in this project.
 Supply application secrets through Railway variables, never Docker build
 arguments or committed files:
 
-- `OPENAI_API_KEY`, `TAVILY_API_KEY`, `TYPESAFE_API_KEY`.
+- `OPENAI_API_KEY`, `TAVILY_API_KEY`.
 - `DUFFEL_TEST_API_KEY` for the initial test-mode deployment.
 - `CLERK_PUBLISHABLE_KEY` and `CLERK_SECRET_KEY` from the existing development
   Clerk instance; `CLERK_JWT_KEY` is optional.

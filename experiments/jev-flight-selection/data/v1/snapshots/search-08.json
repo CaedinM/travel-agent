@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "search": {
+    "id": "search-08",
+    "leg": {
+      "origin": "SYD",
+      "destination": "MEL",
+      "departure_date": "2027-02-21"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:49:47.997623+00:00",
+  "environment": "test",
+  "offer_request_id": "orq_0000BBmnkZ6qjZbeve2hJU",
+  "response": {
+    "id": "orq_0000BBmnkZ6qjZbeve2hJU",
+    "live_mode": false,
+    "offers": [
+      {
+        "id": "off_034mJNkXyfoEToSJffR9ZA",
+        "total_amount": "53.61",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:46.231181Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT1H31M",
+            "segments": [
+              {
+                "departing_at": "2027-02-21T15:29:00",
+                "arriving_at": "2027-02-21T17:00:00",
+                "duration": "PT1H31M",
+                "marketing_carrier_flight_number": "118",
+                "operating_carrier_flight_number": "118",
+                "id": "segment_001",
+                "origin": {
+                  "iata_code": "SYD",
+                  "time_zone": "Australia/Sydney",
+                  "name": "Sydney Airport"
+                },
+                "destination": {
+                  "iata_code": "MEL",
+                  "time_zone": "Australia/Melbourne",
+                  "name": "Melbourne Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "AA",
+                  "name": "American Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "AA",
+                  "name": "American Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNkXgXfW0XcbD8r7Ue",
+        "total_amount": "54.04",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:46.228656Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT1H31M",
+            "segments": [
+              {
+                "departing_at": "2027-02-21T15:29:00",
+                "arriving_at": "2027-02-21T17:00:00",
+                "duration": "PT1H31M",
+                "marketing_carrier_flight_number": "0109",
+                "operating_carrier_flight_number": "0109",
+                "id": "segment_002",
+                "origin": {
+                  "iata_code": "SYD",
+                  "time_zone": "Australia/Sydney",
+                  "name": "Sydney Airport"
+                },
+                "destination": {
+                  "iata_code": "MEL",
+                  "time_zone": "Australia/Melbourne",
+                  "name": "Melbourne Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "BA",
+                  "name": "British Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "BA",
+                  "name": "British Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJNkXaUxHBS0h3d9G9A",
+        "total_amount": "54.30",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:46.227339Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT1H31M",
+            "segments": [
+              {
+                "departing_at": "2027-02-21T15:29:00",
+                "arriving_at": "2027-02-21T17:00:00",
+                "duration": "PT1H31M",
+                "marketing_carrier_flight_number": "1079",
+                "operating_carrier_flight_number": "1079",
+                "id": "segment_003",
+                "origin": {
+                  "iata_code": "SYD",
+                  "time_zone": "Australia/Sydney",
+                  "name": "Sydney Airport"
+                },
+                "destination": {
+                  "iata_code": "MEL",
+                  "time_zone": "Australia/Melbourne",
+                  "name": "Melbourne Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      }
+    ]
+  },
+  "details": {
+    "off_034mJNkXyfoEToSJffR9ZA": {
+      "id": "off_034mJNkXyfoEToSJffR9ZA",
+      "total_amount": "53.61",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:46.231181Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT1H31M",
+          "segments": [
+            {
+              "departing_at": "2027-02-21T15:29:00",
+              "arriving_at": "2027-02-21T17:00:00",
+              "duration": "PT1H31M",
+              "marketing_carrier_flight_number": "118",
+              "operating_carrier_flight_number": "118",
+              "id": "segment_001",
+              "origin": {
+                "iata_code": "SYD",
+                "time_zone": "Australia/Sydney",
+                "name": "Sydney Airport"
+              },
+              "destination": {
+                "iata_code": "MEL",
+                "time_zone": "Australia/Melbourne",
+                "name": "Melbourne Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "AA",
+                "name": "American Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "AA",
+                "name": "American Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJNkXgXfW0XcbD8r7Ue": {
+      "id": "off_034mJNkXgXfW0XcbD8r7Ue",
+      "total_amount": "54.04",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:46.228656Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT1H31M",
+          "segments": [
+            {
+              "departing_at": "2027-02-21T15:29:00",
+              "arriving_at": "2027-02-21T17:00:00",
+              "duration": "PT1H31M",
+              "marketing_carrier_flight_number": "0109",
+              "operating_carrier_flight_number": "0109",
+              "id": "segment_002",
+              "origin": {
+                "iata_code": "SYD",
+                "time_zone": "Australia/Sydney",
+                "name": "Sydney Airport"
+              },
+              "destination": {
+                "iata_code": "MEL",
+                "time_zone": "Australia/Melbourne",
+                "name": "Melbourne Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "BA",
+                "name": "British Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "BA",
+                "name": "British Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_001",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_002"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    },
+    "off_034mJNkXaUxHBS0h3d9G9A": {
+      "id": "off_034mJNkXaUxHBS0h3d9G9A",
+      "total_amount": "54.30",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:46.227339Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT1H31M",
+          "segments": [
+            {
+              "departing_at": "2027-02-21T15:29:00",
+              "arriving_at": "2027-02-21T17:00:00",
+              "duration": "PT1H31M",
+              "marketing_carrier_flight_number": "1079",
+              "operating_carrier_flight_number": "1079",
+              "id": "segment_003",
+              "origin": {
+                "iata_code": "SYD",
+                "time_zone": "Australia/Sydney",
+                "name": "Sydney Airport"
+              },
+              "destination": {
+                "iata_code": "MEL",
+                "time_zone": "Australia/Melbourne",
+                "name": "Melbourne Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_002",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_003"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    }
+  },
+  "detail_errors": {},
+  "selected_offer_ids": [
+    "off_034mJNkXyfoEToSJffR9ZA",
+    "off_034mJNkXgXfW0XcbD8r7Ue",
+    "off_034mJNkXaUxHBS0h3d9G9A"
+  ]
+}

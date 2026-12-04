@@ -1,0 +1,1791 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-13",
+  "search": {
+    "id": "search-13",
+    "leg": {
+      "origin": "JFK",
+      "destination": "LHR",
+      "departure_date": "2027-05-02"
+    },
+    "travelers": 2,
+    "cabin_class": "business",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:51:45.331784+00:00",
+  "offers": [
+    {
+      "offer_id": "off_034mJQBBk2udRODCrH0vTc",
+      "offer_request_id": null,
+      "total_amount": "2641.78",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:22.043657Z",
+      "duration_minutes": 478,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_001",
+          "origin": "JFK",
+          "destination": "LHR",
+          "departure": "2027-05-02T00:46:00",
+          "arrival": "2027-05-02T13:44:00",
+          "duration": "PT7H58M",
+          "marketing_airline": "IB",
+          "marketing_airline_name": "Iberia",
+          "operating_airline": "IB",
+          "operating_airline_name": "Iberia",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2641.78"
+    },
+    {
+      "offer_id": "off_034mJQBBk2udRODCrGrqrY",
+      "offer_request_id": null,
+      "total_amount": "2734.02",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:22.042849Z",
+      "duration_minutes": 478,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_002",
+          "origin": "JFK",
+          "destination": "LHR",
+          "departure": "2027-05-02T00:46:00",
+          "arrival": "2027-05-02T13:44:00",
+          "duration": "PT7H58M",
+          "marketing_airline": "ZZ",
+          "marketing_airline_name": "Duffel Airways",
+          "operating_airline": "ZZ",
+          "operating_airline_name": "Duffel Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_001",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_002",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_002"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "460.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2734.02"
+    },
+    {
+      "offer_id": "off_034mJQBBk2udRODCrGz08O",
+      "offer_request_id": null,
+      "total_amount": "2736.20",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:22.043215Z",
+      "duration_minutes": 478,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_003",
+          "origin": "JFK",
+          "destination": "LHR",
+          "departure": "2027-05-02T00:46:00",
+          "arrival": "2027-05-02T13:44:00",
+          "duration": "PT7H58M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_003",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_004",
+          "total_amount": "20.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_003"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "460.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "460.00",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2736.20"
+    },
+    {
+      "offer_id": "off_034mJQBC2B3Luf2vJnoQwi",
+      "offer_request_id": null,
+      "total_amount": "2823.28",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:22.046736Z",
+      "duration_minutes": 478,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "segment_004",
+          "origin": "JFK",
+          "destination": "LHR",
+          "departure": "2027-05-02T00:46:00",
+          "arrival": "2027-05-02T13:44:00",
+          "duration": "PT7H58M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "Business",
+              "checked_bags": 1,
+              "fare_basis_code": "J20LGTN2"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "480.00",
+          "penalty_currency": "USD"
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "2823.28"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9lr",
+      "offer_request_id": null,
+      "total_amount": "5543.13",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:24.000000Z",
+      "duration_minutes": 640,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_011",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T16:15:00",
+          "arrival": "2027-05-03T06:10:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_012",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T07:05:00",
+          "arrival": "2027-05-03T07:55:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1000",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5543.31"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9lp",
+      "offer_request_id": null,
+      "total_amount": "5543.13",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:25.000000Z",
+      "duration_minutes": 690,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_007",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T20:30:00",
+          "arrival": "2027-05-03T10:25:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_008",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T12:05:00",
+          "arrival": "2027-05-03T13:00:00",
+          "duration": "PT1H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1000",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5543.31"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9ls",
+      "offer_request_id": null,
+      "total_amount": "5556.77",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:27.000000Z",
+      "duration_minutes": 685,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_013",
+          "origin": "JFK",
+          "destination": "MUC",
+          "departure": "2027-05-02T17:30:00",
+          "arrival": "2027-05-03T07:20:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_014",
+          "origin": "MUC",
+          "destination": "LHR",
+          "departure": "2027-05-03T08:50:00",
+          "arrival": "2027-05-03T09:55:00",
+          "duration": "PT2H5M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1000",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5556.95"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9lt",
+      "offer_request_id": null,
+      "total_amount": "5561.58",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:28.000000Z",
+      "duration_minutes": 665,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_015",
+          "origin": "JFK",
+          "destination": "BRU",
+          "departure": "2027-05-02T18:10:00",
+          "arrival": "2027-05-03T07:40:00",
+          "duration": "PT7H30M",
+          "marketing_airline": "SN",
+          "marketing_airline_name": "Brussels Airlines",
+          "operating_airline": "SN",
+          "operating_airline_name": "Brussels Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_016",
+          "origin": "BRU",
+          "destination": "LHR",
+          "departure": "2027-05-03T09:55:00",
+          "arrival": "2027-05-03T10:15:00",
+          "duration": "PT1H20M",
+          "marketing_airline": "SN",
+          "marketing_airline_name": "Brussels Airlines",
+          "operating_airline": "SN",
+          "operating_airline_name": "Brussels Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "service_005",
+          "total_amount": "189.89",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "segment_015",
+            "segment_016"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        },
+        {
+          "service_ref": "service_006",
+          "total_amount": "189.89",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "segment_015",
+            "segment_016"
+          ],
+          "maximum_quantity": 1,
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1000",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5561.77"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9lv",
+      "offer_request_id": null,
+      "total_amount": "5598.22",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:29.000000Z",
+      "duration_minutes": 710,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_019",
+          "origin": "JFK",
+          "destination": "FRA",
+          "departure": "2027-05-02T21:50:00",
+          "arrival": "2027-05-03T11:45:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_020",
+          "origin": "FRA",
+          "destination": "LHR",
+          "departure": "2027-05-03T14:00:00",
+          "arrival": "2027-05-03T14:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1000",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5598.41"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9lw",
+      "offer_request_id": null,
+      "total_amount": "5609.72",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:30.000000Z",
+      "duration_minutes": 960,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_021",
+          "origin": "JFK",
+          "destination": "GVA",
+          "departure": "2027-05-02T19:25:00",
+          "arrival": "2027-05-03T09:15:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_022",
+          "origin": "GVA",
+          "destination": "ZRH",
+          "departure": "2027-05-03T11:00:00",
+          "arrival": "2027-05-03T12:00:00",
+          "duration": "PT1H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_023",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T15:35:00",
+          "arrival": "2027-05-03T16:25:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 1,
+              "fare_basis_code": "PLO50TBZ"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "1000",
+          "penalty_currency": "USD"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "5609.91"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9m0",
+      "offer_request_id": null,
+      "total_amount": "6201.05",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:31.000000Z",
+      "duration_minutes": 640,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_030",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T16:15:00",
+          "arrival": "2027-05-03T06:10:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_031",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T07:05:00",
+          "arrival": "2027-05-03T07:55:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "6202.36"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9lx",
+      "offer_request_id": null,
+      "total_amount": "6201.05",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:33.000000Z",
+      "duration_minutes": 895,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_024",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T20:30:00",
+          "arrival": "2027-05-03T10:25:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_025",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T15:35:00",
+          "arrival": "2027-05-03T16:25:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "6202.36"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9m3",
+      "offer_request_id": null,
+      "total_amount": "6233.68",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:34.000000Z",
+      "duration_minutes": 795,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_036",
+          "origin": "JFK",
+          "destination": "GVA",
+          "departure": "2027-05-02T19:25:00",
+          "arrival": "2027-05-03T09:15:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_037",
+          "origin": "GVA",
+          "destination": "LHR",
+          "departure": "2027-05-03T12:55:00",
+          "arrival": "2027-05-03T13:40:00",
+          "duration": "PT1H45M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "6234.99"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9m5",
+      "offer_request_id": null,
+      "total_amount": "6267.64",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:35.000000Z",
+      "duration_minutes": 960,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_040",
+          "origin": "JFK",
+          "destination": "GVA",
+          "departure": "2027-05-02T19:25:00",
+          "arrival": "2027-05-03T09:15:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_041",
+          "origin": "GVA",
+          "destination": "ZRH",
+          "departure": "2027-05-03T11:00:00",
+          "arrival": "2027-05-03T12:00:00",
+          "duration": "PT1H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_042",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T15:35:00",
+          "arrival": "2027-05-03T16:25:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO5RGOW"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "6268.95"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9m8",
+      "offer_request_id": null,
+      "total_amount": "6441.75",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:36.000000Z",
+      "duration_minutes": 845,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_047",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T16:15:00",
+          "arrival": "2027-05-03T06:10:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_048",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T10:30:00",
+          "arrival": "2027-05-03T11:20:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "6442.02"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9mC",
+      "offer_request_id": null,
+      "total_amount": "6474.38",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:37.000000Z",
+      "duration_minutes": 795,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_055",
+          "origin": "JFK",
+          "destination": "GVA",
+          "departure": "2027-05-02T19:25:00",
+          "arrival": "2027-05-03T09:15:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_056",
+          "origin": "GVA",
+          "destination": "LHR",
+          "departure": "2027-05-03T12:55:00",
+          "arrival": "2027-05-03T13:40:00",
+          "duration": "PT1H45M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "PLO50TFF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "6474.65"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9mI",
+      "offer_request_id": null,
+      "total_amount": "9038.67",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:39.000000Z",
+      "duration_minutes": 640,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_068",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T16:15:00",
+          "arrival": "2027-05-03T06:10:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_069",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T07:05:00",
+          "arrival": "2027-05-03T07:55:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9038.27"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9mF",
+      "offer_request_id": null,
+      "total_amount": "9038.67",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:41.000000Z",
+      "duration_minutes": 895,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_062",
+          "origin": "JFK",
+          "destination": "ZRH",
+          "departure": "2027-05-02T20:30:00",
+          "arrival": "2027-05-03T10:25:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_063",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T15:35:00",
+          "arrival": "2027-05-03T16:25:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9038.27"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9mM",
+      "offer_request_id": null,
+      "total_amount": "9093.77",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:42.000000Z",
+      "duration_minutes": 710,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "segment_076",
+          "origin": "JFK",
+          "destination": "FRA",
+          "departure": "2027-05-02T21:50:00",
+          "arrival": "2027-05-03T11:45:00",
+          "duration": "PT7H55M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_077",
+          "origin": "FRA",
+          "destination": "LHR",
+          "departure": "2027-05-03T14:00:00",
+          "arrival": "2027-05-03T14:40:00",
+          "duration": "PT1H40M",
+          "marketing_airline": "LH",
+          "marketing_airline_name": "Lufthansa",
+          "operating_airline": "LH",
+          "operating_airline_name": "Lufthansa",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9093.36"
+    },
+    {
+      "offer_id": "off_034mJQD9gnXkJc3EjMl9mN",
+      "offer_request_id": null,
+      "total_amount": "9105.27",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": "2026-10-26T00:21:44.000000Z",
+      "duration_minutes": 960,
+      "connections": 2,
+      "segments": [
+        {
+          "segment_ref": "segment_078",
+          "origin": "JFK",
+          "destination": "GVA",
+          "departure": "2027-05-02T19:25:00",
+          "arrival": "2027-05-03T09:15:00",
+          "duration": "PT7H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_079",
+          "origin": "GVA",
+          "destination": "ZRH",
+          "departure": "2027-05-03T11:00:00",
+          "arrival": "2027-05-03T12:00:00",
+          "duration": "PT1H",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        },
+        {
+          "segment_ref": "segment_080",
+          "origin": "ZRH",
+          "destination": "LHR",
+          "departure": "2027-05-03T15:35:00",
+          "arrival": "2027-05-03T16:25:00",
+          "duration": "PT1H50M",
+          "marketing_airline": "LX",
+          "marketing_airline_name": "SWISS",
+          "operating_airline": "LX",
+          "operating_airline_name": "SWISS",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            },
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "business",
+              "cabin_name": "BUSINESS",
+              "checked_bags": 2,
+              "fare_basis_code": "DLO80TNF"
+            }
+          ]
+        }
+      ],
+      "bag_services": [],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": true,
+          "penalty_amount": "0.00",
+          "penalty_currency": "GBP"
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": "9104.87"
+    }
+  ],
+  "content_hash": "9dc81ecdfad25b2c517944de5ddbb8beb5e6145047fc1b039201140de50b4be3"
+}

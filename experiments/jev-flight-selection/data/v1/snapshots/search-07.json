@@ -1,0 +1,4621 @@
+{
+  "schema_version": 1,
+  "search": {
+    "id": "search-07",
+    "leg": {
+      "origin": "NRT",
+      "destination": "ICN",
+      "departure_date": "2027-02-07"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:49:46.061723+00:00",
+  "environment": "test",
+  "offer_request_id": "orq_0000BBmni9AW7uyfyiTdz6",
+  "response": {
+    "id": "orq_0000BBmni9AW7uyfyiTdz6",
+    "live_mode": false,
+    "offers": [
+      {
+        "id": "off_034mJN5IBhu1FXv84Z0zOC",
+        "total_amount": "73.00",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:19:19.992553Z",
+        "conditions": {
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "slices": [
+          {
+            "duration": "PT2H15M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T04:38:00",
+                "arriving_at": "2027-02-07T06:53:00",
+                "duration": "PT2H15M",
+                "marketing_carrier_flight_number": "1079",
+                "operating_carrier_flight_number": "1079",
+                "id": "segment_001",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "operating_carrier": {
+                  "iata_code": "ZZ",
+                  "name": "Duffel Airways"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y20LGTN2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWC",
+        "total_amount": "134.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.945451Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT3H5M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T14:00:00",
+                "arriving_at": "2027-02-07T17:05:00",
+                "duration": "PT3H5M",
+                "marketing_carrier_flight_number": "1104",
+                "operating_carrier_flight_number": "1104",
+                "id": "segment_002",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HV3OJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWD",
+        "total_amount": "134.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.945297Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT3H",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T19:50:00",
+                "arriving_at": "2027-02-07T22:50:00",
+                "duration": "PT3H",
+                "marketing_carrier_flight_number": "1110",
+                "operating_carrier_flight_number": "1110",
+                "id": "segment_003",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HV3OJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWE",
+        "total_amount": "134.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.945160Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT3H",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T18:15:00",
+                "arriving_at": "2027-02-07T21:15:00",
+                "duration": "PT3H",
+                "marketing_carrier_flight_number": "1108",
+                "operating_carrier_flight_number": "1108",
+                "id": "segment_004",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HV3OJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWF",
+        "total_amount": "134.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.944999Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT3H",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:15:00",
+                "arriving_at": "2027-02-07T16:15:00",
+                "duration": "PT3H",
+                "marketing_carrier_flight_number": "1184",
+                "operating_carrier_flight_number": "1184",
+                "id": "segment_005",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HV3OJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWG",
+        "total_amount": "134.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.944826Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T11:35:00",
+                "arriving_at": "2027-02-07T14:30:00",
+                "duration": "PT2H55M",
+                "marketing_carrier_flight_number": "1102",
+                "operating_carrier_flight_number": "1102",
+                "id": "segment_006",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HV3OJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWH",
+        "total_amount": "134.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.944563Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H50M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T10:40:00",
+                "arriving_at": "2027-02-07T13:30:00",
+                "duration": "PT2H50M",
+                "marketing_carrier_flight_number": "1182",
+                "operating_carrier_flight_number": "1182",
+                "id": "segment_007",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "7C",
+                  "name": "Jeju Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HV3OJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWI",
+        "total_amount": "148.50",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.947330Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H50M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T12:30:00",
+                "arriving_at": "2027-02-07T15:20:00",
+                "duration": "PT2H50M",
+                "marketing_carrier_flight_number": "0732",
+                "operating_carrier_flight_number": "0732",
+                "id": "segment_008",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "YP",
+                  "name": "Air Premia"
+                },
+                "operating_carrier": {
+                  "iata_code": "YP",
+                  "name": "Air Premia"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "VOYS2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWJ",
+        "total_amount": "261.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.948128Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H40M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T19:35:00",
+                "arriving_at": "2027-02-07T22:15:00",
+                "duration": "PT2H40M",
+                "marketing_carrier_flight_number": "0105",
+                "operating_carrier_flight_number": "0105",
+                "id": "segment_009",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "OZ",
+                  "name": "Asiana Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "OZ",
+                  "name": "Asiana Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "VKWOJK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWK",
+        "total_amount": "261.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.947836Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H35M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:20:00",
+                "arriving_at": "2027-02-07T15:55:00",
+                "duration": "PT2H35M",
+                "marketing_carrier_flight_number": "0101",
+                "operating_carrier_flight_number": "0101",
+                "id": "segment_010",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "OZ",
+                  "name": "Asiana Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "OZ",
+                  "name": "Asiana Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "VKWOJK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWL",
+        "total_amount": "261.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.947691Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H30M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T08:30:00",
+                "arriving_at": "2027-02-07T11:00:00",
+                "duration": "PT2H30M",
+                "marketing_carrier_flight_number": "0107",
+                "operating_carrier_flight_number": "0107",
+                "id": "segment_011",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "OZ",
+                  "name": "Asiana Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "OZ",
+                  "name": "Asiana Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "VKWOJK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWM",
+        "total_amount": "310.50",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.947479Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H50M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T12:30:00",
+                "arriving_at": "2027-02-07T15:20:00",
+                "duration": "PT2H50M",
+                "marketing_carrier_flight_number": "0732",
+                "operating_carrier_flight_number": "0732",
+                "id": "segment_012",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "YP",
+                  "name": "Air Premia"
+                },
+                "operating_carrier": {
+                  "iata_code": "YP",
+                  "name": "Air Premia"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YOW2",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWN",
+        "total_amount": "495.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.948466Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT9H50M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T10:55:00",
+                "arriving_at": "2027-02-07T13:45:00",
+                "duration": "PT3H50M",
+                "marketing_carrier_flight_number": "0272",
+                "operating_carrier_flight_number": "0272",
+                "id": "segment_013",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "TKE0WCS5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_014",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SSE0WCS7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWO",
+        "total_amount": "495.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.948323Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT7H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:00:00",
+                "arriving_at": "2027-02-07T16:00:00",
+                "duration": "PT4H",
+                "marketing_carrier_flight_number": "0728",
+                "operating_carrier_flight_number": "0728",
+                "id": "segment_015",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "TKE0WCS5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_016",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SSE0WCS7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWP",
+        "total_amount": "509.00",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.940108Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T20:40:00",
+                "arriving_at": "2027-02-07T23:35:00",
+                "duration": "PT2H55M",
+                "marketing_carrier_flight_number": "0714",
+                "operating_carrier_flight_number": "0714",
+                "id": "segment_017",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "MNW00RJN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWQ",
+        "total_amount": "509.00",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.939470Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T17:10:00",
+                "arriving_at": "2027-02-07T19:55:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "0712",
+                "operating_carrier_flight_number": "0712",
+                "id": "segment_018",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "MNW00RJN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWR",
+        "total_amount": "509.00",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.939105Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:40:00",
+                "arriving_at": "2027-02-07T12:25:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "0706",
+                "operating_carrier_flight_number": "0706",
+                "id": "segment_019",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "MNW00RJN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWS",
+        "total_amount": "509.00",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.938826Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H40M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T14:00:00",
+                "arriving_at": "2027-02-07T16:40:00",
+                "duration": "PT2H40M",
+                "marketing_carrier_flight_number": "0704",
+                "operating_carrier_flight_number": "0704",
+                "id": "segment_020",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "MNW00RJN",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 1
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWT",
+        "total_amount": "520.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.940411Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H25M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T20:30:00",
+                "arriving_at": "2027-02-07T22:55:00",
+                "duration": "PT2H25M",
+                "marketing_carrier_flight_number": "0673",
+                "operating_carrier_flight_number": "0673",
+                "id": "segment_021",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "ET",
+                  "name": "Ethiopian Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "ET",
+                  "name": "Ethiopian Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SOWJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWU",
+        "total_amount": "536.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.949210Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT9H50M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T10:55:00",
+                "arriving_at": "2027-02-07T13:45:00",
+                "duration": "PT3H50M",
+                "marketing_carrier_flight_number": "0272",
+                "operating_carrier_flight_number": "0272",
+                "id": "segment_022",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "TKE5WDF5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_023",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SSE0WDF7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWV",
+        "total_amount": "536.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.948934Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT7H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:00:00",
+                "arriving_at": "2027-02-07T16:00:00",
+                "duration": "PT4H",
+                "marketing_carrier_flight_number": "0728",
+                "operating_carrier_flight_number": "0728",
+                "id": "segment_024",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "TKE5WDF5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_025",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SSE0WDF7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWW",
+        "total_amount": "789.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.941108Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T20:40:00",
+                "arriving_at": "2027-02-07T23:35:00",
+                "duration": "PT2H55M",
+                "marketing_carrier_flight_number": "5253",
+                "operating_carrier_flight_number": null,
+                "id": "segment_026",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACH",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWX",
+        "total_amount": "789.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.940941Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T17:10:00",
+                "arriving_at": "2027-02-07T19:55:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "5251",
+                "operating_carrier_flight_number": null,
+                "id": "segment_027",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACH",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWY",
+        "total_amount": "789.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.940746Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:40:00",
+                "arriving_at": "2027-02-07T12:25:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "5201",
+                "operating_carrier_flight_number": null,
+                "id": "segment_028",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACH",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWZ",
+        "total_amount": "789.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.940561Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H40M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T14:00:00",
+                "arriving_at": "2027-02-07T16:40:00",
+                "duration": "PT2H40M",
+                "marketing_carrier_flight_number": "5205",
+                "operating_carrier_flight_number": null,
+                "id": "segment_029",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACH",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWa",
+        "total_amount": "827.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.942224Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T20:40:00",
+                "arriving_at": "2027-02-07T23:35:00",
+                "duration": "PT2H55M",
+                "marketing_carrier_flight_number": "5253",
+                "operating_carrier_flight_number": null,
+                "id": "segment_030",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACD",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWb",
+        "total_amount": "827.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.941784Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T17:10:00",
+                "arriving_at": "2027-02-07T19:55:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "5251",
+                "operating_carrier_flight_number": null,
+                "id": "segment_031",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACD",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWc",
+        "total_amount": "827.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.941548Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:40:00",
+                "arriving_at": "2027-02-07T12:25:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "5201",
+                "operating_carrier_flight_number": null,
+                "id": "segment_032",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACD",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWd",
+        "total_amount": "827.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.941272Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H40M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T14:00:00",
+                "arriving_at": "2027-02-07T16:40:00",
+                "duration": "PT2H40M",
+                "marketing_carrier_flight_number": "5205",
+                "operating_carrier_flight_number": null,
+                "id": "segment_033",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "KNN3OACD",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWe",
+        "total_amount": "832.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.943421Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT8H35M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:20:00",
+                "arriving_at": "2027-02-07T15:50:00",
+                "duration": "PT3H30M",
+                "marketing_carrier_flight_number": "0630",
+                "operating_carrier_flight_number": "0630",
+                "id": "segment_034",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "DLC",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Dalian Zhoushuizi International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "L2LSFSJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T19:30:00",
+                "arriving_at": "2027-02-07T21:55:00",
+                "duration": "PT1H25M",
+                "marketing_carrier_flight_number": "0675",
+                "operating_carrier_flight_number": "0675",
+                "id": "segment_035",
+                "origin": {
+                  "iata_code": "DLC",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Dalian Zhoushuizi International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y2AFFSQK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWf",
+        "total_amount": "892.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.943928Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT21H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:50:00",
+                "arriving_at": "2027-02-07T16:30:00",
+                "duration": "PT3H40M",
+                "marketing_carrier_flight_number": "0628",
+                "operating_carrier_flight_number": "0628",
+                "id": "segment_036",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "SHE",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shenyang Taoxian International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "L2LSFSJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-08T09:00:00",
+                "arriving_at": "2027-02-08T11:45:00",
+                "duration": "PT1H45M",
+                "marketing_carrier_flight_number": "0681",
+                "operating_carrier_flight_number": "0681",
+                "id": "segment_037",
+                "origin": {
+                  "iata_code": "SHE",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shenyang Taoxian International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y2AFFSQK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWg",
+        "total_amount": "892.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.943720Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT20H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:50:00",
+                "arriving_at": "2027-02-07T16:30:00",
+                "duration": "PT3H40M",
+                "marketing_carrier_flight_number": "0628",
+                "operating_carrier_flight_number": "0628",
+                "id": "segment_038",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "SHE",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shenyang Taoxian International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "L2LSFSJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-08T08:00:00",
+                "arriving_at": "2027-02-08T10:45:00",
+                "duration": "PT1H45M",
+                "marketing_carrier_flight_number": "0651",
+                "operating_carrier_flight_number": "0651",
+                "id": "segment_039",
+                "origin": {
+                  "iata_code": "SHE",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shenyang Taoxian International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y2AFFSQK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWh",
+        "total_amount": "892.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.943573Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT7H",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:50:00",
+                "arriving_at": "2027-02-07T16:30:00",
+                "duration": "PT3H40M",
+                "marketing_carrier_flight_number": "0628",
+                "operating_carrier_flight_number": "0628",
+                "id": "segment_040",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "SHE",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shenyang Taoxian International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "L2LSFSJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T18:00:00",
+                "arriving_at": "2027-02-07T20:50:00",
+                "duration": "PT1H50M",
+                "marketing_carrier_flight_number": "0671",
+                "operating_carrier_flight_number": "0671",
+                "id": "segment_041",
+                "origin": {
+                  "iata_code": "SHE",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shenyang Taoxian International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y2AFFSQK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWi",
+        "total_amount": "998.20",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.944043Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT6H40M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T12:50:00",
+                "arriving_at": "2027-02-07T15:05:00",
+                "duration": "PT3H15M",
+                "marketing_carrier_flight_number": "6086",
+                "operating_carrier_flight_number": "6086",
+                "id": "segment_042",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "HRB",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Harbin Taiping International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "L2LSFSJP",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T16:15:00",
+                "arriving_at": "2027-02-07T19:30:00",
+                "duration": "PT2H15M",
+                "marketing_carrier_flight_number": "0691",
+                "operating_carrier_flight_number": "0691",
+                "id": "segment_043",
+                "origin": {
+                  "iata_code": "HRB",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Harbin Taiping International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "CZ",
+                  "name": "China Southern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "Y2AFFSQK",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWj",
+        "total_amount": "1034.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.944246Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT11H10M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:35:00",
+                "arriving_at": "2027-02-07T12:20:00",
+                "duration": "PT3H45M",
+                "marketing_carrier_flight_number": "4186",
+                "operating_carrier_flight_number": null,
+                "id": "segment_044",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HSJ0WDN5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_045",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SSE0WCS7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWk",
+        "total_amount": "1064.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.944448Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT11H10M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:35:00",
+                "arriving_at": "2027-02-07T12:20:00",
+                "duration": "PT3H45M",
+                "marketing_carrier_flight_number": "4186",
+                "operating_carrier_flight_number": null,
+                "id": "segment_046",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HSJ0WDN5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_047",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "SSE0WDF7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWl",
+        "total_amount": "1106.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.943207Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H55M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T20:40:00",
+                "arriving_at": "2027-02-07T23:35:00",
+                "duration": "PT2H55M",
+                "marketing_carrier_flight_number": "5253",
+                "operating_carrier_flight_number": null,
+                "id": "segment_048",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWm",
+        "total_amount": "1106.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.943045Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T17:10:00",
+                "arriving_at": "2027-02-07T19:55:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "5251",
+                "operating_carrier_flight_number": null,
+                "id": "segment_049",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWn",
+        "total_amount": "1106.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.942825Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:40:00",
+                "arriving_at": "2027-02-07T12:25:00",
+                "duration": "PT2H45M",
+                "marketing_carrier_flight_number": "5201",
+                "operating_carrier_flight_number": null,
+                "id": "segment_050",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWo",
+        "total_amount": "1106.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.942582Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT2H40M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T14:00:00",
+                "arriving_at": "2027-02-07T16:40:00",
+                "duration": "PT2H40M",
+                "marketing_carrier_flight_number": "5205",
+                "operating_carrier_flight_number": null,
+                "id": "segment_051",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWp",
+        "total_amount": "1112.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.946377Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "P1DT35M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T10:30:00",
+                "arriving_at": "2027-02-07T11:40:00",
+                "duration": "PT1H10M",
+                "marketing_carrier_flight_number": "3083",
+                "operating_carrier_flight_number": "3083",
+                "id": "segment_052",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-08T09:00:00",
+                "arriving_at": "2027-02-08T11:05:00",
+                "duration": "PT2H5M",
+                "marketing_carrier_flight_number": "5217",
+                "operating_carrier_flight_number": null,
+                "id": "segment_053",
+                "origin": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWq",
+        "total_amount": "1112.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.946148Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT21H15M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T18:35:00",
+                "arriving_at": "2027-02-07T19:50:00",
+                "duration": "PT1H15M",
+                "marketing_carrier_flight_number": "3087",
+                "operating_carrier_flight_number": "3087",
+                "id": "segment_054",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-08T13:40:00",
+                "arriving_at": "2027-02-08T15:50:00",
+                "duration": "PT2H10M",
+                "marketing_carrier_flight_number": "5219",
+                "operating_carrier_flight_number": null,
+                "id": "segment_055",
+                "origin": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWr",
+        "total_amount": "1112.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.946034Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT16H30M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T18:35:00",
+                "arriving_at": "2027-02-07T19:50:00",
+                "duration": "PT1H15M",
+                "marketing_carrier_flight_number": "3087",
+                "operating_carrier_flight_number": "3087",
+                "id": "segment_056",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-08T09:00:00",
+                "arriving_at": "2027-02-08T11:05:00",
+                "duration": "PT2H5M",
+                "marketing_carrier_flight_number": "5217",
+                "operating_carrier_flight_number": null,
+                "id": "segment_057",
+                "origin": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWs",
+        "total_amount": "1112.10",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.945847Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT5H20M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T10:30:00",
+                "arriving_at": "2027-02-07T11:40:00",
+                "duration": "PT1H10M",
+                "marketing_carrier_flight_number": "3083",
+                "operating_carrier_flight_number": "3083",
+                "id": "segment_058",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T13:40:00",
+                "arriving_at": "2027-02-07T15:50:00",
+                "duration": "PT2H10M",
+                "marketing_carrier_flight_number": "5219",
+                "operating_carrier_flight_number": null,
+                "id": "segment_059",
+                "origin": {
+                  "iata_code": "NGO",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Chubu Centrair International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "operating_carrier": {
+                  "iata_code": "KE",
+                  "name": "Korean Air"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YNN0OABA",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWt",
+        "total_amount": "1399.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.945651Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT11H10M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T09:35:00",
+                "arriving_at": "2027-02-07T12:20:00",
+                "duration": "PT3H45M",
+                "marketing_carrier_flight_number": "4186",
+                "operating_carrier_flight_number": null,
+                "id": "segment_060",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "JL",
+                  "name": "JAL"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "HSJ0WDN5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_061",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "BSE0WCN7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWu",
+        "total_amount": "2604.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.949601Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT9H50M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T10:55:00",
+                "arriving_at": "2027-02-07T13:45:00",
+                "duration": "PT3H50M",
+                "marketing_carrier_flight_number": "0272",
+                "operating_carrier_flight_number": "0272",
+                "id": "segment_062",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YSE0WDN5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_063",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "BSE0WCN7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      },
+      {
+        "id": "off_034mJN8PgaGcyCVwWSCrWv",
+        "total_amount": "2604.40",
+        "total_currency": "USD",
+        "expires_at": "2026-10-26T00:49:21.949399Z",
+        "conditions": {},
+        "slices": [
+          {
+            "duration": "PT7H45M",
+            "segments": [
+              {
+                "departing_at": "2027-02-07T13:00:00",
+                "arriving_at": "2027-02-07T16:00:00",
+                "duration": "PT4H",
+                "marketing_carrier_flight_number": "0728",
+                "operating_carrier_flight_number": "0728",
+                "id": "segment_064",
+                "origin": {
+                  "iata_code": "NRT",
+                  "time_zone": "Asia/Tokyo",
+                  "name": "Narita International Airport"
+                },
+                "destination": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "YSE0WDN5",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "departing_at": "2027-02-07T17:45:00",
+                "arriving_at": "2027-02-07T20:45:00",
+                "duration": "PT2H",
+                "marketing_carrier_flight_number": "5051",
+                "operating_carrier_flight_number": "5051",
+                "id": "segment_065",
+                "origin": {
+                  "iata_code": "PVG",
+                  "time_zone": "Asia/Shanghai",
+                  "name": "Shanghai Pudong International Airport"
+                },
+                "destination": {
+                  "iata_code": "ICN",
+                  "time_zone": "Asia/Seoul",
+                  "name": "Incheon International Airport"
+                },
+                "marketing_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "operating_carrier": {
+                  "iata_code": "MU",
+                  "name": "China Eastern Airlines"
+                },
+                "passengers": [
+                  {
+                    "cabin_class": "economy",
+                    "cabin_class_marketing_name": "Economy",
+                    "fare_basis_code": "BSE0WCN7",
+                    "passenger_id": "passenger_001",
+                    "baggages": [
+                      {
+                        "type": "checked",
+                        "quantity": 2
+                      },
+                      {
+                        "type": "carry_on",
+                        "quantity": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "available_services": []
+      }
+    ]
+  },
+  "details": {
+    "off_034mJN5IBhu1FXv84Z0zOC": {
+      "id": "off_034mJN5IBhu1FXv84Z0zOC",
+      "total_amount": "73.00",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:19:19.992553Z",
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        },
+        "change_before_departure": {
+          "allowed": false,
+          "penalty_amount": null,
+          "penalty_currency": null
+        }
+      },
+      "slices": [
+        {
+          "duration": "PT2H15M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T04:38:00",
+              "arriving_at": "2027-02-07T06:53:00",
+              "duration": "PT2H15M",
+              "marketing_carrier_flight_number": "1079",
+              "operating_carrier_flight_number": "1079",
+              "id": "segment_001",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "operating_carrier": {
+                "iata_code": "ZZ",
+                "name": "Duffel Airways"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "Y20LGTN2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": [
+        {
+          "type": "baggage",
+          "total_amount": "20.00",
+          "total_currency": "USD",
+          "maximum_quantity": 1,
+          "id": "service_001",
+          "passenger_ids": [
+            "passenger_001"
+          ],
+          "segment_ids": [
+            "segment_001"
+          ],
+          "metadata": {
+            "maximum_weight_kg": 23,
+            "maximum_height_cm": null,
+            "maximum_length_cm": null,
+            "maximum_depth_cm": null,
+            "type": "checked"
+          }
+        }
+      ]
+    },
+    "off_034mJN8PgaGcyCVwWSCrWH": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWH",
+      "total_amount": "134.40",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:22.779075Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H50M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T10:40:00",
+              "arriving_at": "2027-02-07T13:30:00",
+              "duration": "PT2H50M",
+              "marketing_carrier_flight_number": "1182",
+              "operating_carrier_flight_number": "1182",
+              "id": "segment_007",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "7C",
+                "name": "Jeju Air"
+              },
+              "operating_carrier": {
+                "iata_code": "7C",
+                "name": "Jeju Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "HV3OJP",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWG": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWG",
+      "total_amount": "134.40",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:23.667591Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H55M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T11:35:00",
+              "arriving_at": "2027-02-07T14:30:00",
+              "duration": "PT2H55M",
+              "marketing_carrier_flight_number": "1102",
+              "operating_carrier_flight_number": "1102",
+              "id": "segment_006",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "7C",
+                "name": "Jeju Air"
+              },
+              "operating_carrier": {
+                "iata_code": "7C",
+                "name": "Jeju Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "HV3OJP",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWC": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWC",
+      "total_amount": "134.40",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:24.430587Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT3H5M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T14:00:00",
+              "arriving_at": "2027-02-07T17:05:00",
+              "duration": "PT3H5M",
+              "marketing_carrier_flight_number": "1104",
+              "operating_carrier_flight_number": "1104",
+              "id": "segment_002",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "7C",
+                "name": "Jeju Air"
+              },
+              "operating_carrier": {
+                "iata_code": "7C",
+                "name": "Jeju Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "HV3OJP",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWI": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWI",
+      "total_amount": "148.50",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:25.324164Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H50M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T12:30:00",
+              "arriving_at": "2027-02-07T15:20:00",
+              "duration": "PT2H50M",
+              "marketing_carrier_flight_number": "0732",
+              "operating_carrier_flight_number": "0732",
+              "id": "segment_008",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "YP",
+                "name": "Air Premia"
+              },
+              "operating_carrier": {
+                "iata_code": "YP",
+                "name": "Air Premia"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "VOYS2",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWL": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWL",
+      "total_amount": "261.40",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:26.644505Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H30M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T08:30:00",
+              "arriving_at": "2027-02-07T11:00:00",
+              "duration": "PT2H30M",
+              "marketing_carrier_flight_number": "0107",
+              "operating_carrier_flight_number": "0107",
+              "id": "segment_011",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "OZ",
+                "name": "Asiana Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "OZ",
+                "name": "Asiana Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "VKWOJK",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWS": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWS",
+      "total_amount": "509.30",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:28.680044Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H40M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T14:00:00",
+              "arriving_at": "2027-02-07T16:40:00",
+              "duration": "PT2H40M",
+              "marketing_carrier_flight_number": "0704",
+              "operating_carrier_flight_number": "0704",
+              "id": "segment_020",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "operating_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "MNW00RJN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWQ": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWQ",
+      "total_amount": "509.30",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:29.867195Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H45M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T17:10:00",
+              "arriving_at": "2027-02-07T19:55:00",
+              "duration": "PT2H45M",
+              "marketing_carrier_flight_number": "0712",
+              "operating_carrier_flight_number": "0712",
+              "id": "segment_018",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "operating_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "MNW00RJN",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 1
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWT": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWT",
+      "total_amount": "520.10",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:31.047287Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H25M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T20:30:00",
+              "arriving_at": "2027-02-07T22:55:00",
+              "duration": "PT2H25M",
+              "marketing_carrier_flight_number": "0673",
+              "operating_carrier_flight_number": "0673",
+              "id": "segment_021",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "ET",
+                "name": "Ethiopian Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "ET",
+                "name": "Ethiopian Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "SOWJP",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWd": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWd",
+      "total_amount": "827.10",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:33.194501Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H40M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T14:00:00",
+              "arriving_at": "2027-02-07T16:40:00",
+              "duration": "PT2H40M",
+              "marketing_carrier_flight_number": "5205",
+              "operating_carrier_flight_number": null,
+              "id": "segment_033",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "operating_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "KNN3OVCD",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWl": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWl",
+      "total_amount": "1106.10",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:42.061472Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT2H55M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T20:40:00",
+              "arriving_at": "2027-02-07T23:35:00",
+              "duration": "PT2H55M",
+              "marketing_carrier_flight_number": "5253",
+              "operating_carrier_flight_number": null,
+              "id": "segment_048",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "operating_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YNN0OABA",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWs": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWs",
+      "total_amount": "1112.10",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:43.406921Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT5H20M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T10:30:00",
+              "arriving_at": "2027-02-07T11:40:00",
+              "duration": "PT1H10M",
+              "marketing_carrier_flight_number": "3083",
+              "operating_carrier_flight_number": "3083",
+              "id": "segment_058",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "NGO",
+                "time_zone": "Asia/Tokyo",
+                "name": "Chubu Centrair International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "operating_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YNN0OABA",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-02-07T13:40:00",
+              "arriving_at": "2027-02-07T15:50:00",
+              "duration": "PT2H10M",
+              "marketing_carrier_flight_number": "5219",
+              "operating_carrier_flight_number": null,
+              "id": "segment_059",
+              "origin": {
+                "iata_code": "NGO",
+                "time_zone": "Asia/Tokyo",
+                "name": "Chubu Centrair International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "operating_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YNN0OABA",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWq": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWq",
+      "total_amount": "1112.10",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:44.510141Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT21H15M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T18:35:00",
+              "arriving_at": "2027-02-07T19:50:00",
+              "duration": "PT1H15M",
+              "marketing_carrier_flight_number": "3087",
+              "operating_carrier_flight_number": "3087",
+              "id": "segment_054",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "NGO",
+                "time_zone": "Asia/Tokyo",
+                "name": "Chubu Centrair International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "operating_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YNN0OABA",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-02-08T13:40:00",
+              "arriving_at": "2027-02-08T15:50:00",
+              "duration": "PT2H10M",
+              "marketing_carrier_flight_number": "5219",
+              "operating_carrier_flight_number": null,
+              "id": "segment_055",
+              "origin": {
+                "iata_code": "NGO",
+                "time_zone": "Asia/Tokyo",
+                "name": "Chubu Centrair International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "JL",
+                "name": "JAL"
+              },
+              "operating_carrier": {
+                "iata_code": "KE",
+                "name": "Korean Air"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YNN0OABA",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    },
+    "off_034mJN8PgaGcyCVwWSCrWu": {
+      "id": "off_034mJN8PgaGcyCVwWSCrWu",
+      "total_amount": "2723.40",
+      "total_currency": "USD",
+      "expires_at": "2026-10-26T00:49:45.943710Z",
+      "conditions": {},
+      "slices": [
+        {
+          "duration": "PT9H50M",
+          "segments": [
+            {
+              "departing_at": "2027-02-07T10:55:00",
+              "arriving_at": "2027-02-07T13:45:00",
+              "duration": "PT3H50M",
+              "marketing_carrier_flight_number": "0272",
+              "operating_carrier_flight_number": "0272",
+              "id": "segment_062",
+              "origin": {
+                "iata_code": "NRT",
+                "time_zone": "Asia/Tokyo",
+                "name": "Narita International Airport"
+              },
+              "destination": {
+                "iata_code": "PVG",
+                "time_zone": "Asia/Shanghai",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "MU",
+                "name": "China Eastern Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "MU",
+                "name": "China Eastern Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YSE0WDN5",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "departing_at": "2027-02-07T17:45:00",
+              "arriving_at": "2027-02-07T20:45:00",
+              "duration": "PT2H",
+              "marketing_carrier_flight_number": "5051",
+              "operating_carrier_flight_number": "5051",
+              "id": "segment_063",
+              "origin": {
+                "iata_code": "PVG",
+                "time_zone": "Asia/Shanghai",
+                "name": "Shanghai Pudong International Airport"
+              },
+              "destination": {
+                "iata_code": "ICN",
+                "time_zone": "Asia/Seoul",
+                "name": "Incheon International Airport"
+              },
+              "marketing_carrier": {
+                "iata_code": "MU",
+                "name": "China Eastern Airlines"
+              },
+              "operating_carrier": {
+                "iata_code": "MU",
+                "name": "China Eastern Airlines"
+              },
+              "passengers": [
+                {
+                  "cabin_class": "economy",
+                  "cabin_class_marketing_name": "Economy",
+                  "fare_basis_code": "YSE0WCN7",
+                  "passenger_id": "passenger_001",
+                  "baggages": [
+                    {
+                      "type": "checked",
+                      "quantity": 2
+                    },
+                    {
+                      "type": "carry_on",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "available_services": []
+    }
+  },
+  "detail_errors": {
+    "off_034mJN8PgaGcyCVwWSCrWO": "Duffel HTTP 422",
+    "off_034mJN8PgaGcyCVwWSCrWU": "Duffel HTTP 422",
+    "off_034mJN8PgaGcyCVwWSCrWe": "Duffel HTTP 422",
+    "off_034mJN8PgaGcyCVwWSCrWh": "Duffel HTTP 422",
+    "off_034mJN8PgaGcyCVwWSCrWj": "Duffel HTTP 422",
+    "off_034mJN8PgaGcyCVwWSCrWk": "Duffel HTTP 422"
+  },
+  "selected_offer_ids": [
+    "off_034mJN5IBhu1FXv84Z0zOC",
+    "off_034mJN8PgaGcyCVwWSCrWH",
+    "off_034mJN8PgaGcyCVwWSCrWG",
+    "off_034mJN8PgaGcyCVwWSCrWC",
+    "off_034mJN8PgaGcyCVwWSCrWI",
+    "off_034mJN8PgaGcyCVwWSCrWL",
+    "off_034mJN8PgaGcyCVwWSCrWO",
+    "off_034mJN8PgaGcyCVwWSCrWS",
+    "off_034mJN8PgaGcyCVwWSCrWQ",
+    "off_034mJN8PgaGcyCVwWSCrWT",
+    "off_034mJN8PgaGcyCVwWSCrWU",
+    "off_034mJN8PgaGcyCVwWSCrWd",
+    "off_034mJN8PgaGcyCVwWSCrWe",
+    "off_034mJN8PgaGcyCVwWSCrWh",
+    "off_034mJN8PgaGcyCVwWSCrWj",
+    "off_034mJN8PgaGcyCVwWSCrWk",
+    "off_034mJN8PgaGcyCVwWSCrWl",
+    "off_034mJN8PgaGcyCVwWSCrWs",
+    "off_034mJN8PgaGcyCVwWSCrWq",
+    "off_034mJN8PgaGcyCVwWSCrWu"
+  ]
+}

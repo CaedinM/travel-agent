@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "case_id": "search-01-bags_and_schedule",
+      "previous_input_hash": "d5e926a35e7243e043cec76e405fda37a6d87bd626ae710ec387b001c8992c45",
+      "new_input_hash": "0e6b55efb26ea7b4493209e49684b4563810248a0ec99ccf1915d5bae3f5098b",
+      "previous_optimal_offer_id": "synthetic_search-01_C",
+      "previous_human_label_notes": "Cheapest nonstop option that does not depart too early in the morning.",
+      "status": "needs_human_reconfirmation_after_prompt_change"
+    },
+    {
+      "case_id": "search-01-airline_value",
+      "previous_input_hash": "cb8979b3932f34fd595e9797dc989d55069be72e5a4e0150cd9f98bea66652db",
+      "new_input_hash": "a2dacdd96ce55e13c5ca660bbd821d0439a54d81268dbf23c2faa526cc0e55f2",
+      "previous_optimal_offer_id": "synthetic_search-01_F",
+      "previous_human_label_notes": "Cheapest nonstop option that does not depart early in the morning.",
+      "status": "needs_human_reconfirmation_after_leg_preference_change"
+    },
+    {
+      "case_id": "search-02-connection_saving",
+      "previous_input_hash": "4f1034dba6e6985c7453f7038a96b9998b4a7613bcf37bbf76de148fdd91d23a",
+      "new_input_hash": "33334edb35841de032b7a6b5c7d0ce7fc91eebf1ed86312fd9422a4b50ed0980",
+      "previous_optimal_offer_id": "synthetic_search-02_F",
+      "previous_human_label_notes": "The connecting flight is not meaningfully cheaper, and the cheapest nonstop option is only $8 cheaper but departs early in the morning.",
+      "status": "needs_human_reconfirmation_after_leg_preference_change"
+    }
+  ]
+}

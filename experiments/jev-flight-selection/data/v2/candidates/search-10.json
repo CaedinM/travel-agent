@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-10",
+  "search": {
+    "id": "search-10",
+    "leg": {
+      "origin": "LHR",
+      "destination": "JFK",
+      "departure_date": "2027-03-21"
+    },
+    "travelers": 2,
+    "cabin_class": "premium_economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:50:28.886377+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-10_E",
+      "offer_request_id": null,
+      "total_amount": "609.05",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 660,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "LHR",
+          "destination": "DUB",
+          "departure": "2027-03-21T11:00:00",
+          "arrival": "2027-03-21T15:00:00",
+          "duration": "PT240M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "VS",
+          "operating_airline_name": "Virgin Atlantic",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "DUB",
+          "destination": "JFK",
+          "departure": "2027-03-21T16:30:00",
+          "arrival": "2027-03-21T18:00:00",
+          "duration": "PT330M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "VS",
+          "operating_airline_name": "Virgin Atlantic",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "E_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-10_D",
+      "offer_request_id": null,
+      "total_amount": "731.89",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 480,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "LHR",
+          "destination": "JFK",
+          "departure": "2027-03-21T08:30:00",
+          "arrival": "2027-03-21T12:30:00",
+          "duration": "PT480M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "D_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-10_A",
+      "offer_request_id": null,
+      "total_amount": "639.76",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 480,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "LHR",
+          "destination": "JFK",
+          "departure": "2027-03-21T06:10:00",
+          "arrival": "2027-03-21T10:10:00",
+          "duration": "PT480M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "VS",
+          "operating_airline_name": "Virgin Atlantic",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "A_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-10_C",
+      "offer_request_id": null,
+      "total_amount": "680.70",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 500,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "LHR",
+          "destination": "JFK",
+          "departure": "2027-03-21T10:00:00",
+          "arrival": "2027-03-21T14:20:00",
+          "duration": "PT500M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "VS",
+          "operating_airline_name": "Virgin Atlantic",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "C_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-10_B",
+      "offer_request_id": null,
+      "total_amount": "690.94",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 490,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "LHR",
+          "destination": "JFK",
+          "departure": "2027-03-21T09:30:00",
+          "arrival": "2027-03-21T13:40:00",
+          "duration": "PT490M",
+          "marketing_airline": "BA",
+          "marketing_airline_name": "British Airways",
+          "operating_airline": "BA",
+          "operating_airline_name": "British Airways",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "B_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-10_F",
+      "offer_request_id": null,
+      "total_amount": "660.23",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 485,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "LHR",
+          "destination": "JFK",
+          "departure": "2027-03-21T17:00:00",
+          "arrival": "2027-03-21T21:05:00",
+          "duration": "PT485M",
+          "marketing_airline": "VS",
+          "marketing_airline_name": "Virgin Atlantic",
+          "operating_airline": "VS",
+          "operating_airline_name": "Virgin Atlantic",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "F_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "8b9e17b3ac7aa3e986aa5ec14101212f6a18118b1a7653aa8716384f86762318"
+}

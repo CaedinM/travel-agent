@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-12",
+  "search": {
+    "id": "search-12",
+    "leg": {
+      "origin": "JFK",
+      "destination": "CDG",
+      "departure_date": "2027-04-18"
+    },
+    "travelers": 2,
+    "cabin_class": "premium_economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:51:21.870165+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-12_D",
+      "offer_request_id": null,
+      "total_amount": "775.93",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 440,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T08:30:00",
+          "arrival": "2027-04-18T21:50:00",
+          "duration": "PT440M",
+          "marketing_airline": "AF",
+          "marketing_airline_name": "Air France",
+          "operating_airline": "AF",
+          "operating_airline_name": "Air France",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 3,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "D_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-12_B",
+      "offer_request_id": null,
+      "total_amount": "732.52",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 450,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T09:30:00",
+          "arrival": "2027-04-18T23:00:00",
+          "duration": "PT450M",
+          "marketing_airline": "AF",
+          "marketing_airline_name": "Air France",
+          "operating_airline": "AF",
+          "operating_airline_name": "Air France",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "B_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-12_F",
+      "offer_request_id": null,
+      "total_amount": "699.96",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 445,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T17:00:00",
+          "arrival": "2027-04-19T06:25:00",
+          "duration": "PT445M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "F_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-12_E",
+      "offer_request_id": null,
+      "total_amount": "645.70",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 620,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "JFK",
+          "destination": "LHR",
+          "departure": "2027-04-18T11:00:00",
+          "arrival": "2027-04-18T19:40:00",
+          "duration": "PT220M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "LHR",
+          "destination": "CDG",
+          "departure": "2027-04-18T21:10:00",
+          "arrival": "2027-04-19T03:20:00",
+          "duration": "PT310M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "E_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-12_A",
+      "offer_request_id": null,
+      "total_amount": "678.26",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 440,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T06:10:00",
+          "arrival": "2027-04-18T19:30:00",
+          "duration": "PT440M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "A_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-12_C",
+      "offer_request_id": null,
+      "total_amount": "721.67",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 2,
+      "expires_at": null,
+      "duration_minutes": 460,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "JFK",
+          "destination": "CDG",
+          "departure": "2027-04-18T10:00:00",
+          "arrival": "2027-04-18T23:40:00",
+          "duration": "PT460M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            },
+            {
+              "passenger_ref": "passenger_002",
+              "cabin_class": "premium_economy",
+              "cabin_name": "premium economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        },
+        {
+          "service_ref": "C_bag_passenger_002",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_002"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "70bfc1fea9f5490297ce98fc9c18ac8535afd8363a197dae2ec09a05f9fd54e7"
+}

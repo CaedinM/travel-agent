@@ -1,10 +1,13 @@
 .venv/
 
 .env
+.env.*
+!.env.example
 
 .ipynb_checkpoints/
 
 **/__pycache__/
+*.py[cod]
 
 AGENTS.md
 
@@ -15,13 +18,28 @@ agent_notebook.ipynb
 # Python tooling and local OS files
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
 .coverage
+.coverage.*
+coverage.xml
 htmlcov/
+coverage/
 .DS_Store
 node_modules/
 frontend/dist/
+*.tsbuildinfo
+
+# Python package build artifacts
+/build/
+/dist/
+*.egg-info/
+
+# Local logs
+*.log
 
 .agents/
+.codex/
+.aws/
 
 skills-lock.json
 

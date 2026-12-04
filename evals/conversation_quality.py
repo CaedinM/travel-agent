@@ -165,7 +165,7 @@ def evidence_packet(turns: Iterable[ConversationTurn], current_index: int) -> di
 
 def _decision_support_applies(turn: ConversationTurn) -> bool:
     tools = {tool.name for tool in turn.tools}
-    if tools & {"choose_prefetched_flights", "search_and_select_flights", "get_saved_flights_info"}:
+    if tools & {"get_flights", "get_saved_flights_info"}:
         return True
     message = turn.assistant_message.lower()
     return any(phrase in message for phrase in ("recommend", "option", "tradeoff", "assum"))

@@ -5,7 +5,7 @@ from typing import Annotated
 from langchain.agents import AgentState
 from pydantic import BaseModel, Field, field_validator, model_validator
 
-from travel_agent.core.models import FlightPipelineMetric, FlightSearchPreferences, HotelOption, Leg
+from travel_agent.core.models import FlightSearchPreferences, HotelOption, Leg
 
 
 class TripPhase(StrEnum):
@@ -104,14 +104,7 @@ class TripState(AgentState):
     ]
     flight_preferences: Annotated[
         FlightSearchPreferences | None,
-        Field(description="Typed flight-search constraints collected from the traveller."),
-    ]
-    flight_pipeline_metrics: Annotated[
-        list[FlightPipelineMetric],
-        Field(
-            default_factory=list,
-            description="Recent per-leg timings and token usage for the active flight-selection pipeline.",
-        ),
+        Field(description="Flight constraints and natural-language requirements collected from the traveller."),
     ]
     flights_confirmed: Annotated[
         bool,
@@ -148,7 +141,6 @@ class TripSnapshot(BaseModel):
     trip_length: str | None = None
     budget: str | None = None
     flight_preferences: FlightSearchPreferences | None = None
-    flight_pipeline_metrics: list[FlightPipelineMetric] = Field(default_factory=list)
     flights_confirmed: bool = False
 
     @field_validator("flight_preferences", mode="before")

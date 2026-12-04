@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "environment": "test",
+  "id": "search-02",
+  "search": {
+    "id": "search-02",
+    "leg": {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2026-11-29"
+    },
+    "travelers": 1,
+    "cabin_class": "economy",
+    "max_connections": 2
+  },
+  "captured_at": "2026-10-25T23:47:38.664831+00:00",
+  "offers": [
+    {
+      "offer_id": "synthetic_search-02_D",
+      "offer_request_id": null,
+      "total_amount": "198.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 360,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "D_segment_1",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T08:30:00",
+          "arrival": "2026-11-29T11:30:00",
+          "duration": "PT360M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 2,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "D_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "D_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-02_C",
+      "offer_request_id": null,
+      "total_amount": "178.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 380,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "C_segment_1",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T10:00:00",
+          "arrival": "2026-11-29T13:20:00",
+          "duration": "PT380M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "C_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "C_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-02_E",
+      "offer_request_id": null,
+      "total_amount": "150.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 540,
+      "connections": 1,
+      "segments": [
+        {
+          "segment_ref": "E_segment_1",
+          "origin": "JFK",
+          "destination": "ORD",
+          "departure": "2026-11-29T11:00:00",
+          "arrival": "2026-11-29T13:00:00",
+          "duration": "PT180M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        },
+        {
+          "segment_ref": "E_segment_2",
+          "origin": "ORD",
+          "destination": "LAX",
+          "departure": "2026-11-29T14:30:00",
+          "arrival": "2026-11-29T17:00:00",
+          "duration": "PT270M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 1,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "E_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "E_segment_1",
+            "E_segment_2"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-02_B",
+      "offer_request_id": null,
+      "total_amount": "182.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 370,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "B_segment_1",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T09:30:00",
+          "arrival": "2026-11-29T12:40:00",
+          "duration": "PT370M",
+          "marketing_airline": "AA",
+          "marketing_airline_name": "American Airlines",
+          "operating_airline": "AA",
+          "operating_airline_name": "American Airlines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "B_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "B_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-02_F",
+      "offer_request_id": null,
+      "total_amount": "170.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 365,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "F_segment_1",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T17:00:00",
+          "arrival": "2026-11-29T20:05:00",
+          "duration": "PT365M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "F_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "F_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    },
+    {
+      "offer_id": "synthetic_search-02_A",
+      "offer_request_id": null,
+      "total_amount": "162.31",
+      "currency": "USD",
+      "price_scope": "all_travelers",
+      "traveler_count": 1,
+      "expires_at": null,
+      "duration_minutes": 360,
+      "connections": 0,
+      "segments": [
+        {
+          "segment_ref": "A_segment_1",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2026-11-29T06:10:00",
+          "arrival": "2026-11-29T09:10:00",
+          "duration": "PT360M",
+          "marketing_airline": "DL",
+          "marketing_airline_name": "Delta Air Lines",
+          "operating_airline": "DL",
+          "operating_airline_name": "Delta Air Lines",
+          "passengers": [
+            {
+              "passenger_ref": "passenger_001",
+              "cabin_class": "economy",
+              "cabin_name": "economy",
+              "checked_bags": 0,
+              "fare_basis_code": null
+            }
+          ]
+        }
+      ],
+      "bag_services": [
+        {
+          "service_ref": "A_bag_passenger_001",
+          "total_amount": "30.00",
+          "currency": "USD",
+          "passenger_refs": [
+            "passenger_001"
+          ],
+          "segment_refs": [
+            "A_segment_1"
+          ],
+          "maximum_quantity": 2,
+          "metadata": {
+            "type": "checked",
+            "maximum_weight_kg": 23
+          }
+        }
+      ],
+      "conditions": {
+        "refund_before_departure": {
+          "allowed": false
+        },
+        "change_before_departure": {
+          "allowed": false
+        }
+      },
+      "details_status": "ok",
+      "price_before_details": null
+    }
+  ],
+  "content_hash": "38a0a53fea00a168994d41c1e3b3f44d9535fcc81df423b15e38f2f8712794a9"
+}

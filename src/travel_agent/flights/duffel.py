@@ -86,8 +86,8 @@ class DuffelClient:
         }
         if preferences.cabin_class is not None:
             request_data["cabin_class"] = preferences.cabin_class
-        if preferences.max_connections is not None:
-            request_data["max_connections"] = preferences.max_connections
+        # Retain connecting alternatives so selection can weigh their savings
+        # against the traveller's stated preference for nonstop flights.
         response = await self._client.post(
             "/air/offer_requests",
             params={"return_offers": "true", "supplier_timeout": "10000"},

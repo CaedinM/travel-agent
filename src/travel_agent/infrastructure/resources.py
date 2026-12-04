@@ -17,17 +17,16 @@ async def open_resources():
     from travel_agent.core.llm import FLIGHT_SELECTOR_LLM
     from travel_agent.core.models import Resources
     from travel_agent.flights.duffel import DuffelClient
-    from travel_agent.flights.prefetch import FlightPrefetchCache
+    from travel_agent.flights.background import FlightSearchTasks
 
     duffel_client = DuffelClient.from_environment()
-    flight_prefetch = FlightPrefetchCache()
+    flight_searches = FlightSearchTasks()
     try:
         yield Resources(
-            pipeline="deterministic",
             duffel_client=duffel_client,
             flight_selector_model=FLIGHT_SELECTOR_LLM,
-            flight_prefetch=flight_prefetch,
+            flight_searches=flight_searches,
         )
     finally:
-        flight_prefetch.close()
+        await flight_searches.close()
         await duffel_client.aclose()

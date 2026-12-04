@@ -1,0 +1,1251 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic_counterfactual",
+  "recipe": "controlled-tradeoffs-v2",
+  "source_dataset": "v1",
+  "notice": "Illustrative offers derived from captured route, date, passenger count, cabin, and price anchors. Airline, schedule, itinerary, baggage, ancillary prices, fare conditions, and fares are synthetic. These are not Duffel quotes. No optimal labels are generated or inherited.",
+  "labeling_goal": "Elicit human tradeoff judgments; model disagreement is a review candidate, not automatically an objective error. Multiple independent raters are needed to estimate average-person agreement.",
+  "challenge_dimensions": [
+    "airline loyalty versus fare",
+    "bag-inclusive total versus base fare",
+    "connection savings versus journey time",
+    "working-day convenience versus price"
+  ],
+  "anchors": [
+    {
+      "candidate_set_id": "search-01",
+      "source_candidate_hash": "d571a969fa2f0d67701119db5539e313e8e51392b66dc4bb4f4f13cd9ee17f7d",
+      "source_captured_at": "2026-10-25T23:47:18.081807+00:00",
+      "offer": {
+        "offer_id": "off_034mJJRRBCGD4oKuuJ8FBg",
+        "offer_request_id": null,
+        "total_amount": "48.40",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:16:56.341574Z",
+        "duration_minutes": 78,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "SFO",
+            "destination": "LAX",
+            "departure": "2026-11-15T10:50:00",
+            "arrival": "2026-11-15T12:08:00",
+            "duration": "PT1H18M",
+            "marketing_airline": "ZZ",
+            "marketing_airline_name": "Duffel Airways",
+            "operating_airline": "ZZ",
+            "operating_airline_name": "Duffel Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "48.40"
+      }
+    },
+    {
+      "candidate_set_id": "search-02",
+      "source_candidate_hash": "5273ef7a14a66b4818d8312bc7095a5e42d8303f1e44d2495b584ff28b1b87c0",
+      "source_captured_at": "2026-10-25T23:47:38.664831+00:00",
+      "offer": {
+        "offer_id": "off_034mJJzuKjmBL4HTVPhFZo",
+        "offer_request_id": null,
+        "total_amount": "162.31",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:17:18.266623Z",
+        "duration_minutes": 352,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "JFK",
+            "destination": "LAX",
+            "departure": "2026-11-29T21:40:00",
+            "arrival": "2026-11-30T00:32:00",
+            "duration": "PT5H52M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "30.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "162.31"
+      }
+    },
+    {
+      "candidate_set_id": "search-03",
+      "source_candidate_hash": "d141fd4f1320c1e4afbe078f4fa4c57b85eccb491c6e14e3460487c5670b76b5",
+      "source_captured_at": "2026-10-25T23:47:58.559845+00:00",
+      "offer": {
+        "offer_id": "off_034mJKWFtC1N98rL30sZ7I",
+        "offer_request_id": null,
+        "total_amount": "98.80",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:17:38.840345Z",
+        "duration_minutes": 197,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "BOS",
+            "destination": "MIA",
+            "departure": "2026-12-13T09:17:00",
+            "arrival": "2026-12-13T12:34:00",
+            "duration": "PT3H17M",
+            "marketing_airline": "IB",
+            "marketing_airline_name": "Iberia",
+            "operating_airline": "IB",
+            "operating_airline_name": "Iberia",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "20.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "20.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "98.80"
+      }
+    },
+    {
+      "candidate_set_id": "search-04",
+      "source_candidate_hash": "b9e1d20324f059827df4bf7b219fd5a9e319c80a02dd02cbb963fdb430d71a0c",
+      "source_captured_at": "2026-10-25T23:48:23.411015+00:00",
+      "offer": {
+        "offer_id": "off_034mJL1WZcmXf81tNFmXZo",
+        "offer_request_id": null,
+        "total_amount": "41.83",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:17:58.728043Z",
+        "duration_minutes": 62,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "LHR",
+            "destination": "CDG",
+            "departure": "2026-12-27T20:07:00",
+            "arrival": "2026-12-27T22:09:00",
+            "duration": "PT1H2M",
+            "marketing_airline": "ZZ",
+            "marketing_airline_name": "Duffel Airways",
+            "operating_airline": "ZZ",
+            "operating_airline_name": "Duffel Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "41.83"
+      }
+    },
+    {
+      "candidate_set_id": "search-05",
+      "source_candidate_hash": "de906d9d80fa681eb8662b6cdfad641f496d17cf73db798c73114ce3d73463bc",
+      "source_captured_at": "2026-10-25T23:48:53.766879+00:00",
+      "offer": {
+        "offer_id": "off_034mJLebRRfJBew3W0oz7g",
+        "offer_request_id": null,
+        "total_amount": "68.45",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:18:23.583264Z",
+        "duration_minutes": 123,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "CDG",
+            "destination": "FCO",
+            "departure": "2027-01-10T06:58:00",
+            "arrival": "2027-01-10T09:01:00",
+            "duration": "PT2H3M",
+            "marketing_airline": "IB",
+            "marketing_airline_name": "Iberia",
+            "operating_airline": "IB",
+            "operating_airline_name": "Iberia",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "68.45"
+      }
+    },
+    {
+      "candidate_set_id": "search-06",
+      "source_candidate_hash": "438271fdb8dc6e3e0b9f1335ce80ce46e8a0ed9fcd40c4aea00549c24b79a61a",
+      "source_captured_at": "2026-10-25T23:49:19.767131+00:00",
+      "offer": {
+        "offer_id": "off_034mJMQL1fm0e2dSxFnyQy",
+        "offer_request_id": null,
+        "total_amount": "71.66",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:18:53.943510Z",
+        "duration_minutes": 134,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "AMS",
+            "destination": "BCN",
+            "departure": "2027-01-24T17:48:00",
+            "arrival": "2027-01-24T20:02:00",
+            "duration": "PT2H14M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "71.66"
+      }
+    },
+    {
+      "candidate_set_id": "search-07",
+      "source_candidate_hash": "26ec171f4039f4e9c9a760fe11fcf143b9dc0fd35b2eed909f7a4ab1cc46b373",
+      "source_captured_at": "2026-10-25T23:49:46.061723+00:00",
+      "offer": {
+        "offer_id": "off_034mJN5IBhu1FXv84Z0zOC",
+        "offer_request_id": null,
+        "total_amount": "73.00",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:19:19.992553Z",
+        "duration_minutes": 135,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "NRT",
+            "destination": "ICN",
+            "departure": "2027-02-07T04:38:00",
+            "arrival": "2027-02-07T06:53:00",
+            "duration": "PT2H15M",
+            "marketing_airline": "ZZ",
+            "marketing_airline_name": "Duffel Airways",
+            "operating_airline": "ZZ",
+            "operating_airline_name": "Duffel Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "73.00"
+      }
+    },
+    {
+      "candidate_set_id": "search-08",
+      "source_candidate_hash": "32cffa441f6656f047ea03fb1f39bed4d03760dc82bbf4942499e83105a953ef",
+      "source_captured_at": "2026-10-25T23:49:47.997623+00:00",
+      "offer": {
+        "offer_id": "off_034mJNkXyfoEToSJffR9ZA",
+        "offer_request_id": null,
+        "total_amount": "53.61",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:19:46.231181Z",
+        "duration_minutes": 91,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "SYD",
+            "destination": "MEL",
+            "departure": "2027-02-21T15:29:00",
+            "arrival": "2027-02-21T17:00:00",
+            "duration": "PT1H31M",
+            "marketing_airline": "AA",
+            "marketing_airline_name": "American Airlines",
+            "operating_airline": "AA",
+            "operating_airline_name": "American Airlines",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "53.61"
+      }
+    },
+    {
+      "candidate_set_id": "search-09",
+      "source_candidate_hash": "e893a830a22742ddcf4c0573f2dcbb3eb6ea4ce14ae5b2a232a538d20a40c503",
+      "source_captured_at": "2026-10-25T23:50:02.944080+00:00",
+      "offer": {
+        "offer_id": "off_034mJNnZ25aWa1DooQPtdQ",
+        "offer_request_id": null,
+        "total_amount": "78.96",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 1,
+        "expires_at": "2026-10-26T00:19:48.150264Z",
+        "duration_minutes": 149,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "ORD",
+            "destination": "DEN",
+            "departure": "2027-03-07T04:38:00",
+            "arrival": "2027-03-07T06:07:00",
+            "duration": "PT2H29M",
+            "marketing_airline": "AA",
+            "marketing_airline_name": "American Airlines",
+            "operating_airline": "AA",
+            "operating_airline_name": "American Airlines",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "economy",
+                "cabin_name": "Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "Y20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "10.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "78.96"
+      }
+    },
+    {
+      "candidate_set_id": "search-10",
+      "source_candidate_hash": "e2b55c9ea4430cc9058d9fc72e8260b1ec21a338c3f6824a961f5115fe82e4a3",
+      "source_captured_at": "2026-10-25T23:50:28.886377+00:00",
+      "offer": {
+        "offer_id": "off_034mJOB4eX3kSMDkERvE6i",
+        "offer_request_id": null,
+        "total_amount": "639.76",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 2,
+        "expires_at": "2026-10-26T00:20:03.103679Z",
+        "duration_minutes": 478,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "LHR",
+            "destination": "JFK",
+            "departure": "2027-03-21T15:29:00",
+            "arrival": "2027-03-21T19:27:00",
+            "duration": "PT7H58M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "premium_economy",
+                "cabin_name": "Premium Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "P20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "premium_economy",
+                "cabin_name": "Premium Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "P20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          },
+          {
+            "service_ref": "service_002",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_002"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "639.76"
+      }
+    },
+    {
+      "candidate_set_id": "search-11",
+      "source_candidate_hash": "33b02c800c3809c083e5528b36952d1eac327566480e38bf5704f82174490172",
+      "source_captured_at": "2026-10-25T23:50:57.255527+00:00",
+      "offer": {
+        "offer_id": "off_034mJOpsGqkrXT4BVMyj3o",
+        "offer_request_id": null,
+        "total_amount": "938.86",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 2,
+        "expires_at": "2026-10-26T00:20:29.052911Z",
+        "duration_minutes": 693,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "SFO",
+            "destination": "NRT",
+            "departure": "2027-04-04T02:19:00",
+            "arrival": "2027-04-05T05:52:00",
+            "duration": "PT11H33M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "premium_economy",
+                "cabin_name": "Premium Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "P20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "premium_economy",
+                "cabin_name": "Premium Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "P20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          },
+          {
+            "service_ref": "service_002",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_002"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "160.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "160.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "938.86"
+      }
+    },
+    {
+      "candidate_set_id": "search-12",
+      "source_candidate_hash": "404e1b9f2d8981fff2156beb651ce8b93e492b188c5c417e2563fad9003c6881",
+      "source_captured_at": "2026-10-25T23:51:21.870165+00:00",
+      "offer": {
+        "offer_id": "off_034mJPYWhp7EHqK3MTBNwW",
+        "offer_request_id": null,
+        "total_amount": "678.26",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 2,
+        "expires_at": "2026-10-26T00:20:57.452919Z",
+        "duration_minutes": 501,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "JFK",
+            "destination": "CDG",
+            "departure": "2027-04-18T13:09:00",
+            "arrival": "2027-04-19T03:30:00",
+            "duration": "PT8H21M",
+            "marketing_airline": "IB",
+            "marketing_airline_name": "Iberia",
+            "operating_airline": "IB",
+            "operating_airline_name": "Iberia",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "premium_economy",
+                "cabin_name": "Premium Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "P20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "premium_economy",
+                "cabin_name": "Premium Economy",
+                "checked_bags": 1,
+                "fare_basis_code": "P20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "110.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "678.26"
+      }
+    },
+    {
+      "candidate_set_id": "search-13",
+      "source_candidate_hash": "9dc81ecdfad25b2c517944de5ddbb8beb5e6145047fc1b039201140de50b4be3",
+      "source_captured_at": "2026-10-25T23:51:45.331784+00:00",
+      "offer": {
+        "offer_id": "off_034mJQBBk2udRODCrH0vTc",
+        "offer_request_id": null,
+        "total_amount": "2641.78",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 2,
+        "expires_at": "2026-10-26T00:21:22.043657Z",
+        "duration_minutes": 478,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "JFK",
+            "destination": "LHR",
+            "departure": "2027-05-02T00:46:00",
+            "arrival": "2027-05-02T13:44:00",
+            "duration": "PT7H58M",
+            "marketing_airline": "IB",
+            "marketing_airline_name": "Iberia",
+            "operating_airline": "IB",
+            "operating_airline_name": "Iberia",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "business",
+                "cabin_name": "Business",
+                "checked_bags": 1,
+                "fare_basis_code": "J20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "business",
+                "cabin_name": "Business",
+                "checked_bags": 1,
+                "fare_basis_code": "J20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "2641.78"
+      }
+    },
+    {
+      "candidate_set_id": "search-14",
+      "source_candidate_hash": "e6b4b18369773edcda13deb69f62a3a0166956500e9e4762ed6001e9962258b3",
+      "source_captured_at": "2026-10-25T23:52:13.592958+00:00",
+      "offer": {
+        "offer_id": "off_034mJQm5VCq0qTk4QCBEZc",
+        "offer_request_id": null,
+        "total_amount": "8482.47",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 3,
+        "expires_at": "2026-10-26T00:21:45.512062Z",
+        "duration_minutes": 999,
+        "connections": 0,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "LAX",
+            "destination": "SYD",
+            "departure": "2027-05-16T11:36:00",
+            "arrival": "2027-05-17T21:15:00",
+            "duration": "PT16H39M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "business",
+                "cabin_name": "Business",
+                "checked_bags": 1,
+                "fare_basis_code": "J20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "business",
+                "cabin_name": "Business",
+                "checked_bags": 1,
+                "fare_basis_code": "J20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_003",
+                "cabin_class": "business",
+                "cabin_name": "Business",
+                "checked_bags": 1,
+                "fare_basis_code": "J20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          },
+          {
+            "service_ref": "service_002",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_002"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          },
+          {
+            "service_ref": "service_003",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_003"
+            ],
+            "segment_refs": [
+              "segment_001"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": true,
+            "penalty_amount": "1440.00",
+            "penalty_currency": "USD"
+          },
+          "change_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "8482.47"
+      }
+    },
+    {
+      "candidate_set_id": "search-15",
+      "source_candidate_hash": "a9709caec90800535dcf5a317ca4f5332f38d73ce92821cf8112008859adb1d2",
+      "source_captured_at": "2026-10-25T23:52:29.307391+00:00",
+      "offer": {
+        "offer_id": "off_034mJRUVnpji6jLc2RoysS",
+        "offer_request_id": null,
+        "total_amount": "9511.26",
+        "currency": "USD",
+        "price_scope": "all_travelers",
+        "traveler_count": 3,
+        "expires_at": "2026-10-26T00:22:13.766897Z",
+        "duration_minutes": 509,
+        "connections": 1,
+        "segments": [
+          {
+            "segment_ref": "segment_001",
+            "origin": "LHR",
+            "destination": "FRA",
+            "departure": "2027-05-30T22:27:00",
+            "arrival": "2027-05-31T00:54:00",
+            "duration": "PT1H27M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "first",
+                "cabin_name": "First",
+                "checked_bags": 1,
+                "fare_basis_code": "F20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "first",
+                "cabin_name": "First",
+                "checked_bags": 1,
+                "fare_basis_code": "F20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_003",
+                "cabin_class": "first",
+                "cabin_name": "First",
+                "checked_bags": 1,
+                "fare_basis_code": "F20LGTN2"
+              }
+            ]
+          },
+          {
+            "segment_ref": "segment_002",
+            "origin": "FRA",
+            "destination": "DXB",
+            "departure": "2027-05-31T01:39:00",
+            "arrival": "2027-05-31T10:41:00",
+            "duration": "PT7H2M",
+            "marketing_airline": "BA",
+            "marketing_airline_name": "British Airways",
+            "operating_airline": "BA",
+            "operating_airline_name": "British Airways",
+            "passengers": [
+              {
+                "passenger_ref": "passenger_001",
+                "cabin_class": "first",
+                "cabin_name": "First",
+                "checked_bags": 1,
+                "fare_basis_code": "F20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_002",
+                "cabin_class": "first",
+                "cabin_name": "First",
+                "checked_bags": 1,
+                "fare_basis_code": "F20LGTN2"
+              },
+              {
+                "passenger_ref": "passenger_003",
+                "cabin_class": "first",
+                "cabin_name": "First",
+                "checked_bags": 1,
+                "fare_basis_code": "F20LGTN2"
+              }
+            ]
+          }
+        ],
+        "bag_services": [
+          {
+            "service_ref": "service_001",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_001"
+            ],
+            "segment_refs": [
+              "segment_002",
+              "segment_002"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          },
+          {
+            "service_ref": "service_002",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_002"
+            ],
+            "segment_refs": [
+              "segment_002",
+              "segment_002"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          },
+          {
+            "service_ref": "service_003",
+            "total_amount": "20.00",
+            "currency": "USD",
+            "passenger_refs": [
+              "passenger_003"
+            ],
+            "segment_refs": [
+              "segment_002",
+              "segment_002"
+            ],
+            "maximum_quantity": 1,
+            "metadata": {
+              "maximum_weight_kg": 23,
+              "maximum_height_cm": null,
+              "maximum_length_cm": null,
+              "maximum_depth_cm": null,
+              "type": "checked"
+            }
+          }
+        ],
+        "conditions": {
+          "refund_before_departure": {
+            "allowed": false,
+            "penalty_amount": null,
+            "penalty_currency": null
+          },
+          "change_before_departure": {
+            "allowed": true,
+            "penalty_amount": "1610.00",
+            "penalty_currency": "USD"
+          }
+        },
+        "details_status": "ok",
+        "price_before_details": "9511.26"
+      }
+    }
+  ],
+  "prompt_revision": {
+    "source_dataset": "v2",
+    "purpose": "Remove solution-method hints from traveler requests",
+    "source_case_hashes": {
+      "search-01-airline_value": "cb8979b3932f34fd595e9797dc989d55069be72e5a4e0150cd9f98bea66652db",
+      "search-01-bags_and_schedule": "d5e926a35e7243e043cec76e405fda37a6d87bd626ae710ec387b001c8992c45",
+      "search-02-connection_saving": "4f1034dba6e6985c7453f7038a96b9998b4a7613bcf37bbf76de148fdd91d23a",
+      "search-02-loyalty_and_two_bags": "b8246b5c1de951a2f0a494a250399651c69c800e012e58eb96b0993b3502ebee",
+      "search-03-workday_vs_cost": "53d9b475e8da3358c8e1f25d287f9d3dda194d156a2cd9974443f9365317ee50",
+      "search-03-nonstop_value": "1e11b75f479aa468c7f97eb2c641b65d7cdb8adbaea4f3ab42e3821946dbaadf",
+      "search-04-airline_value": "0353d76dee5a8a21e0dbe4c58ce1299aeeae104f9e446eb2c313ffd78be84125",
+      "search-04-bags_and_schedule": "77895ef7168d755e9eea4fdffc5ee737241c0e0b2434c27693f75d5057da2dc5",
+      "search-05-connection_saving": "9e1e463aea6c2c318d192febcb8d1833bc3f2408f1ce2ce64967055c93355042",
+      "search-05-loyalty_and_two_bags": "317dce187c869c180c8b63f32e4ee06ace34b9cd23817f2481b52bba66c66cc8",
+      "search-06-workday_vs_cost": "ad78887caff0cddae4d778586ed5656ceca86cc9bda1c107875185efca3e478b",
+      "search-06-nonstop_value": "bf933f2af1f696bdf3fce5f4137369f33d9dabeee0612f2cfdb87b3d7ec1c1bd",
+      "search-07-airline_value": "27e87188f2de85bd104637ed89248c28666624df61caf5c2f4b1f0ef5251d1f0",
+      "search-07-bags_and_schedule": "958c88d24dac617de6899542a65e194bf79f5fb4304f932d338a42760615b1e4",
+      "search-08-connection_saving": "a39db6da5593b9d2fdabb2a9da6c74aebbb447f1941f20366312ba2fbea6bcb9",
+      "search-08-loyalty_and_two_bags": "14ef1307a15e2e6b82bccc8fe87873b4974f1fa74d698fa511cb8b323ef8c933",
+      "search-09-workday_vs_cost": "0b450eca2d76678bf1be410afb3ae03e059b0ac182c7be0dfda1638eee8ccf2f",
+      "search-09-nonstop_value": "402e933ccfa55aa99cfbc8f7c2c7d08f90f7392c8bde8355e897ff34da6def75",
+      "search-10-airline_value": "45f6c2ed534480406e99cdf296f26a08562b5f93761868bd940f922b1c98ba9e",
+      "search-10-bags_and_schedule": "29d2f5af7eecd6dfb12fa1b8b87e8db31febdee6dd08150115cbacf88542ec97",
+      "search-11-connection_saving": "a54855d6e912d0ecc4e0a0ae8fdaf1e7c4b164a34fe0488777e0fc53a618f34e",
+      "search-11-loyalty_and_two_bags": "dbbea0b1c1d3f196fe8706912d425fdcb027d9472a9f013eeb64a695dc0a4a09",
+      "search-12-workday_vs_cost": "34fea65562f4a4f1eb5316f1abde1ed049a2248e3a59e1c617c666454f648a5c",
+      "search-12-nonstop_value": "fa4637f4efcaf093845f3825515d177fbb838313866d92f6a8bd4d52e3a1478f",
+      "search-13-airline_value": "38c9f3a1139e11cfe41c7c29027acc45bc83f325167f1516bfe98dee0f024cd3",
+      "search-13-bags_and_schedule": "9966743598bde3e611a4e88de7ace74624bbd55af204bf57e3504713c0bad031",
+      "search-14-connection_saving": "b56ae46665a3728de7defdfbe2dd38328f315b36a594ce2f1aed2090c4d2860a",
+      "search-14-loyalty_and_two_bags": "38d9ed341912eda3b4b3b5510da8c4382256b588c11d6a0cb5efed270504db7f",
+      "search-15-workday_vs_cost": "285c34e0aec7da626f71ec85aacb260b6c8c84daf308d70a5f04034250fec159",
+      "search-15-nonstop_value": "286aa9fbd6ed43d4cdb865e441544bd971d826be9d987607472be21aebc34701"
+    }
+  },
+  "content_hash": "000fb1e9d10730051237a6090c6577ec2405fcf17cb9e3e7e801b448ca37ded5"
+}

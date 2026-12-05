@@ -1,0 +1,64 @@
+name: travel-agent-codex
+
+services:
+  codex:
+    build:
+      context: .
+      dockerfile: Dockerfile.codex
+    init: true
+    stdin_open: true
+    tty: true
+    working_dir: /workspace
+    env_file:
+      - .env.sandbox
+    environment:
+      DATABASE_URL: postgresql://sandbox:sandbox_dev@postgres:5432/travel_agent
+      REDIS_URL: redis://redis:6379/0
+      LIVE_MODE: "false"
+      LANGSMITH_TRACING: "false"
+      PHOENIX_TRACING_ENABLED: "false"
+      CLERK_AUTHORIZED_PARTIES: http://localhost:8001
+    volumes:
+      - .:/workspace
+      - codex_home:/home/codex
+    ports:
+      - "127.0.0.1:8001:8000"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: sandbox
+      POSTGRES_PASSWORD: sandbox_dev
+      POSTGRES_DB: travel_agent
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sandbox -d travel_agent"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  codex_home:
+  postgres_data:
+  redis_data:

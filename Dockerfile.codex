@@ -1,0 +1,36 @@
+FROM node:24-bookworm-slim AS node
+
+FROM python:3.12-slim-bookworm
+
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules /usr/local/lib/node_modules
+
+RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
+    && ln -s ../lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends \
+       bash build-essential ca-certificates curl git \
+       ripgrep postgresql-client redis-tools \
+    && rm -rf /var/lib/apt/lists/* \
+    && npm install -g @openai/codex
+
+RUN useradd --create-home --shell /bin/bash codex \
+    && python -m venv /opt/venv \
+    && mkdir -p /workspace \
+    && chown -R codex:codex /opt/venv /workspace
+
+ENV PATH="/opt/venv/bin:$PATH" \
+    PYTHONPATH="/workspace/src" \
+    PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+WORKDIR /workspace
+
+COPY --chown=codex:codex requirements.txt requirements-dev.txt /tmp/dependencies/
+
+USER codex
+
+RUN pip install --no-cache-dir \
+    -r /tmp/dependencies/requirements-dev.txt
+
+CMD ["sleep", "infinity"]

@@ -21,7 +21,7 @@
 - Backend: Python FastAPI, LangChain/LangGraph SDK
 - DBs: Postgres, Redis
 - Auth: Clerk
-- Dev: Docker, LangSmith, Vite
+- Sandbox: Docker
 
 - Models: OpenAI (`gpt-5` / `gpt-5-mini`)
 - Web Search: Tavily API
@@ -83,6 +83,11 @@ only when you intentionally want to delete all local database and cache data:
 docker compose down -v
 ```
 
+### Docker Sandbox
+
+Use a separate checkout to give Codex a controlled environment where it can edit the project, run commands, start the app, and test against its own Postgres and Redis.
+
+Follow the instructions in [SANDBOX.md](SANDBOX.md) to merge a change.
 
 ### Running the agent CLI
 

@@ -5,6 +5,37 @@ own Postgres and Redis. The sandbox is a separate local checkout of the same
 GitHub repository. Its edits appear immediately in that checkout, while your
 regular checkout stays independent.
 
+## Startup shortcuts
+
+With Docker Desktop running, use these commands from your sandbox checkout on
+your Mac. They require Node.js and npm on your Mac; no shell aliases are needed.
+Complete the one-time setup below before the first use.
+
+```bash
+# Start the sandbox containers.
+npm run sandbox:up
+
+# Open Codex (also starts the containers if needed).
+npm run sandbox:codex
+
+# In a second terminal: build the frontend and start the API.
+npm run sandbox:api
+
+# Stop the containers, preserving databases and Codex history.
+npm run sandbox:down
+```
+
+Open [localhost:8001](http://localhost:8001) to see the app. `sandbox:api` installs
+the locked frontend dependencies and builds current assets before starting the
+API. Leave that terminal open; Ctrl+C stops the API. Do not run this command if
+Codex already has an API running on port 8000 inside the container.
+
+Python changes reload automatically. After frontend changes, rebuild assets with
+`docker compose -f compose.codex.yaml exec codex npm run build` and refresh the
+browser. Run `npm run sandbox:rebuild` after Python dependency or Dockerfile
+changes; this recreates the development container, so restart Codex and the API
+afterward.
+
 ## One-time setup
 
 ### 1. Install and start Docker Desktop
@@ -84,7 +115,7 @@ Define a shortcut in your Mac's terminal:
 dc() { docker compose -f compose.codex.yaml "$@"; }
 
 dc config --quiet
-dc up -d --build
+npm run sandbox:rebuild
 dc ps
 ```
 
@@ -120,7 +151,7 @@ does not supply the travel app's OpenAI API key; configure that separately in
 ### 7. Launch Codex and verify the setup
 
 ```bash
-dc exec codex codex --dangerously-bypass-approvals-and-sandbox
+npm run sandbox:codex
 ```
 
 Docker supplies the isolation boundary here. This flag disables Codex's own
@@ -153,8 +184,7 @@ To start the API yourself, run the following in a separate terminal and leave
 it open. Do not start a second API if Codex already started one on port 8000.
 
 ```bash
-dc exec codex uvicorn travel_agent.api.app:app \
-  --app-dir src --host 0.0.0.0 --port 8000 --reload
+npm run sandbox:api
 ```
 
 Open [the app](http://localhost:8001), or check it from another terminal:
@@ -195,11 +225,11 @@ Use a descriptive branch name for each task.
 ### 3. Start the sandbox and launch Codex
 
 ```bash
-dc up -d
-dc exec codex codex --dangerously-bypass-approvals-and-sandbox
+npm run sandbox:codex
 ```
 
-Use `dc up -d --build` on the first run or after Python dependency or Dockerfile changes.
+Use `npm run sandbox:rebuild` on the first run or after Python dependency or
+Dockerfile changes.
 
 After `package-lock.json` changes, run `dc exec codex npm ci`. Rebuild frontend
 assets with `dc exec codex npm run build` after frontend changes.
@@ -264,7 +294,7 @@ docker compose up -d --build
 
 ```bash
 cd /Users/caedinm/Projects/travel_agent-codex
-docker compose -f compose.codex.yaml down
+npm run sandbox:down
 ```
 
 This preserves its databases and Codex login. For your next task, repeat the flow

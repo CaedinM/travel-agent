@@ -5,6 +5,11 @@
   "scripts": {
     "build": "vite build frontend --base /static/ --outDir dist",
     "test:frontend": "node --test frontend/tests/*.test.mjs",
+    "sandbox:up": "docker compose -f compose.codex.yaml up -d",
+    "sandbox:rebuild": "docker compose -f compose.codex.yaml up -d --build",
+    "sandbox:codex": "npm run sandbox:up && docker compose -f compose.codex.yaml exec codex codex --dangerously-bypass-approvals-and-sandbox",
+    "sandbox:api": "npm run sandbox:up && docker compose -f compose.codex.yaml exec codex npm ci && docker compose -f compose.codex.yaml exec codex npm run build && docker compose -f compose.codex.yaml exec codex uvicorn travel_agent.api.app:app --app-dir src --host 0.0.0.0 --port 8000 --reload",
+    "sandbox:down": "docker compose -f compose.codex.yaml down",
     "deploy": "railway up --service travel-agent",
     "build:container": "docker build --platform linux/amd64 --target production -t travel-agent:railway ."
   },
